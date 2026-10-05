@@ -126,33 +126,27 @@ def get_head_ov_weights(model, layer_idx, head_idx):
     return W_V_head, W_O_head
 
 def copying_score(model, token_ids, ln_scale=None, k=5):
+    W_E = model.transformer.wte.weight
+    W_U = model.lm_head.weight.T
 
-    W_E = model.transformer.wte.weight   # [vocab_size, d_model]
-    W_U = model.lm_head.weight.T          # [d_model, vocab_size]
-
-
-    ret = {
-        'layer': [],
-        'head': [],
-        'copying_score': [],
-    }
-
+    ret = {'layer': [], 'head': [], 'copying_score': [], 'ov_norm': []}
 
     with torch.no_grad():
         for layer_idx in range(model.config.n_layer):
             for head_idx in range(model.config.n_head):
                 W_V_head, W_O_head = get_head_ov_weights(model, layer_idx, head_idx)
-                
-                x = W_E[token_ids]
 
-                out = x @ W_V_head @ W_O_head
+                ov_circuit = W_V_head @ W_O_head
+                ov_norm = torch.linalg.norm(ov_circuit).item()
+
+                x = W_E[token_ids]
+                out = x @ ov_circuit
 
                 if ln_scale is not None:
                     out = out * ln_scale
 
                 logits = out @ W_U
 
-                
                 values, _ = torch.topk(logits, k=k, dim=1)
                 slices = logits[torch.arange(len(token_ids)), token_ids]
                 score = torch.mean((slices >= values[:, -1]).float())
@@ -160,6 +154,7 @@ def copying_score(model, token_ids, ln_scale=None, k=5):
                 ret['layer'].append(layer_idx)
                 ret['head'].append(head_idx)
                 ret['copying_score'].append(score.item())
+                ret['ov_norm'].append(ov_norm)
     return pd.DataFrame(ret)
 
 def denoise_patch_head(model, layer_idx, head_idx, clean_cache):
@@ -281,93 +276,97 @@ def run(args):
     with torch.no_grad():
         rand_outputs = model(rand_inputs, output_attentions=True)
 
-    dup_induction = duplicate_and_induction_scores(rand_outputs.attentions, SEQ_LEN)
+    # dup_induction = duplicate_and_induction_scores(rand_outputs.attentions, SEQ_LEN)
     copying = copying_score(model, copying_token_ids)
 
-    del rand_outputs
-    all_batches = []
-    for i in tqdm(range(0, len(texts), BATCH_SIZE), desc=f"{ptb_type} pct={ptb_pct}"):
+    final_df = copying
 
-        batch_texts = texts[i:i+BATCH_SIZE]
-        batch_texts_perturbed = texts_perturbed[i:i+BATCH_SIZE]
+    # del rand_outputs
+    # all_batches = []
+    # for i in tqdm(range(0, len(texts), BATCH_SIZE), desc=f"{ptb_type} pct={ptb_pct}"):
+
+    #     batch_texts = texts[i:i+BATCH_SIZE]
+    #     batch_texts_perturbed = texts_perturbed[i:i+BATCH_SIZE]
         
-        inputs = tokenizer(batch_texts, return_tensors="pt", 
-                        truncation=True, max_length=128, padding='max_length').to(device)
-        inputs_perturbed = tokenizer(batch_texts_perturbed, return_tensors="pt",
-                                    truncation=True, max_length=128, padding='max_length').to(device)
+    #     inputs = tokenizer(batch_texts, return_tensors="pt", 
+    #                     truncation=True, max_length=128, padding='max_length').to(device)
+    #     inputs_perturbed = tokenizer(batch_texts_perturbed, return_tensors="pt",
+    #                                 truncation=True, max_length=128, padding='max_length').to(device)
 
-        if ptb_type in ['token', 'shuffle', 'adv', 'word', 'synonym']:
-            clean_cache, clean_cache_handle = capture_clean_cache(model)
-        else:
-            clean_cache, clean_cache_handle = None, []
+    #     if ptb_type in ['token', 'shuffle', 'adv', 'word', 'synonym']:
+    #         clean_cache, clean_cache_handle = capture_clean_cache(model)
+    #     else:
+    #         clean_cache, clean_cache_handle = None, []
 
-        eval_hidden = MODEL_INFO[args.model]['eval_hidden_states']
-        with torch.no_grad():
-            outputs = model(**inputs, output_attentions=eval_hidden)
-        for h in clean_cache_handle:
-            h.remove()
+    #     eval_hidden = MODEL_INFO[args.model]['eval_hidden_states']
+    #     with torch.no_grad():
+    #         outputs = model(**inputs, output_attentions=eval_hidden)
+    #     for h in clean_cache_handle:
+    #         h.remove()
 
-        with torch.no_grad():
-            outputs_perturbed = model(**inputs_perturbed, output_attentions=eval_hidden)
+    #     with torch.no_grad():
+    #         outputs_perturbed = model(**inputs_perturbed, output_attentions=eval_hidden)
 
-        dfs = [dup_induction, copying]
-        entropy_og = attention_entropy(outputs.attentions, inputs['attention_mask'])
-        entropy_ptb = attention_entropy(outputs_perturbed.attentions, inputs_perturbed['attention_mask'])
-        entropy = pd.merge(entropy_og, entropy_ptb, on=['layer', 'head'], how='inner', suffixes=('_base', '_ptb'))
-        entropy['ent_norm_mean_delta'] = entropy['ent_norm_mean_base'] - entropy['ent_norm_mean_ptb']
-        entropy['ent_norm_median_delta'] = entropy['ent_norm_median_base'] - entropy['ent_norm_median_ptb']
+    #     dfs = [copying]
 
-        dfs.append(entropy)
+        # dfs = [dup_induction, copying]
+        # entropy_og = attention_entropy(outputs.attentions, inputs['attention_mask'])
+        # entropy_ptb = attention_entropy(outputs_perturbed.attentions, inputs_perturbed['attention_mask'])
+        # entropy = pd.merge(entropy_og, entropy_ptb, on=['layer', 'head'], how='inner', suffixes=('_base', '_ptb'))
+        # entropy['ent_norm_mean_delta'] = entropy['ent_norm_mean_base'] - entropy['ent_norm_mean_ptb']
+        # entropy['ent_norm_median_delta'] = entropy['ent_norm_median_base'] - entropy['ent_norm_median_ptb']
 
-        if ptb_type in ['token', 'shuffle', 'adv', 'word', 'synonym']:
-            clean_len = inputs['attention_mask'].sum(dim=1)
-            ptb_len = inputs_perturbed['attention_mask'].sum(dim=1)
-            length_matched = (clean_len == ptb_len)
+        # dfs.append(entropy)
 
-            n_matched = length_matched.sum().item()
-            n_total = len(length_matched)
+        # if ptb_type in ['token', 'shuffle', 'adv', 'word', 'synonym']:
+        #     clean_len = inputs['attention_mask'].sum(dim=1)
+        #     ptb_len = inputs_perturbed['attention_mask'].sum(dim=1)
+        #     length_matched = (clean_len == ptb_len)
 
-            if n_matched == 0:
+        #     n_matched = length_matched.sum().item()
+        #     n_total = len(length_matched)
+
+        #     if n_matched == 0:
                 # print(f"WARNING: batch {i//BATCH_SIZE}: 0/{n_total} matched — skipping activation_patch entirely")
-                pass
-            else:
+                # pass
+            # else:
                 # if n_matched < n_total:
                 #     print(f"WARNING: batch {i//BATCH_SIZE}: {n_total - n_matched}/{n_total} mismatched — "
                 #         f"subsetting activation_patch to {n_matched} matched examples")
 
-                idx = length_matched.nonzero(as_tuple=True)[0]
+                # idx = length_matched.nonzero(as_tuple=True)[0]
 
-                from transformers import BatchEncoding
-                inputs_sub = BatchEncoding({k: v[idx] for k, v in inputs.items()})
-                inputs_perturbed_sub = BatchEncoding({k: v[idx] for k, v in inputs_perturbed.items()})
+                # from transformers import BatchEncoding
+                # inputs_sub = BatchEncoding({k: v[idx] for k, v in inputs.items()})
+                # inputs_perturbed_sub = BatchEncoding({k: v[idx] for k, v in inputs_perturbed.items()})
 
-                clean_cache_sub = {layer_idx: v[idx] for layer_idx, v in clean_cache.items()}
+                # clean_cache_sub = {layer_idx: v[idx] for layer_idx, v in clean_cache.items()}
 
-                from types import SimpleNamespace
-                outputs_sub = SimpleNamespace(logits=outputs.logits[idx])
-                outputs_perturbed_sub = SimpleNamespace(logits=outputs_perturbed.logits[idx])
+                # from types import SimpleNamespace
+                # outputs_sub = SimpleNamespace(logits=outputs.logits[idx])
+                # outputs_perturbed_sub = SimpleNamespace(logits=outputs_perturbed.logits[idx])
 
-                patched = activation_patch(
-                    model, tokenizer, clean_cache_sub,
-                    inputs_sub, outputs_sub,
-                    inputs_perturbed_sub, outputs_perturbed_sub
-                )
-                dfs.append(patched)
+                # patched = activation_patch(
+                #     model, tokenizer, clean_cache_sub,
+                #     inputs_sub, outputs_sub,
+                #     inputs_perturbed_sub, outputs_perturbed_sub
+                # )
+                # dfs.append(patched)
 
-        pts_og = previous_token_score(outputs.attentions, inputs['attention_mask'])
-        pts_ptb = previous_token_score(outputs_perturbed.attentions, inputs_perturbed['attention_mask'])
-        pts = pd.merge(pts_og, pts_ptb, on=['layer', 'head'], how='inner', suffixes=('_base', '_ptb'))
-        pts['prev_tok_score_delta'] = pts['prev_tok_score_base'] - pts['prev_tok_score_ptb']
-        dfs.append(pts)
+        # pts_og = previous_token_score(outputs.attentions, inputs['attention_mask'])
+        # pts_ptb = previous_token_score(outputs_perturbed.attentions, inputs_perturbed['attention_mask'])
+        # pts = pd.merge(pts_og, pts_ptb, on=['layer', 'head'], how='inner', suffixes=('_base', '_ptb'))
+        # pts['prev_tok_score_delta'] = pts['prev_tok_score_base'] - pts['prev_tok_score_ptb']
+        # dfs.append(pts)
 
-        df_merged = reduce(lambda left, right: pd.merge(left, right, on=['layer', 'head'], how='inner'), dfs)
+        # df_merged = reduce(lambda left, right: pd.merge(left, right, on=['layer', 'head'], how='inner'), dfs)
 
-        all_batches.append(df_merged)
+        # all_batches.append(df_merged)
 
-        del outputs, outputs_perturbed
+        # del outputs, outputs_perturbed
 
-    final_df = pd.concat(all_batches, ignore_index=True)
-    final_df.to_csv(f'{out_dir}_attention_results.csv', index=False)
+    # final_df = pd.concat(all_batches, ignore_index=True)
+    final_df.to_csv(f'{out_dir}_attention_results_controlled_copying.csv', index=False)
     print(f"Total time taken: {time() - start_time:.2f} seconds")
 
 if __name__ == "__main__":
