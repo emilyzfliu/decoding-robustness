@@ -145,6 +145,17 @@ virtual environment across systems. Floating-point results can differ slightly b
 architectures even with deterministic algorithms. Each execution attempt records its own
 hardware, package versions and timing.
 
+The archive command holds the run lock while exporting. Its checksum file uses a relative
+filename so it can be checked after copying both files to another machine:
+
+```bash
+cd /path/to/copied/archives
+sha256sum -c qwen15-pilot-001.tar.gz.sha256
+tar -xzf qwen15-pilot-001.tar.gz -C "$DR_WORKSPACE"
+```
+
+Extract into a fresh workspace, or check that the target run directory does not already exist.
+
 Useful artifacts are `manifest.json`, `dataset.json`, `copying_scores.json`, `selection.json`,
 `sanity.json`, `discovery/*.json`, `confirmation/*.json`, `summary.json` and `status.json`.
 The summary is exploratory: small/no corruption gaps, poor task accuracy, poor covariate
