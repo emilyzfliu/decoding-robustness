@@ -1,0 +1,13 @@
+run_id	task	policy	clean_cost	token_cost	status
+qwen15-autoresearch-transfer-001	ioi	clean	2.085938931	1.900698841	keep
+qwen15-autoresearch-transfer-001	ioi	token	1.046832740	1.257328749	discard
+qwen15-autoresearch-transfer-001	ioi	balanced	1.131553084	1.341491908	discard
+qwen15-autoresearch-transfer-001	lookup	clean	1.935199946	1.861579001	keep
+qwen15-autoresearch-transfer-001	lookup	token	1.935199946	1.861579001	discard
+qwen15-autoresearch-transfer-001	lookup	balanced	1.935199946	1.861579001	discard
+qwen7-autoresearch-transfer-001	ioi	clean	0.626536742	0.554494470	keep
+qwen7-autoresearch-transfer-001	ioi	token	0.626536742	0.554494470	discard
+qwen7-autoresearch-transfer-001	ioi	balanced	0.626536742	0.554494470	discard
+qwen7-autoresearch-transfer-001	lookup	clean	0.817070693	0.843733817	keep
+qwen7-autoresearch-transfer-001	lookup	token	0.483742952	0.431535304	discard
+qwen7-autoresearch-transfer-001	lookup	balanced	0.817070693	0.843733817	discard

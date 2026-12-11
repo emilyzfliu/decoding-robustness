@@ -1,0 +1,82 @@
+{
+  "ioi-0": {
+    "clean": {
+      "accuracy": 0.96875,
+      "answer_probability": 0.7590395302567885,
+      "count": 32,
+      "mean_logprob": -0.31792742013931274
+    },
+    "shuffle": {
+      "accuracy": 0.9375,
+      "answer_probability": 0.6774358971008705,
+      "count": 32,
+      "mean_logprob": -0.45081627368927
+    },
+    "token": {
+      "accuracy": 0.9375,
+      "answer_probability": 0.6210917056960313,
+      "count": 32,
+      "mean_logprob": -0.572536826133728
+    }
+  },
+  "lookup-16": {
+    "clean": {
+      "accuracy": 0.96875,
+      "answer_probability": 0.3821317109193775,
+      "count": 32,
+      "mean_logprob": -1.046866536140442
+    },
+    "shuffle": {
+      "accuracy": 0.96875,
+      "answer_probability": 0.5649992385477869,
+      "count": 32,
+      "mean_logprob": -0.6551788449287415
+    },
+    "token": {
+      "accuracy": 0.96875,
+      "answer_probability": 0.49824215718660325,
+      "count": 32,
+      "mean_logprob": -0.7931727468967438
+    }
+  },
+  "lookup-32": {
+    "clean": {
+      "accuracy": 0.9375,
+      "answer_probability": 0.5469926362003452,
+      "count": 32,
+      "mean_logprob": -0.7111169695854187
+    },
+    "shuffle": {
+      "accuracy": 0.96875,
+      "answer_probability": 0.5997177626090913,
+      "count": 32,
+      "mean_logprob": -0.5660771131515503
+    },
+    "token": {
+      "accuracy": 0.90625,
+      "answer_probability": 0.5667404325036276,
+      "count": 32,
+      "mean_logprob": -0.7217839658260345
+    }
+  },
+  "lookup-4": {
+    "clean": {
+      "accuracy": 0.9375,
+      "answer_probability": 0.24991990803391018,
+      "count": 32,
+      "mean_logprob": -1.4944939017295837
+    },
+    "shuffle": {
+      "accuracy": 1.0,
+      "answer_probability": 0.4560019869223134,
+      "count": 32,
+      "mean_logprob": -0.8874563872814178
+    },
+    "token": {
+      "accuracy": 0.90625,
+      "answer_probability": 0.34386730951997746,
+      "count": 32,
+      "mean_logprob": -1.2321000695228577
+    }
+  }
+}

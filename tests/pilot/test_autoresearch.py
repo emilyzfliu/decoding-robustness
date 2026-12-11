@@ -1,4 +1,5 @@
 import copy
+import json
 
 import pytest
 import torch
@@ -6,6 +7,7 @@ from transformers import GPT2Config, GPT2LMHeadModel, Qwen2Config, Qwen2ForCausa
 
 from pilot.autoresearch.cache import cached_scores, prepare_batches, validate_intervention
 from pilot.autoresearch.data import donor_indices, make_calibration, make_transfer
+from pilot.autoresearch.evaluate import summarize_task
 from pilot.autoresearch.run import choose_size
 from pilot.autoresearch.selector import choose_candidate, random_control, select_heads
 from pilot.data import make_dataset
@@ -99,3 +101,39 @@ def test_calibration_uses_both_models_and_predeclared_clean_gate():
         b[f"lookup-{n}"]["clean"]["accuracy"] = .5
     with pytest.raises(ValueError):
         choose_size([a, b])
+
+
+def test_relative_improvement_does_not_imply_a_direct_advantage(tmp_path):
+    directory = tmp_path / "test"
+    directory.mkdir()
+    for name in ["clean", "token", "balanced", "layer_random"]:
+        rows = []
+        for split in ["test", "replication"]:
+            for condition in ["clean", "token", "shuffle"]:
+                for pair in [0, 1]:
+                    for order in [0, 1]:
+                        baseline_logprob = -.1 if condition == "clean" else -.2
+                        baseline_correct = not (split == "test" and condition != "clean" and pair == 1 and order == 0)
+                        loss = (2. if condition == "clean" else 1.5) if name in {"clean", "balanced"} else 0.
+                        if name == "token":
+                            loss = 1.
+                        row = {"id": f"{split}-{pair}-{order}", "pair_id": f"{split}-{pair}",
+                               "split": split, "condition": condition, "baseline_logprob": baseline_logprob,
+                               "baseline_margin": 1., "baseline_correct": baseline_correct}
+                        for method in ["resample", "zero"]:
+                            row.update({method + "_logprob": baseline_logprob-loss,
+                                        method + "_margin": 1.-loss, method + "_correct": False})
+                        rows.append(row)
+        (directory / (name + ".json")).write_text(json.dumps({"records": rows, "maximum_control_error": 0.}))
+    result = summarize_task(tmp_path, {})
+    for split in ["test", "replication"]:
+        for condition in ["token", "shuffle"]:
+            for method in ["resample", "zero"]:
+                gaps = result["advantages_over_clean_selection"]["token"][split][condition][method]
+                assert gaps["noisy_advantage"]["mean"] == pytest.approx(-.5)
+                assert gaps["noise_specific_advantage"]["mean"] == pytest.approx(.5)
+                assert gaps["noisy_advantage"]["n"] == 2
+                assert gaps["unchanged_correct_advantage"]["n"] == (1 if split == "test" else 2)
+                assert gaps["degraded_advantage"]["n"] == (1 if split == "test" else 0)
+                if split == "replication":
+                    assert gaps["degraded_advantage"]["mean"] is None

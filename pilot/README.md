@@ -15,6 +15,15 @@ The [FP32 routing/value experiment](reports/2026-12-11-factorization/README.md) 
 clean attention and value restoration separately on fresh noisy prompts. It also
 shows why logit-margin changes need to be checked against full-vocabulary accuracy.
 
+The [bounded autoresearch protocol](autoresearch/program.md) adapts Karpathy's
+fixed-evaluator workflow to clean-to-noisy causal transfer. It downloads a pinned,
+unchanged upstream checkout and uses this repository's locked experiment environment.
+It calibrates registry lookup difficulty, compares three declared selection rules,
+and reserves fresh final prompts and shuffle noise for evaluation after selection.
+The [first completed cycle](reports/2026-12-11-autoresearch/README.md) retained
+clean-only selection in all four model/task cases, including ties; neither
+noise-aware alternative showed a replicated improvement on the final tests.
+
 ## Source and scope
 
 The original implementation is in

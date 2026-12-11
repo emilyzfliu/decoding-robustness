@@ -1,0 +1,288 @@
+[
+  {
+    "archive_sha256": "e5b422cbf2f4ea62f9d2cb8b684ab14beadc7d0a1fbada698635a3c9114b4e24",
+    "attempts": [
+      {
+        "elapsed_seconds": 8.889287483005319,
+        "status": "complete"
+      }
+    ],
+    "config": {
+      "batch_size": 8,
+      "calibration_runs": null,
+      "dtype": "float32",
+      "max_seconds": 3600,
+      "model": "Qwen/Qwen2.5-1.5B",
+      "model_key": "qwen15",
+      "noise_fraction": 0.3,
+      "phase": "calibration",
+      "policies": [
+        "clean",
+        "token",
+        "balanced"
+      ],
+      "protocol": "autoresearch-causal-transfer-v1",
+      "protocol_sha256": "442ca5a6e0d7274e29cc680c3387196b6597508af66fd03c1e7a3828ba7994e8",
+      "registry_records": null,
+      "revision": "8faed761d45a263340a0528343f099c05c9a4323",
+      "selected_heads": 3,
+      "tf32": false,
+      "upstream": {
+        "commit": "228791fb499afffb54b46200aca536f79142f117",
+        "integration": "Adapted experiment workflow; upstream training code is downloaded unchanged and is not executed by this pilot.",
+        "repository": "https://github.com/karpathy/autoresearch.git"
+      },
+      "upstream_spec_sha256": "ba5ed9d924cb3928282fb620605d16a5b09de2789aa8e9c6af25d30445064b2f"
+    },
+    "dataset_sha256": "827fb9e0ba387792a6a392e07441966f7f42509e8d9929c3ee51843433142574",
+    "elapsed_seconds": 8.889287483005319,
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "label": "Qwen 1.5B",
+    "old_query_overlap": 0,
+    "peak_gpu_memory_bytes": 6590592512,
+    "phase": "calibration",
+    "prompt_count": 128,
+    "run_id": "qwen15-autoresearch-calibration-001",
+    "source_commit": "de8437815eca4b67eb56346a568b86ed301c601d",
+    "summary_sha256": "6c53320b16bee8c973207cd22b677ebb9ed79ff347e04bb43b14f421659aac48"
+  },
+  {
+    "archive_sha256": "d9184f1c15ffb7c31a03fa68fb8f6c42dcbfb945ed71c20eb6e1ecd04482ecf3",
+    "attempts": [
+      {
+        "elapsed_seconds": 248.49280209100107,
+        "status": "complete"
+      }
+    ],
+    "config": {
+      "batch_size": 8,
+      "calibration_runs": [
+        "qwen15-autoresearch-calibration-001",
+        "qwen7-autoresearch-calibration-001"
+      ],
+      "dtype": "float32",
+      "max_seconds": 3600,
+      "model": "Qwen/Qwen2.5-1.5B",
+      "model_key": "qwen15",
+      "noise_fraction": 0.3,
+      "phase": "transfer",
+      "policies": [
+        "clean",
+        "token",
+        "balanced"
+      ],
+      "protocol": "autoresearch-causal-transfer-v1",
+      "protocol_sha256": "442ca5a6e0d7274e29cc680c3387196b6597508af66fd03c1e7a3828ba7994e8",
+      "registry_records": 32,
+      "revision": "8faed761d45a263340a0528343f099c05c9a4323",
+      "selected_heads": 3,
+      "tf32": false,
+      "upstream": {
+        "commit": "228791fb499afffb54b46200aca536f79142f117",
+        "integration": "Adapted experiment workflow; upstream training code is downloaded unchanged and is not executed by this pilot.",
+        "repository": "https://github.com/karpathy/autoresearch.git"
+      },
+      "upstream_spec_sha256": "ba5ed9d924cb3928282fb620605d16a5b09de2789aa8e9c6af25d30445064b2f"
+    },
+    "dataset_sha256": "b2b1133473264fe2a11cc441e473177557bedb93e24f4306bc585f11569e349e",
+    "elapsed_seconds": 248.49280209100107,
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "head_overlap": {
+      "ioi": {
+        "balanced": 2,
+        "layer_random": 0,
+        "token": 2
+      },
+      "lookup": {
+        "balanced": 3,
+        "layer_random": 0,
+        "token": 3
+      }
+    },
+    "label": "Qwen 1.5B",
+    "maximum_control_error": 9.059906005859375e-05,
+    "numerical_interpretation_floor": 0.0009059906005859375,
+    "old_query_overlap": 0,
+    "peak_gpu_memory_bytes": 13658950144,
+    "phase": "transfer",
+    "prompt_count": 384,
+    "replicated_token_selection_advantage": {
+      "ioi": {
+        "shuffle": false,
+        "token": false
+      },
+      "lookup": {
+        "shuffle": false,
+        "token": false
+      }
+    },
+    "run_id": "qwen15-autoresearch-transfer-001",
+    "source_commit": "de8437815eca4b67eb56346a568b86ed301c601d",
+    "summary_sha256": "75787486771c36302c57ca0e8a913e492172fb3cde50ffbb0d41f0dc68296ad8"
+  },
+  {
+    "archive_sha256": "2c5c37e94dcfa924c5f90a2df7d1b819cea5b4be23080c726dd58a534b2452a8",
+    "attempts": [
+      {
+        "elapsed_seconds": 34.444700003019534,
+        "status": "complete"
+      }
+    ],
+    "config": {
+      "batch_size": 8,
+      "calibration_runs": null,
+      "dtype": "float32",
+      "max_seconds": 3600,
+      "model": "Qwen/Qwen2.5-7B",
+      "model_key": "qwen7",
+      "noise_fraction": 0.3,
+      "phase": "calibration",
+      "policies": [
+        "clean",
+        "token",
+        "balanced"
+      ],
+      "protocol": "autoresearch-causal-transfer-v1",
+      "protocol_sha256": "442ca5a6e0d7274e29cc680c3387196b6597508af66fd03c1e7a3828ba7994e8",
+      "registry_records": null,
+      "revision": "d149729398750b98c0af14eb82c78cfe92750796",
+      "selected_heads": 3,
+      "tf32": false,
+      "upstream": {
+        "commit": "228791fb499afffb54b46200aca536f79142f117",
+        "integration": "Adapted experiment workflow; upstream training code is downloaded unchanged and is not executed by this pilot.",
+        "repository": "https://github.com/karpathy/autoresearch.git"
+      },
+      "upstream_spec_sha256": "ba5ed9d924cb3928282fb620605d16a5b09de2789aa8e9c6af25d30445064b2f"
+    },
+    "dataset_sha256": "827fb9e0ba387792a6a392e07441966f7f42509e8d9929c3ee51843433142574",
+    "elapsed_seconds": 34.444700003019534,
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "label": "Qwen 7B",
+    "old_query_overlap": 0,
+    "peak_gpu_memory_bytes": 31466128384,
+    "phase": "calibration",
+    "prompt_count": 128,
+    "run_id": "qwen7-autoresearch-calibration-001",
+    "source_commit": "de8437815eca4b67eb56346a568b86ed301c601d",
+    "summary_sha256": "bfd41a7d455ee5f2e7a8b46de6c8a743eb925fc874da673d2aff2e36db882067"
+  },
+  {
+    "archive_sha256": "34c63de67de2ab13fa4022f13c8b075579bac23625ab4a4a1692d4de37bad2a8",
+    "attempts": [
+      {
+        "elapsed_seconds": 26.279431640985422,
+        "status": "interrupted"
+      },
+      {
+        "elapsed_seconds": 685.590732489014,
+        "status": "complete"
+      }
+    ],
+    "config": {
+      "batch_size": 8,
+      "calibration_runs": [
+        "qwen15-autoresearch-calibration-001",
+        "qwen7-autoresearch-calibration-001"
+      ],
+      "dtype": "float32",
+      "max_seconds": 3600,
+      "model": "Qwen/Qwen2.5-7B",
+      "model_key": "qwen7",
+      "noise_fraction": 0.3,
+      "phase": "transfer",
+      "policies": [
+        "clean",
+        "token",
+        "balanced"
+      ],
+      "protocol": "autoresearch-causal-transfer-v1",
+      "protocol_sha256": "442ca5a6e0d7274e29cc680c3387196b6597508af66fd03c1e7a3828ba7994e8",
+      "registry_records": 32,
+      "revision": "d149729398750b98c0af14eb82c78cfe92750796",
+      "selected_heads": 3,
+      "tf32": false,
+      "upstream": {
+        "commit": "228791fb499afffb54b46200aca536f79142f117",
+        "integration": "Adapted experiment workflow; upstream training code is downloaded unchanged and is not executed by this pilot.",
+        "repository": "https://github.com/karpathy/autoresearch.git"
+      },
+      "upstream_spec_sha256": "ba5ed9d924cb3928282fb620605d16a5b09de2789aa8e9c6af25d30445064b2f"
+    },
+    "dataset_sha256": "b2b1133473264fe2a11cc441e473177557bedb93e24f4306bc585f11569e349e",
+    "elapsed_seconds": 711.8701641299995,
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "head_overlap": {
+      "ioi": {
+        "balanced": 3,
+        "layer_random": 0,
+        "token": 3
+      },
+      "lookup": {
+        "balanced": 3,
+        "layer_random": 0,
+        "token": 2
+      }
+    },
+    "label": "Qwen 7B",
+    "maximum_control_error": 4.482269287109375e-05,
+    "numerical_interpretation_floor": 0.0004482269287109375,
+    "old_query_overlap": 0,
+    "peak_gpu_memory_bytes": 45667770880,
+    "phase": "transfer",
+    "prompt_count": 384,
+    "replicated_token_selection_advantage": {
+      "ioi": {
+        "shuffle": false,
+        "token": false
+      },
+      "lookup": {
+        "shuffle": false,
+        "token": false
+      }
+    },
+    "resume_validation": {
+      "all_byte_identical": true,
+      "completed_files_preserved": 33,
+      "file_sha256": {
+        "ioi/discovery/l00_h00.json": "9f31475609d98d2044a10f6180cbb71146bdaa8cb8cc094ac8d2ee31fcf69dbe",
+        "ioi/discovery/l00_h01.json": "cd99f7d894e30590bc8e88c477bb8876f0c6c4e543f89b500ae8fe674071affd",
+        "ioi/discovery/l00_h02.json": "a5514a7054729fc4468d4132e716d3fda64346950ec25a4e49b5100bb56543cb",
+        "ioi/discovery/l00_h03.json": "680d57386981a2471b3bb6576e4c00cc0884a9c2373378b4c5de6cf3cdcc8e82",
+        "ioi/discovery/l00_h04.json": "13f9533d7c7a46fc0cd85d508beaf70eabe892a5ecab1af66f02bddedcc6ba56",
+        "ioi/discovery/l00_h05.json": "3d61d445ecaff3501849a276e17b80b38a767ac3f95f3a17620776ea2400eae7",
+        "ioi/discovery/l00_h06.json": "5c2cf556822dce49ca373ec336e14fbf6cd55e8c3c39fe78ab971c9e90131529",
+        "ioi/discovery/l00_h07.json": "2fd6cb4e67f3670cf5b5adea7e9932ce0c9617d0a62a8543ae6dd62aea00e615",
+        "ioi/discovery/l00_h08.json": "99b18688782bf95574b3c3fb0a22436cfec78b38dcd7d3eb32766cef5058450a",
+        "ioi/discovery/l00_h09.json": "56c4ecc7c12afbdc8b687a22b2483409bccec0ba5405eb0ed234cac2715f7203",
+        "ioi/discovery/l00_h10.json": "fcec4fd1a25f8c34b6031ee540a9dd88b173d3b2e22ae8b6fd988c0c92293340",
+        "ioi/discovery/l00_h11.json": "06db4e16ba3f10c32ccad51f46bbfc3808388545739490d0088e34812c274ca6",
+        "ioi/discovery/l00_h12.json": "46d238da9b9059cfacd637f7ab7e78554e2588c37a2bbebf4c49bdeea0b11c16",
+        "ioi/discovery/l00_h13.json": "15bda988399d5dca81af43ba7614fe8cd8ca58a4539bcde50c18ed34cf5cfb80",
+        "ioi/discovery/l00_h14.json": "b44db919dd44c4069b505a5b87a30636a45bd649c9e989716549b8e68751ecd3",
+        "ioi/discovery/l00_h15.json": "7bbada01a4272dc539fc932e0c0314c458b1a3d066ed01fac6a28063d0c708c2",
+        "ioi/discovery/l00_h16.json": "2f31685f25916700cc9514fa2dc50abca011cb04eeaa68398283fcb261cff030",
+        "ioi/discovery/l00_h17.json": "925dbe3fb5bb3cf91de8aeb46168bb65988d67f557c02501617b0c15553aba7c",
+        "ioi/discovery/l00_h18.json": "73e3666576110b3122cb514c4e571981c75f381e388a0889d416e05ce56ceeaf",
+        "ioi/discovery/l00_h19.json": "d5bce3180e7c908283645465ee37c4eb253f2c78a9663a2f511fba03e10aa42c",
+        "ioi/discovery/l00_h20.json": "67adf953f2155728573d0e95bce65815dc83d071be9d2a13409727ab66c70afe",
+        "ioi/discovery/l00_h21.json": "b6d48fe234de1caa000d1709b7c97bd59cc6060f12d9833e2af5bd6a6a33d086",
+        "ioi/discovery/l00_h22.json": "a0022903526889c5065d42b520801c33ba3f0bf1df66786ac17c1600473f2f98",
+        "ioi/discovery/l00_h23.json": "e579fc16aa38158f2e2af68a091fb1bbe06462cb68467a6873a4c1e786e0ed8c",
+        "ioi/discovery/l00_h24.json": "be0d2b9344b1c072bef67ff7985dc27979da4514deaf6a7f87b269c7c4a4c644",
+        "ioi/discovery/l00_h25.json": "ef725569b1534e5643571004cc1eda78c11d6347a1b18e08b9f4a8d70c968c0e",
+        "ioi/discovery/l00_h26.json": "0315445d7a6318eeffac6d3f34b693e4db5b17f24225797d81572b0e5ed3ef54",
+        "ioi/discovery/l00_h27.json": "946a6ea6aa3be651a9523944e6c5e388fc79ccd54168b0200d2cd4310492de03",
+        "ioi/discovery/l01_h00.json": "1a93425d7d308875c887f4e10f06c0f5bc68c89ea69bb7a52ddc7751b6b97fee",
+        "ioi/discovery/l01_h01.json": "d075af21d3cd76aed4a7ee0edc9e310bda69d89648d97510e2a613bf0fb21719",
+        "ioi/discovery/l01_h02.json": "10a9594dfa656901f6d86bd0ee58987d9a2650060d913786397f4614b2335e92",
+        "ioi/discovery/l01_h03.json": "7420ac497faa7b1870bd48aa95b1b89843da4cbaba15b3f890d1d40f9ab4bd26",
+        "ioi/discovery/l01_h04.json": "bb5852130c0534c0806dea80aeb101a99cb6349cd35c5ce82eac83d0ca553a90"
+      },
+      "method": "SIGTERM followed by strict --resume"
+    },
+    "run_id": "qwen7-autoresearch-transfer-001",
+    "source_commit": "de8437815eca4b67eb56346a568b86ed301c601d",
+    "summary_sha256": "c5a070206099ec1e32262402735b794e77a8d6c749db20e050a1207d783dc738"
+  }
+]

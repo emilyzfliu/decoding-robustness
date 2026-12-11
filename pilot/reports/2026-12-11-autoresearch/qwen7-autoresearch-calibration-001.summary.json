@@ -1,0 +1,82 @@
+{
+  "ioi-0": {
+    "clean": {
+      "accuracy": 0.9375,
+      "answer_probability": 0.7331872914106284,
+      "count": 32,
+      "mean_logprob": -0.3459393084049225
+    },
+    "shuffle": {
+      "accuracy": 1.0,
+      "answer_probability": 0.7417172362838353,
+      "count": 32,
+      "mean_logprob": -0.30881378054618835
+    },
+    "token": {
+      "accuracy": 1.0,
+      "answer_probability": 0.6900330680747963,
+      "count": 32,
+      "mean_logprob": -0.38537919521331787
+    }
+  },
+  "lookup-16": {
+    "clean": {
+      "accuracy": 1.0,
+      "answer_probability": 0.6743191559844985,
+      "count": 32,
+      "mean_logprob": -0.4129110872745514
+    },
+    "shuffle": {
+      "accuracy": 1.0,
+      "answer_probability": 0.6982709349447696,
+      "count": 32,
+      "mean_logprob": -0.3755423426628113
+    },
+    "token": {
+      "accuracy": 1.0,
+      "answer_probability": 0.721535223713825,
+      "count": 32,
+      "mean_logprob": -0.34158647060394287
+    }
+  },
+  "lookup-32": {
+    "clean": {
+      "accuracy": 1.0,
+      "answer_probability": 0.6934288699050701,
+      "count": 32,
+      "mean_logprob": -0.3760712742805481
+    },
+    "shuffle": {
+      "accuracy": 1.0,
+      "answer_probability": 0.728443176696844,
+      "count": 32,
+      "mean_logprob": -0.3253175616264343
+    },
+    "token": {
+      "accuracy": 1.0,
+      "answer_probability": 0.7517538637223429,
+      "count": 32,
+      "mean_logprob": -0.29672616720199585
+    }
+  },
+  "lookup-4": {
+    "clean": {
+      "accuracy": 1.0,
+      "answer_probability": 0.5778480351150852,
+      "count": 32,
+      "mean_logprob": -0.5730177760124207
+    },
+    "shuffle": {
+      "accuracy": 1.0,
+      "answer_probability": 0.5861086139554432,
+      "count": 32,
+      "mean_logprob": -0.5477378964424133
+    },
+    "token": {
+      "accuracy": 1.0,
+      "answer_probability": 0.6861436601861516,
+      "count": 32,
+      "mean_logprob": -0.3925982713699341
+    }
+  }
+}
