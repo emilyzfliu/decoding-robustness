@@ -23,5 +23,8 @@ elif [[ "${1:-}" == --functional ]]; then
 elif [[ "${1:-}" == --factorize ]]; then
   entry=pilot.factorization_run
   shift
+elif [[ "${1:-}" == --autoresearch ]]; then
+  entry=pilot.autoresearch.run
+  shift
 fi
 exec "$DR_WORKSPACE/venv/bin/python" -m "$entry" "$@"
