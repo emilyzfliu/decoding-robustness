@@ -103,19 +103,21 @@ def test_calibration_uses_both_models_and_predeclared_clean_gate():
         choose_size([a, b])
 
 
-def test_relative_improvement_does_not_imply_a_direct_advantage(tmp_path):
+@pytest.mark.parametrize("conditions,alternative", [(("clean", "token", "shuffle"), "token"),
+                                                   (("clean", "paraphrase", "layout"), "paraphrase")])
+def test_relative_improvement_does_not_imply_a_direct_advantage(tmp_path, conditions, alternative):
     directory = tmp_path / "test"
     directory.mkdir()
-    for name in ["clean", "token", "balanced", "layer_random"]:
+    for name in ["clean", alternative, "balanced", "layer_random"]:
         rows = []
         for split in ["test", "replication"]:
-            for condition in ["clean", "token", "shuffle"]:
+            for condition in conditions:
                 for pair in [0, 1]:
                     for order in [0, 1]:
                         baseline_logprob = -.1 if condition == "clean" else -.2
                         baseline_correct = not (split == "test" and condition != "clean" and pair == 1 and order == 0)
                         loss = (2. if condition == "clean" else 1.5) if name in {"clean", "balanced"} else 0.
-                        if name == "token":
+                        if name == alternative:
                             loss = 1.
                         row = {"id": f"{split}-{pair}-{order}", "pair_id": f"{split}-{pair}",
                                "split": split, "condition": condition, "baseline_logprob": baseline_logprob,
@@ -125,11 +127,11 @@ def test_relative_improvement_does_not_imply_a_direct_advantage(tmp_path):
                                         method + "_margin": 1.-loss, method + "_correct": False})
                         rows.append(row)
         (directory / (name + ".json")).write_text(json.dumps({"records": rows, "maximum_control_error": 0.}))
-    result = summarize_task(tmp_path, {})
+    result = summarize_task(tmp_path, {}, conditions, (alternative, "balanced", "layer_random"))
     for split in ["test", "replication"]:
-        for condition in ["token", "shuffle"]:
+        for condition in conditions[1:]:
             for method in ["resample", "zero"]:
-                gaps = result["advantages_over_clean_selection"]["token"][split][condition][method]
+                gaps = result["advantages_over_clean_selection"][alternative][split][condition][method]
                 assert gaps["noisy_advantage"]["mean"] == pytest.approx(-.5)
                 assert gaps["noise_specific_advantage"]["mean"] == pytest.approx(.5)
                 assert gaps["noisy_advantage"]["n"] == 2

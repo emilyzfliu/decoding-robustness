@@ -26,5 +26,8 @@ elif [[ "${1:-}" == --factorize ]]; then
 elif [[ "${1:-}" == --autoresearch ]]; then
   entry=pilot.autoresearch.run
   shift
+elif [[ "${1:-}" == --format-transfer ]]; then
+  entry=pilot.autoresearch.format_run
+  shift
 fi
 exec "$DR_WORKSPACE/venv/bin/python" -m "$entry" "$@"

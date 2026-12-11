@@ -60,32 +60,33 @@ def measure(model, adapter, batches, banks, bank_rows, headsets, directory, meth
             print(f"{directory.parent.name}/{directory.name}: {index}/{len(headsets)} {name} ({time.monotonic()-started:.1f}s)", flush=True)
 
 
-def read_discovery(directory):
+def read_discovery(directory, conditions=("clean", "token")):
     ranking = []
     for path in sorted(directory.glob("*.json")):
         result = json.loads(path.read_text())
         l, h = result["heads"][0]
         ranking.append({"layer": l, "head": h, **{kind: float(np.mean(pair_values(
                           [r for r in result["records"] if r["condition"] == kind], cost)))
-                          for kind in ["clean", "token"]}})
+                          for kind in conditions}})
     return ranking
 
 
-def validation_scores(directory, policies):
+def validation_scores(directory, policies, conditions=("clean", "token")):
     return {name: {kind + "_cost": float(np.mean(pair_values(
                 [r for r in json.loads((directory / (name + ".json")).read_text())["records"]
-                 if r["condition"] == kind], cost))) for kind in ["clean", "token"]}
+                 if r["condition"] == kind], cost))) for kind in conditions}
             for name in policies}
 
 
-def summarize_task(directory, selection):
+def summarize_task(directory, selection, conditions=("clean", "token", "shuffle"),
+                   alternatives=("token", "balanced", "layer_random")):
     raw = {p.stem: json.loads(p.read_text()) for p in (directory / "test").glob("*.json")}
     summaries, gaps = {}, {}
     for name, result in raw.items():
         summaries[name] = {}
         for split in ["test", "replication"]:
             summaries[name][split] = {}
-            for kind in ["clean", "token", "shuffle"]:
+            for kind in conditions:
                 rows = [r for r in result["records"] if r["split"] == split and r["condition"] == kind]
                 summaries[name][split][kind] = {
                     "pairs": len(rows) // 2,
@@ -95,13 +96,13 @@ def summarize_task(directory, selection):
                         for metric in ["logprob", "probability", "correct", "margin"]}
                         for method in ["resample", "zero"]}}
     baseline = {(r["id"], r["condition"]): r for r in raw["clean"]["records"]}
-    for name in ["token", "balanced", "layer_random"]:
+    for name in alternatives:
         gaps[name] = {}
         for split in ["test", "replication"]:
             gaps[name][split] = {}
             selected = [r for r in raw[name]["records"] if r["split"] == split]
             by_id = {(r["id"], r["condition"]): r for r in selected}
-            for kind in ["token", "shuffle"]:
+            for kind in conditions[1:]:
                 rows = [r for r in selected if r["condition"] == kind]
                 paired = {}
                 for r in rows:
