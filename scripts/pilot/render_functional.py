@@ -85,16 +85,22 @@ def build(archive_dir, output_dir):
             individual_checks[name] = positive_in_both_draws(summary["groups"][name])
         for row in selection["discovery_ranking"]:
             discovery_rows.append({"run_id": run_id, **row})
+        attempts = [json.loads(value) for key, value in files.items()
+                    if key.startswith(prefix + "attempt-") and key.endswith(".json")]
         entry = {"run_id": run_id, "label": label, "source_commit": manifest["git_commit"],
                  "config": manifest["config"], "dataset_sha256": manifest["dataset_sha256"],
                  "archive_sha256": checksum, "summary_sha256": hashlib.sha256(raw("summary.json")).hexdigest(),
-                 "elapsed_seconds": status["elapsed_seconds"], "peak_gpu_memory_bytes": status["peak_gpu_memory_bytes"],
+                 "elapsed_seconds": sum(attempt["elapsed_seconds"] for attempt in attempts),
+                 "attempts": [{key: attempt[key] for key in ["status", "elapsed_seconds"]} for attempt in attempts],
+                 "peak_gpu_memory_bytes": max(attempt["peak_gpu_memory_bytes"] for attempt in attempts),
                  "gpu": status["gpu"], "no_op_max_margin_error": summary["maximum_no_op_margin_error"],
                  "prompt_count": len(dataset), "old_query_overlap": 0,
                  "selected_groups": selection["groups"],
                  "functional_group_positive_both_draws": positive_in_both_draws(summary["groups"]["group_functional"]),
                  "functional_individuals_positive_both_draws": individual_checks,
                  "functional_minus_control": comparisons}
+        if prefix + "resume_validation.json" in files:
+            entry["resume_validation"] = read("resume_validation.json")
         evidence.append(entry)
         print(label, "functional", json.dumps(summary["groups"]["group_functional"]),
               "selected", selection["groups"]["functional"], "individuals", individual_checks)
