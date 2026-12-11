@@ -11,6 +11,9 @@ hypothesis; larger vocabulary samples did not reveal a strong recovery associati
 The subsequent [functional source-routing test](reports/2026-12-11-functional/README.md)
 finds replicated transfer effects on fresh prompts. Its relationship to natural robustness
 remains unproven; see the report before treating a successful forced intervention as a benefit.
+The [FP32 routing/value experiment](reports/2026-12-11-factorization/README.md) tests
+clean attention and value restoration separately on fresh noisy prompts. It also
+shows why logit-margin changes need to be checked against full-vocabulary accuracy.
 
 ## Source and scope
 

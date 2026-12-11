@@ -1,0 +1,3072 @@
+{
+  "gpt2-factorization-001": {
+    "conditions": {
+      "shuffle": {
+        "group_functional": {
+          "confirmation": {
+            "both": {
+              "answer_over_distractor_rate": 0.8828125,
+              "mean_answer_logprob": -2.7266887426376343,
+              "mean_margin": 2.019095927476883
+            },
+            "clean": {
+              "answer_over_distractor_rate": 0.875,
+              "mean_answer_logprob": -2.7536582350730896,
+              "mean_margin": 2.063747316598892
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 0.890625,
+              "mean_answer_logprob": -2.7417048513889313,
+              "mean_margin": 1.994922399520874
+            },
+            "routing": {
+              "answer_over_distractor_rate": 0.8828125,
+              "mean_answer_logprob": -2.7352112233638763,
+              "mean_margin": 2.0122162103652954
+            },
+            "values": {
+              "answer_over_distractor_rate": 0.890625,
+              "mean_answer_logprob": -2.733241766691208,
+              "mean_margin": 2.0035337805747986
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 0.921875,
+              "mean_answer_logprob": -3.908200204372406,
+              "mean_margin": 2.021452635526657
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 0.921875,
+              "mean_answer_logprob": -3.844120055437088,
+              "mean_margin": 1.9696910977363586
+            }
+          },
+          "replication": {
+            "both": {
+              "answer_over_distractor_rate": 0.9609375,
+              "mean_answer_logprob": -2.1912823617458344,
+              "mean_margin": 2.3848724961280823
+            },
+            "clean": {
+              "answer_over_distractor_rate": 0.9609375,
+              "mean_answer_logprob": -2.2030898332595825,
+              "mean_margin": 2.4416494965553284
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 0.953125,
+              "mean_answer_logprob": -2.191129297018051,
+              "mean_margin": 2.3706239461898804
+            },
+            "routing": {
+              "answer_over_distractor_rate": 0.953125,
+              "mean_answer_logprob": -2.1949776709079742,
+              "mean_margin": 2.3769868314266205
+            },
+            "values": {
+              "answer_over_distractor_rate": 0.953125,
+              "mean_answer_logprob": -2.1838876008987427,
+              "mean_margin": 2.381257176399231
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 0.9453125,
+              "mean_answer_logprob": -3.217831790447235,
+              "mean_margin": 2.5676911771297455
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 0.9453125,
+              "mean_answer_logprob": -3.169000208377838,
+              "mean_margin": 2.4960060715675354
+            }
+          }
+        },
+        "group_known_name_movers": {
+          "confirmation": {
+            "both": {
+              "answer_over_distractor_rate": 0.8828125,
+              "mean_answer_logprob": -2.72719544172287,
+              "mean_margin": 2.00900399684906
+            },
+            "clean": {
+              "answer_over_distractor_rate": 0.875,
+              "mean_answer_logprob": -2.7536582350730896,
+              "mean_margin": 2.063747316598892
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 0.890625,
+              "mean_answer_logprob": -2.7417048513889313,
+              "mean_margin": 1.994922399520874
+            },
+            "routing": {
+              "answer_over_distractor_rate": 0.8828125,
+              "mean_answer_logprob": -2.7412068247795105,
+              "mean_margin": 2.0022664964199066
+            },
+            "values": {
+              "answer_over_distractor_rate": 0.8828125,
+              "mean_answer_logprob": -2.7318776547908783,
+              "mean_margin": 2.002709060907364
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 0.8671875,
+              "mean_answer_logprob": -3.043187737464905,
+              "mean_margin": 2.0308002829551697
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 0.859375,
+              "mean_answer_logprob": -3.0360074937343597,
+              "mean_margin": 1.9349146485328674
+            }
+          },
+          "replication": {
+            "both": {
+              "answer_over_distractor_rate": 0.9453125,
+              "mean_answer_logprob": -2.1800601184368134,
+              "mean_margin": 2.3733169436454773
+            },
+            "clean": {
+              "answer_over_distractor_rate": 0.9609375,
+              "mean_answer_logprob": -2.2030898332595825,
+              "mean_margin": 2.4416494965553284
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 0.953125,
+              "mean_answer_logprob": -2.191129297018051,
+              "mean_margin": 2.3706239461898804
+            },
+            "routing": {
+              "answer_over_distractor_rate": 0.9453125,
+              "mean_answer_logprob": -2.1934645771980286,
+              "mean_margin": 2.3682574331760406
+            },
+            "values": {
+              "answer_over_distractor_rate": 0.9453125,
+              "mean_answer_logprob": -2.177582174539566,
+              "mean_margin": 2.379371017217636
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 0.9609375,
+              "mean_answer_logprob": -2.514797866344452,
+              "mean_margin": 2.442716360092163
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 0.953125,
+              "mean_answer_logprob": -2.51285257935524,
+              "mean_margin": 2.333005368709564
+            }
+          }
+        },
+        "group_known_negative_heads": {
+          "confirmation": {
+            "both": {
+              "answer_over_distractor_rate": 0.890625,
+              "mean_answer_logprob": -2.7254984080791473,
+              "mean_margin": 1.9839399456977844
+            },
+            "clean": {
+              "answer_over_distractor_rate": 0.875,
+              "mean_answer_logprob": -2.7536582350730896,
+              "mean_margin": 2.063747316598892
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 0.890625,
+              "mean_answer_logprob": -2.7417048513889313,
+              "mean_margin": 1.994922399520874
+            },
+            "routing": {
+              "answer_over_distractor_rate": 0.890625,
+              "mean_answer_logprob": -2.714768171310425,
+              "mean_margin": 1.9966265857219696
+            },
+            "values": {
+              "answer_over_distractor_rate": 0.8828125,
+              "mean_answer_logprob": -2.756419390439987,
+              "mean_margin": 1.9821597635746002
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 0.875,
+              "mean_answer_logprob": -1.8715633153915405,
+              "mean_margin": 3.060288369655609
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 0.8828125,
+              "mean_answer_logprob": -1.8517220318317413,
+              "mean_margin": 2.9609842598438263
+            }
+          },
+          "replication": {
+            "both": {
+              "answer_over_distractor_rate": 0.9453125,
+              "mean_answer_logprob": -2.1858614087104797,
+              "mean_margin": 2.3658144176006317
+            },
+            "clean": {
+              "answer_over_distractor_rate": 0.9609375,
+              "mean_answer_logprob": -2.2030898332595825,
+              "mean_margin": 2.4416494965553284
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 0.953125,
+              "mean_answer_logprob": -2.191129297018051,
+              "mean_margin": 2.3706239461898804
+            },
+            "routing": {
+              "answer_over_distractor_rate": 0.9453125,
+              "mean_answer_logprob": -2.172570616006851,
+              "mean_margin": 2.391377031803131
+            },
+            "values": {
+              "answer_over_distractor_rate": 0.953125,
+              "mean_answer_logprob": -2.2076580822467804,
+              "mean_margin": 2.3437735438346863
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 0.8984375,
+              "mean_answer_logprob": -1.3035797774791718,
+              "mean_margin": 3.6320810317993164
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 0.890625,
+              "mean_answer_logprob": -1.319778323173523,
+              "mean_margin": 3.5301041901111603
+            }
+          }
+        },
+        "group_layer_random": {
+          "confirmation": {
+            "both": {
+              "answer_over_distractor_rate": 0.8828125,
+              "mean_answer_logprob": -2.7385525703430176,
+              "mean_margin": 1.990958571434021
+            },
+            "clean": {
+              "answer_over_distractor_rate": 0.875,
+              "mean_answer_logprob": -2.7536582350730896,
+              "mean_margin": 2.063747316598892
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 0.890625,
+              "mean_answer_logprob": -2.7417048513889313,
+              "mean_margin": 1.994922399520874
+            },
+            "routing": {
+              "answer_over_distractor_rate": 0.890625,
+              "mean_answer_logprob": -2.7429809272289276,
+              "mean_margin": 1.9886282682418823
+            },
+            "values": {
+              "answer_over_distractor_rate": 0.8828125,
+              "mean_answer_logprob": -2.7387635111808777,
+              "mean_margin": 1.9960408210754395
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 0.8515625,
+              "mean_answer_logprob": -2.925143986940384,
+              "mean_margin": 1.9120972156524658
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 0.8671875,
+              "mean_answer_logprob": -2.9044840931892395,
+              "mean_margin": 1.8390462398529053
+            }
+          },
+          "replication": {
+            "both": {
+              "answer_over_distractor_rate": 0.953125,
+              "mean_answer_logprob": -2.191902279853821,
+              "mean_margin": 2.3652391731739044
+            },
+            "clean": {
+              "answer_over_distractor_rate": 0.9609375,
+              "mean_answer_logprob": -2.2030898332595825,
+              "mean_margin": 2.4416494965553284
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 0.953125,
+              "mean_answer_logprob": -2.191129297018051,
+              "mean_margin": 2.3706239461898804
+            },
+            "routing": {
+              "answer_over_distractor_rate": 0.953125,
+              "mean_answer_logprob": -2.1943545043468475,
+              "mean_margin": 2.361033618450165
+            },
+            "values": {
+              "answer_over_distractor_rate": 0.9453125,
+              "mean_answer_logprob": -2.1871545016765594,
+              "mean_margin": 2.375930607318878
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 0.953125,
+              "mean_answer_logprob": -2.3719045221805573,
+              "mean_margin": 2.2593806385993958
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 0.9375,
+              "mean_answer_logprob": -2.3552244901657104,
+              "mean_margin": 2.1835005283355713
+            }
+          }
+        },
+        "group_raw_copying": {
+          "confirmation": {
+            "both": {
+              "answer_over_distractor_rate": 0.890625,
+              "mean_answer_logprob": -2.749709367752075,
+              "mean_margin": 1.996508151292801
+            },
+            "clean": {
+              "answer_over_distractor_rate": 0.875,
+              "mean_answer_logprob": -2.7536582350730896,
+              "mean_margin": 2.063747316598892
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 0.890625,
+              "mean_answer_logprob": -2.7417048513889313,
+              "mean_margin": 1.994922399520874
+            },
+            "routing": {
+              "answer_over_distractor_rate": 0.890625,
+              "mean_answer_logprob": -2.728383630514145,
+              "mean_margin": 1.9945041835308075
+            },
+            "values": {
+              "answer_over_distractor_rate": 0.8828125,
+              "mean_answer_logprob": -2.7644686698913574,
+              "mean_margin": 1.9972034990787506
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 0.875,
+              "mean_answer_logprob": -2.2872619926929474,
+              "mean_margin": 2.2776982486248016
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 0.8671875,
+              "mean_answer_logprob": -2.306204855442047,
+              "mean_margin": 2.197611778974533
+            }
+          },
+          "replication": {
+            "both": {
+              "answer_over_distractor_rate": 0.953125,
+              "mean_answer_logprob": -2.19262957572937,
+              "mean_margin": 2.3729454576969147
+            },
+            "clean": {
+              "answer_over_distractor_rate": 0.9609375,
+              "mean_answer_logprob": -2.2030898332595825,
+              "mean_margin": 2.4416494965553284
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 0.953125,
+              "mean_answer_logprob": -2.191129297018051,
+              "mean_margin": 2.3706239461898804
+            },
+            "routing": {
+              "answer_over_distractor_rate": 0.9375,
+              "mean_answer_logprob": -2.1772249042987823,
+              "mean_margin": 2.3768566250801086
+            },
+            "values": {
+              "answer_over_distractor_rate": 0.953125,
+              "mean_answer_logprob": -2.2070611715316772,
+              "mean_margin": 2.3662163615226746
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 0.9453125,
+              "mean_answer_logprob": -1.7407549917697906,
+              "mean_margin": 2.610388845205307
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 0.921875,
+              "mean_answer_logprob": -1.7556440234184265,
+              "mean_margin": 2.5317386984825134
+            }
+          }
+        },
+        "l10_h00": {
+          "confirmation": {
+            "both": {
+              "answer_over_distractor_rate": 0.8828125,
+              "mean_answer_logprob": -2.7363535165786743,
+              "mean_margin": 2.0042871832847595
+            },
+            "clean": {
+              "answer_over_distractor_rate": 0.875,
+              "mean_answer_logprob": -2.7536582350730896,
+              "mean_margin": 2.063747316598892
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 0.890625,
+              "mean_answer_logprob": -2.7417048513889313,
+              "mean_margin": 1.994922399520874
+            },
+            "routing": {
+              "answer_over_distractor_rate": 0.8828125,
+              "mean_answer_logprob": -2.7394987642765045,
+              "mean_margin": 2.0014359652996063
+            },
+            "values": {
+              "answer_over_distractor_rate": 0.890625,
+              "mean_answer_logprob": -2.739618420600891,
+              "mean_margin": 1.9977377355098724
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 0.8671875,
+              "mean_answer_logprob": -2.958421140909195,
+              "mean_margin": 1.8903303146362305
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 0.859375,
+              "mean_answer_logprob": -2.9502188563346863,
+              "mean_margin": 1.8180401623249054
+            }
+          },
+          "replication": {
+            "both": {
+              "answer_over_distractor_rate": 0.953125,
+              "mean_answer_logprob": -2.1873617470264435,
+              "mean_margin": 2.373099595308304
+            },
+            "clean": {
+              "answer_over_distractor_rate": 0.9609375,
+              "mean_answer_logprob": -2.2030898332595825,
+              "mean_margin": 2.4416494965553284
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 0.953125,
+              "mean_answer_logprob": -2.191129297018051,
+              "mean_margin": 2.3706239461898804
+            },
+            "routing": {
+              "answer_over_distractor_rate": 0.953125,
+              "mean_answer_logprob": -2.190309911966324,
+              "mean_margin": 2.370087206363678
+            },
+            "values": {
+              "answer_over_distractor_rate": 0.953125,
+              "mean_answer_logprob": -2.186722368001938,
+              "mean_margin": 2.3757402896881104
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 0.9609375,
+              "mean_answer_logprob": -2.401742935180664,
+              "mean_margin": 2.25482776761055
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 0.953125,
+              "mean_answer_logprob": -2.3941694498062134,
+              "mean_margin": 2.1786026060581207
+            }
+          }
+        },
+        "l11_h01": {
+          "confirmation": {
+            "both": {
+              "answer_over_distractor_rate": 0.890625,
+              "mean_answer_logprob": -2.7421840131282806,
+              "mean_margin": 2.0016330182552338
+            },
+            "clean": {
+              "answer_over_distractor_rate": 0.875,
+              "mean_answer_logprob": -2.7536582350730896,
+              "mean_margin": 2.063747316598892
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 0.890625,
+              "mean_answer_logprob": -2.7417048513889313,
+              "mean_margin": 1.994922399520874
+            },
+            "routing": {
+              "answer_over_distractor_rate": 0.8828125,
+              "mean_answer_logprob": -2.7471071779727936,
+              "mean_margin": 1.9969758689403534
+            },
+            "values": {
+              "answer_over_distractor_rate": 0.890625,
+              "mean_answer_logprob": -2.7372706532478333,
+              "mean_margin": 2.000100612640381
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 0.8828125,
+              "mean_answer_logprob": -2.96171897649765,
+              "mean_margin": 2.0644262433052063
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 0.8984375,
+              "mean_answer_logprob": -2.94105327129364,
+              "mean_margin": 2.0035406351089478
+            }
+          },
+          "replication": {
+            "both": {
+              "answer_over_distractor_rate": 0.953125,
+              "mean_answer_logprob": -2.1937806606292725,
+              "mean_margin": 2.375435620546341
+            },
+            "clean": {
+              "answer_over_distractor_rate": 0.9609375,
+              "mean_answer_logprob": -2.2030898332595825,
+              "mean_margin": 2.4416494965553284
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 0.953125,
+              "mean_answer_logprob": -2.191129297018051,
+              "mean_margin": 2.3706239461898804
+            },
+            "routing": {
+              "answer_over_distractor_rate": 0.9453125,
+              "mean_answer_logprob": -2.196755290031433,
+              "mean_margin": 2.3732637465000153
+            },
+            "values": {
+              "answer_over_distractor_rate": 0.953125,
+              "mean_answer_logprob": -2.1880177557468414,
+              "mean_margin": 2.3728658854961395
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 0.9765625,
+              "mean_answer_logprob": -2.4067656695842743,
+              "mean_margin": 2.4223037660121918
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 0.9609375,
+              "mean_answer_logprob": -2.3873741924762726,
+              "mean_margin": 2.356948882341385
+            }
+          }
+        },
+        "l11_h02": {
+          "confirmation": {
+            "both": {
+              "answer_over_distractor_rate": 0.890625,
+              "mean_answer_logprob": -2.7301641702651978,
+              "mean_margin": 1.997992992401123
+            },
+            "clean": {
+              "answer_over_distractor_rate": 0.875,
+              "mean_answer_logprob": -2.7536582350730896,
+              "mean_margin": 2.063747316598892
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 0.890625,
+              "mean_answer_logprob": -2.7417048513889313,
+              "mean_margin": 1.994922399520874
+            },
+            "routing": {
+              "answer_over_distractor_rate": 0.890625,
+              "mean_answer_logprob": -2.732358396053314,
+              "mean_margin": 1.9994972348213196
+            },
+            "values": {
+              "answer_over_distractor_rate": 0.890625,
+              "mean_answer_logprob": -2.7391172349452972,
+              "mean_margin": 1.9947137832641602
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 0.890625,
+              "mean_answer_logprob": -3.0836497247219086,
+              "mean_margin": 2.2338829338550568
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 0.890625,
+              "mean_answer_logprob": -3.0471111834049225,
+              "mean_margin": 2.160141348838806
+            }
+          },
+          "replication": {
+            "both": {
+              "answer_over_distractor_rate": 0.9609375,
+              "mean_answer_logprob": -2.1902061998844147,
+              "mean_margin": 2.3749988079071045
+            },
+            "clean": {
+              "answer_over_distractor_rate": 0.9609375,
+              "mean_answer_logprob": -2.2030898332595825,
+              "mean_margin": 2.4416494965553284
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 0.953125,
+              "mean_answer_logprob": -2.191129297018051,
+              "mean_margin": 2.3706239461898804
+            },
+            "routing": {
+              "answer_over_distractor_rate": 0.953125,
+              "mean_answer_logprob": -2.1895997524261475,
+              "mean_margin": 2.3731954991817474
+            },
+            "values": {
+              "answer_over_distractor_rate": 0.9453125,
+              "mean_answer_logprob": -2.1908813416957855,
+              "mean_margin": 2.3726933002471924
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 0.953125,
+              "mean_answer_logprob": -2.4645518362522125,
+              "mean_margin": 2.713961571455002
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 0.9375,
+              "mean_answer_logprob": -2.439282774925232,
+              "mean_margin": 2.6346033215522766
+            }
+          }
+        }
+      },
+      "token": {
+        "group_functional": {
+          "confirmation": {
+            "both": {
+              "answer_over_distractor_rate": 0.890625,
+              "mean_answer_logprob": -2.5806623995304108,
+              "mean_margin": 1.9970870316028595
+            },
+            "clean": {
+              "answer_over_distractor_rate": 0.875,
+              "mean_answer_logprob": -2.7536582350730896,
+              "mean_margin": 2.063747316598892
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 0.890625,
+              "mean_answer_logprob": -2.592834562063217,
+              "mean_margin": 1.9346478879451752
+            },
+            "routing": {
+              "answer_over_distractor_rate": 0.890625,
+              "mean_answer_logprob": -2.5914479196071625,
+              "mean_margin": 2.0046659111976624
+            },
+            "values": {
+              "answer_over_distractor_rate": 0.890625,
+              "mean_answer_logprob": -2.5559059977531433,
+              "mean_margin": 1.9460697174072266
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 0.921875,
+              "mean_answer_logprob": -3.908200204372406,
+              "mean_margin": 2.021452635526657
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 0.9140625,
+              "mean_answer_logprob": -3.6818449199199677,
+              "mean_margin": 1.9553601741790771
+            }
+          },
+          "replication": {
+            "both": {
+              "answer_over_distractor_rate": 0.9375,
+              "mean_answer_logprob": -2.147941082715988,
+              "mean_margin": 2.2684744894504547
+            },
+            "clean": {
+              "answer_over_distractor_rate": 0.9609375,
+              "mean_answer_logprob": -2.2030898332595825,
+              "mean_margin": 2.4416494965553284
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 0.921875,
+              "mean_answer_logprob": -2.177476167678833,
+              "mean_margin": 2.1769931614398956
+            },
+            "routing": {
+              "answer_over_distractor_rate": 0.9453125,
+              "mean_answer_logprob": -2.160812348127365,
+              "mean_margin": 2.2645127177238464
+            },
+            "values": {
+              "answer_over_distractor_rate": 0.9296875,
+              "mean_answer_logprob": -2.1388594210147858,
+              "mean_margin": 2.204429030418396
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 0.9453125,
+              "mean_answer_logprob": -3.217831790447235,
+              "mean_margin": 2.5676911771297455
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 0.9453125,
+              "mean_answer_logprob": -3.1244371831417084,
+              "mean_margin": 2.372453272342682
+            }
+          }
+        },
+        "group_known_name_movers": {
+          "confirmation": {
+            "both": {
+              "answer_over_distractor_rate": 0.8984375,
+              "mean_answer_logprob": -2.597618281841278,
+              "mean_margin": 1.9397648572921753
+            },
+            "clean": {
+              "answer_over_distractor_rate": 0.875,
+              "mean_answer_logprob": -2.7536582350730896,
+              "mean_margin": 2.063747316598892
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 0.890625,
+              "mean_answer_logprob": -2.592834562063217,
+              "mean_margin": 1.9346478879451752
+            },
+            "routing": {
+              "answer_over_distractor_rate": 0.8984375,
+              "mean_answer_logprob": -2.5926071107387543,
+              "mean_margin": 1.933802753686905
+            },
+            "values": {
+              "answer_over_distractor_rate": 0.890625,
+              "mean_answer_logprob": -2.6340027153491974,
+              "mean_margin": 1.9510467946529388
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 0.8671875,
+              "mean_answer_logprob": -3.043187737464905,
+              "mean_margin": 2.0308002829551697
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 0.890625,
+              "mean_answer_logprob": -2.91080966591835,
+              "mean_margin": 1.891508013010025
+            }
+          },
+          "replication": {
+            "both": {
+              "answer_over_distractor_rate": 0.9296875,
+              "mean_answer_logprob": -2.15807569026947,
+              "mean_margin": 2.1874879896640778
+            },
+            "clean": {
+              "answer_over_distractor_rate": 0.9609375,
+              "mean_answer_logprob": -2.2030898332595825,
+              "mean_margin": 2.4416494965553284
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 0.921875,
+              "mean_answer_logprob": -2.177476167678833,
+              "mean_margin": 2.1769931614398956
+            },
+            "routing": {
+              "answer_over_distractor_rate": 0.9296875,
+              "mean_answer_logprob": -2.1704908311367035,
+              "mean_margin": 2.1829499304294586
+            },
+            "values": {
+              "answer_over_distractor_rate": 0.9296875,
+              "mean_answer_logprob": -2.1896734535694122,
+              "mean_margin": 2.1948406994342804
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 0.9609375,
+              "mean_answer_logprob": -2.514797866344452,
+              "mean_margin": 2.442716360092163
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 0.9296875,
+              "mean_answer_logprob": -2.507707118988037,
+              "mean_margin": 2.1550308763980865
+            }
+          }
+        },
+        "group_known_negative_heads": {
+          "confirmation": {
+            "both": {
+              "answer_over_distractor_rate": 0.890625,
+              "mean_answer_logprob": -2.50815811753273,
+              "mean_margin": 1.9918680489063263
+            },
+            "clean": {
+              "answer_over_distractor_rate": 0.875,
+              "mean_answer_logprob": -2.7536582350730896,
+              "mean_margin": 2.063747316598892
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 0.890625,
+              "mean_answer_logprob": -2.592834562063217,
+              "mean_margin": 1.9346478879451752
+            },
+            "routing": {
+              "answer_over_distractor_rate": 0.890625,
+              "mean_answer_logprob": -2.5271426141262054,
+              "mean_margin": 1.9899480640888214
+            },
+            "values": {
+              "answer_over_distractor_rate": 0.890625,
+              "mean_answer_logprob": -2.569896012544632,
+              "mean_margin": 1.9419699013233185
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 0.875,
+              "mean_answer_logprob": -1.8715633153915405,
+              "mean_margin": 3.060288369655609
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 0.8828125,
+              "mean_answer_logprob": -1.6653802990913391,
+              "mean_margin": 2.9762937426567078
+            }
+          },
+          "replication": {
+            "both": {
+              "answer_over_distractor_rate": 0.921875,
+              "mean_answer_logprob": -2.1236572861671448,
+              "mean_margin": 2.2874219119548798
+            },
+            "clean": {
+              "answer_over_distractor_rate": 0.9609375,
+              "mean_answer_logprob": -2.2030898332595825,
+              "mean_margin": 2.4416494965553284
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 0.921875,
+              "mean_answer_logprob": -2.177476167678833,
+              "mean_margin": 2.1769931614398956
+            },
+            "routing": {
+              "answer_over_distractor_rate": 0.90625,
+              "mean_answer_logprob": -2.1274186074733734,
+              "mean_margin": 2.286695420742035
+            },
+            "values": {
+              "answer_over_distractor_rate": 0.921875,
+              "mean_answer_logprob": -2.1727917194366455,
+              "mean_margin": 2.17852982878685
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 0.8984375,
+              "mean_answer_logprob": -1.3035797774791718,
+              "mean_margin": 3.6320810317993164
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 0.90625,
+              "mean_answer_logprob": -1.2427175045013428,
+              "mean_margin": 3.473809152841568
+            }
+          }
+        },
+        "group_layer_random": {
+          "confirmation": {
+            "both": {
+              "answer_over_distractor_rate": 0.8984375,
+              "mean_answer_logprob": -2.5854517221450806,
+              "mean_margin": 1.9301780462265015
+            },
+            "clean": {
+              "answer_over_distractor_rate": 0.875,
+              "mean_answer_logprob": -2.7536582350730896,
+              "mean_margin": 2.063747316598892
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 0.890625,
+              "mean_answer_logprob": -2.592834562063217,
+              "mean_margin": 1.9346478879451752
+            },
+            "routing": {
+              "answer_over_distractor_rate": 0.890625,
+              "mean_answer_logprob": -2.58861181139946,
+              "mean_margin": 1.9258675277233124
+            },
+            "values": {
+              "answer_over_distractor_rate": 0.8984375,
+              "mean_answer_logprob": -2.5837568044662476,
+              "mean_margin": 1.940773457288742
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 0.8515625,
+              "mean_answer_logprob": -2.925143986940384,
+              "mean_margin": 1.9120972156524658
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 0.8671875,
+              "mean_answer_logprob": -2.7455289363861084,
+              "mean_margin": 1.7780892848968506
+            }
+          },
+          "replication": {
+            "both": {
+              "answer_over_distractor_rate": 0.921875,
+              "mean_answer_logprob": -2.1716124415397644,
+              "mean_margin": 2.1700988709926605
+            },
+            "clean": {
+              "answer_over_distractor_rate": 0.9609375,
+              "mean_answer_logprob": -2.2030898332595825,
+              "mean_margin": 2.4416494965553284
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 0.921875,
+              "mean_answer_logprob": -2.177476167678833,
+              "mean_margin": 2.1769931614398956
+            },
+            "routing": {
+              "answer_over_distractor_rate": 0.921875,
+              "mean_answer_logprob": -2.1675018966197968,
+              "mean_margin": 2.175207883119583
+            },
+            "values": {
+              "answer_over_distractor_rate": 0.921875,
+              "mean_answer_logprob": -2.1770525574684143,
+              "mean_margin": 2.173544943332672
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 0.953125,
+              "mean_answer_logprob": -2.3719045221805573,
+              "mean_margin": 2.2593806385993958
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 0.9296875,
+              "mean_answer_logprob": -2.3340492844581604,
+              "mean_margin": 1.9857825934886932
+            }
+          }
+        },
+        "group_raw_copying": {
+          "confirmation": {
+            "both": {
+              "answer_over_distractor_rate": 0.8828125,
+              "mean_answer_logprob": -2.555300086736679,
+              "mean_margin": 1.9672125577926636
+            },
+            "clean": {
+              "answer_over_distractor_rate": 0.875,
+              "mean_answer_logprob": -2.7536582350730896,
+              "mean_margin": 2.063747316598892
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 0.890625,
+              "mean_answer_logprob": -2.592834562063217,
+              "mean_margin": 1.9346478879451752
+            },
+            "routing": {
+              "answer_over_distractor_rate": 0.8828125,
+              "mean_answer_logprob": -2.5700263679027557,
+              "mean_margin": 1.959848791360855
+            },
+            "values": {
+              "answer_over_distractor_rate": 0.890625,
+              "mean_answer_logprob": -2.573551297187805,
+              "mean_margin": 1.942372441291809
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 0.875,
+              "mean_answer_logprob": -2.2872619926929474,
+              "mean_margin": 2.2776982486248016
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 0.875,
+              "mean_answer_logprob": -2.1409245133399963,
+              "mean_margin": 2.1673243939876556
+            }
+          },
+          "replication": {
+            "both": {
+              "answer_over_distractor_rate": 0.921875,
+              "mean_answer_logprob": -2.1536814272403717,
+              "mean_margin": 2.2033571004867554
+            },
+            "clean": {
+              "answer_over_distractor_rate": 0.9609375,
+              "mean_answer_logprob": -2.2030898332595825,
+              "mean_margin": 2.4416494965553284
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 0.921875,
+              "mean_answer_logprob": -2.177476167678833,
+              "mean_margin": 2.1769931614398956
+            },
+            "routing": {
+              "answer_over_distractor_rate": 0.9140625,
+              "mean_answer_logprob": -2.1570233404636383,
+              "mean_margin": 2.2091727256774902
+            },
+            "values": {
+              "answer_over_distractor_rate": 0.921875,
+              "mean_answer_logprob": -2.1706640124320984,
+              "mean_margin": 2.1718269884586334
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 0.9453125,
+              "mean_answer_logprob": -1.7407549917697906,
+              "mean_margin": 2.610388845205307
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 0.8984375,
+              "mean_answer_logprob": -1.7193935215473175,
+              "mean_margin": 2.358024477958679
+            }
+          }
+        },
+        "l10_h00": {
+          "confirmation": {
+            "both": {
+              "answer_over_distractor_rate": 0.890625,
+              "mean_answer_logprob": -2.563856601715088,
+              "mean_margin": 1.9467332065105438
+            },
+            "clean": {
+              "answer_over_distractor_rate": 0.875,
+              "mean_answer_logprob": -2.7536582350730896,
+              "mean_margin": 2.063747316598892
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 0.890625,
+              "mean_answer_logprob": -2.592834562063217,
+              "mean_margin": 1.9346478879451752
+            },
+            "routing": {
+              "answer_over_distractor_rate": 0.890625,
+              "mean_answer_logprob": -2.5724762678146362,
+              "mean_margin": 1.9489217102527618
+            },
+            "values": {
+              "answer_over_distractor_rate": 0.8984375,
+              "mean_answer_logprob": -2.5799982249736786,
+              "mean_margin": 1.9370697736740112
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 0.8671875,
+              "mean_answer_logprob": -2.958421140909195,
+              "mean_margin": 1.8903303146362305
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 0.8828125,
+              "mean_answer_logprob": -2.77369824051857,
+              "mean_margin": 1.767994910478592
+            }
+          },
+          "replication": {
+            "both": {
+              "answer_over_distractor_rate": 0.9296875,
+              "mean_answer_logprob": -2.143550217151642,
+              "mean_margin": 2.191453844308853
+            },
+            "clean": {
+              "answer_over_distractor_rate": 0.9609375,
+              "mean_answer_logprob": -2.2030898332595825,
+              "mean_margin": 2.4416494965553284
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 0.921875,
+              "mean_answer_logprob": -2.177476167678833,
+              "mean_margin": 2.1769931614398956
+            },
+            "routing": {
+              "answer_over_distractor_rate": 0.9296875,
+              "mean_answer_logprob": -2.1508036255836487,
+              "mean_margin": 2.193650245666504
+            },
+            "values": {
+              "answer_over_distractor_rate": 0.921875,
+              "mean_answer_logprob": -2.162618964910507,
+              "mean_margin": 2.1887651681900024
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 0.9609375,
+              "mean_answer_logprob": -2.401742935180664,
+              "mean_margin": 2.25482776761055
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 0.9296875,
+              "mean_answer_logprob": -2.3541423082351685,
+              "mean_margin": 1.9967051148414612
+            }
+          }
+        },
+        "l11_h01": {
+          "confirmation": {
+            "both": {
+              "answer_over_distractor_rate": 0.890625,
+              "mean_answer_logprob": -2.6266086399555206,
+              "mean_margin": 1.952494591474533
+            },
+            "clean": {
+              "answer_over_distractor_rate": 0.875,
+              "mean_answer_logprob": -2.7536582350730896,
+              "mean_margin": 2.063747316598892
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 0.890625,
+              "mean_answer_logprob": -2.592834562063217,
+              "mean_margin": 1.9346478879451752
+            },
+            "routing": {
+              "answer_over_distractor_rate": 0.890625,
+              "mean_answer_logprob": -2.6264080107212067,
+              "mean_margin": 1.953168660402298
+            },
+            "values": {
+              "answer_over_distractor_rate": 0.890625,
+              "mean_answer_logprob": -2.5988352596759796,
+              "mean_margin": 1.941191405057907
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 0.8828125,
+              "mean_answer_logprob": -2.96171897649765,
+              "mean_margin": 2.0644262433052063
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 0.90625,
+              "mean_answer_logprob": -2.8267019987106323,
+              "mean_margin": 1.9538595378398895
+            }
+          },
+          "replication": {
+            "both": {
+              "answer_over_distractor_rate": 0.9296875,
+              "mean_answer_logprob": -2.1888405978679657,
+              "mean_margin": 2.21262463927269
+            },
+            "clean": {
+              "answer_over_distractor_rate": 0.9609375,
+              "mean_answer_logprob": -2.2030898332595825,
+              "mean_margin": 2.4416494965553284
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 0.921875,
+              "mean_answer_logprob": -2.177476167678833,
+              "mean_margin": 2.1769931614398956
+            },
+            "routing": {
+              "answer_over_distractor_rate": 0.9296875,
+              "mean_answer_logprob": -2.1959052085876465,
+              "mean_margin": 2.198334902524948
+            },
+            "values": {
+              "answer_over_distractor_rate": 0.9296875,
+              "mean_answer_logprob": -2.1722951233386993,
+              "mean_margin": 2.194666177034378
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 0.9765625,
+              "mean_answer_logprob": -2.4067656695842743,
+              "mean_margin": 2.4223037660121918
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 0.921875,
+              "mean_answer_logprob": -2.382772147655487,
+              "mean_margin": 2.1909705102443695
+            }
+          }
+        },
+        "l11_h02": {
+          "confirmation": {
+            "both": {
+              "answer_over_distractor_rate": 0.8984375,
+              "mean_answer_logprob": -2.5929527282714844,
+              "mean_margin": 1.9627620875835419
+            },
+            "clean": {
+              "answer_over_distractor_rate": 0.875,
+              "mean_answer_logprob": -2.7536582350730896,
+              "mean_margin": 2.063747316598892
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 0.890625,
+              "mean_answer_logprob": -2.592834562063217,
+              "mean_margin": 1.9346478879451752
+            },
+            "routing": {
+              "answer_over_distractor_rate": 0.8984375,
+              "mean_answer_logprob": -2.5954923927783966,
+              "mean_margin": 1.9684520661830902
+            },
+            "values": {
+              "answer_over_distractor_rate": 0.890625,
+              "mean_answer_logprob": -2.5741669833660126,
+              "mean_margin": 1.9384570717811584
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 0.890625,
+              "mean_answer_logprob": -3.0836497247219086,
+              "mean_margin": 2.2338829338550568
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 0.9296875,
+              "mean_answer_logprob": -2.909175753593445,
+              "mean_margin": 2.1238283216953278
+            }
+          },
+          "replication": {
+            "both": {
+              "answer_over_distractor_rate": 0.9296875,
+              "mean_answer_logprob": -2.1797643899917603,
+              "mean_margin": 2.2252365350723267
+            },
+            "clean": {
+              "answer_over_distractor_rate": 0.9609375,
+              "mean_answer_logprob": -2.2030898332595825,
+              "mean_margin": 2.4416494965553284
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 0.921875,
+              "mean_answer_logprob": -2.177476167678833,
+              "mean_margin": 2.1769931614398956
+            },
+            "routing": {
+              "answer_over_distractor_rate": 0.921875,
+              "mean_answer_logprob": -2.1821091771125793,
+              "mean_margin": 2.230509430170059
+            },
+            "values": {
+              "answer_over_distractor_rate": 0.921875,
+              "mean_answer_logprob": -2.16081640124321,
+              "mean_margin": 2.186966121196747
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 0.953125,
+              "mean_answer_logprob": -2.4645518362522125,
+              "mean_margin": 2.713961571455002
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 0.953125,
+              "mean_answer_logprob": -2.430430769920349,
+              "mean_margin": 2.4820085763931274
+            }
+          }
+        }
+      }
+    },
+    "post_hoc": true,
+    "purpose": "Describe margin/accuracy disagreement without changing primary outcomes."
+  },
+  "qwen15-factorization-001": {
+    "conditions": {
+      "shuffle": {
+        "group_functional": {
+          "confirmation": {
+            "both": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.48824992775917053,
+              "mean_margin": 6.717265866696835
+            },
+            "clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3668423071503639,
+              "mean_margin": 7.841298244893551
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.49254027754068375,
+              "mean_margin": 6.555137276649475
+            },
+            "routing": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.476011298596859,
+              "mean_margin": 6.660975784063339
+            },
+            "values": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5063302963972092,
+              "mean_margin": 6.620413392782211
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -1.4947756677865982,
+              "mean_margin": 9.104557484388351
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -1.6330730840563774,
+              "mean_margin": 7.806160777807236
+            }
+          },
+          "replication": {
+            "both": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5025448501110077,
+              "mean_margin": 6.525312729179859
+            },
+            "clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.43011341989040375,
+              "mean_margin": 7.58075288683176
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.4946020394563675,
+              "mean_margin": 6.434628799557686
+            },
+            "routing": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.49162353575229645,
+              "mean_margin": 6.4699835032224655
+            },
+            "values": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5112874805927277,
+              "mean_margin": 6.481379963457584
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -1.7882371917366982,
+              "mean_margin": 8.436507694423199
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -1.8480308428406715,
+              "mean_margin": 7.306397952139378
+            }
+          }
+        },
+        "group_layer_random": {
+          "confirmation": {
+            "both": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.48845958709716797,
+              "mean_margin": 6.553908072412014
+            },
+            "clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3668423071503639,
+              "mean_margin": 7.841298244893551
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.49254027754068375,
+              "mean_margin": 6.555137276649475
+            },
+            "routing": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.493364617228508,
+              "mean_margin": 6.540542416274548
+            },
+            "values": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.48571716994047165,
+              "mean_margin": 6.56177868694067
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3692484498023987,
+              "mean_margin": 7.702591113746166
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.49068300426006317,
+              "mean_margin": 6.444095604121685
+            }
+          },
+          "replication": {
+            "both": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.48922915756702423,
+              "mean_margin": 6.438236407935619
+            },
+            "clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.43011341989040375,
+              "mean_margin": 7.58075288683176
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.4946020394563675,
+              "mean_margin": 6.434628799557686
+            },
+            "routing": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.4949139505624771,
+              "mean_margin": 6.430476151406765
+            },
+            "values": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.48834192752838135,
+              "mean_margin": 6.441403687000275
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.4387449324131012,
+              "mean_margin": 7.455540716648102
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5014927834272385,
+              "mean_margin": 6.323457643389702
+            }
+          }
+        },
+        "group_raw_copying": {
+          "confirmation": {
+            "both": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.49019095301628113,
+              "mean_margin": 6.558233335614204
+            },
+            "clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3668423071503639,
+              "mean_margin": 7.841298244893551
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.49254027754068375,
+              "mean_margin": 6.555137276649475
+            },
+            "routing": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.49224772304296494,
+              "mean_margin": 6.554575361311436
+            },
+            "values": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.4905383065342903,
+              "mean_margin": 6.559222295880318
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3231230080127716,
+              "mean_margin": 7.808393731713295
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.47654862701892853,
+              "mean_margin": 6.547616168856621
+            }
+          },
+          "replication": {
+            "both": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5010894685983658,
+              "mean_margin": 6.433081723749638
+            },
+            "clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.43011341989040375,
+              "mean_margin": 7.58075288683176
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.4946020394563675,
+              "mean_margin": 6.434628799557686
+            },
+            "routing": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.4942533075809479,
+              "mean_margin": 6.437847480177879
+            },
+            "values": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5008555352687836,
+              "mean_margin": 6.430120691657066
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.37415310740470886,
+              "mean_margin": 7.587625451385975
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.4626404494047165,
+              "mean_margin": 6.46072431653738
+            }
+          }
+        },
+        "l24_h10": {
+          "confirmation": {
+            "both": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.48862455040216446,
+              "mean_margin": 6.622451305389404
+            },
+            "clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3668423071503639,
+              "mean_margin": 7.841298244893551
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.49254027754068375,
+              "mean_margin": 6.555137276649475
+            },
+            "routing": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.488600991666317,
+              "mean_margin": 6.608524449169636
+            },
+            "values": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.493206188082695,
+              "mean_margin": 6.567751996219158
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.4919457510113716,
+              "mean_margin": 7.719706133008003
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.6104089915752411,
+              "mean_margin": 6.553238742053509
+            }
+          },
+          "replication": {
+            "both": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.4930589199066162,
+              "mean_margin": 6.499290376901627
+            },
+            "clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.43011341989040375,
+              "mean_margin": 7.58075288683176
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.4946020394563675,
+              "mean_margin": 6.434628799557686
+            },
+            "routing": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.4954255372285843,
+              "mean_margin": 6.499761462211609
+            },
+            "values": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.4931361824274063,
+              "mean_margin": 6.437855243682861
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5690175443887711,
+              "mean_margin": 7.423558488488197
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.6259432137012482,
+              "mean_margin": 6.364563852548599
+            }
+          }
+        },
+        "l25_h00": {
+          "confirmation": {
+            "both": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.49224524945020676,
+              "mean_margin": 6.537987373769283
+            },
+            "clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3668423071503639,
+              "mean_margin": 7.841298244893551
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.49254027754068375,
+              "mean_margin": 6.555137276649475
+            },
+            "routing": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.49248452484607697,
+              "mean_margin": 6.513108000159264
+            },
+            "values": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.4932407736778259,
+              "mean_margin": 6.578817777335644
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.43340083211660385,
+              "mean_margin": 8.861368842422962
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5669644996523857,
+              "mean_margin": 7.446369454264641
+            }
+          },
+          "replication": {
+            "both": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.4926004260778427,
+              "mean_margin": 6.400448769330978
+            },
+            "clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.43011341989040375,
+              "mean_margin": 7.58075288683176
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.4946020394563675,
+              "mean_margin": 6.434628799557686
+            },
+            "routing": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.49301227927207947,
+              "mean_margin": 6.363800570368767
+            },
+            "values": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.49570833146572113,
+              "mean_margin": 6.467926114797592
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5101969987154007,
+              "mean_margin": 8.564552769064903
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5772944092750549,
+              "mean_margin": 7.309436805546284
+            }
+          }
+        },
+        "l27_h01": {
+          "confirmation": {
+            "both": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.49265196919441223,
+              "mean_margin": 6.64633996039629
+            },
+            "clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3668423071503639,
+              "mean_margin": 7.841298244893551
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.49254027754068375,
+              "mean_margin": 6.555137276649475
+            },
+            "routing": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.4829237833619118,
+              "mean_margin": 6.632002010941505
+            },
+            "values": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5017115622758865,
+              "mean_margin": 6.5828696340322495
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.8176179528236389,
+              "mean_margin": 8.01501327753067
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -1.002937912940979,
+              "mean_margin": 6.731420397758484
+            }
+          },
+          "replication": {
+            "both": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5054982453584671,
+              "mean_margin": 6.4526709616184235
+            },
+            "clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.43011341989040375,
+              "mean_margin": 7.58075288683176
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.4946020394563675,
+              "mean_margin": 6.434628799557686
+            },
+            "routing": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.4945377707481384,
+              "mean_margin": 6.448983363807201
+            },
+            "values": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5086540430784225,
+              "mean_margin": 6.429528117179871
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.9632908552885056,
+              "mean_margin": 7.452341087162495
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -1.116165667772293,
+              "mean_margin": 6.31892216950655
+            }
+          }
+        }
+      },
+      "token": {
+        "group_functional": {
+          "confirmation": {
+            "both": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5294649973511696,
+              "mean_margin": 6.509299822151661
+            },
+            "clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3668423071503639,
+              "mean_margin": 7.841298244893551
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5454086139798164,
+              "mean_margin": 6.340883702039719
+            },
+            "routing": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5128012523055077,
+              "mean_margin": 6.432885631918907
+            },
+            "values": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5635738596320152,
+              "mean_margin": 6.4204991310834885
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -1.4947756677865982,
+              "mean_margin": 9.104557484388351
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -1.6526165530085564,
+              "mean_margin": 7.665590241551399
+            }
+          },
+          "replication": {
+            "both": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5645533949136734,
+              "mean_margin": 6.35264990478754
+            },
+            "clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.43011341989040375,
+              "mean_margin": 7.58075288683176
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5660274773836136,
+              "mean_margin": 6.191681854426861
+            },
+            "routing": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5474056154489517,
+              "mean_margin": 6.280235216021538
+            },
+            "values": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5898731425404549,
+              "mean_margin": 6.275127612054348
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -1.7882371917366982,
+              "mean_margin": 8.436507694423199
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -1.9094497710466385,
+              "mean_margin": 7.192053280770779
+            }
+          }
+        },
+        "group_layer_random": {
+          "confirmation": {
+            "both": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5390338897705078,
+              "mean_margin": 6.342644266784191
+            },
+            "clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3668423071503639,
+              "mean_margin": 7.841298244893551
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5454086139798164,
+              "mean_margin": 6.340883702039719
+            },
+            "routing": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5452079847455025,
+              "mean_margin": 6.333318501710892
+            },
+            "values": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5371163487434387,
+              "mean_margin": 6.356097809970379
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3692484498023987,
+              "mean_margin": 7.702591113746166
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5490747839212418,
+              "mean_margin": 6.22422281652689
+            }
+          },
+          "replication": {
+            "both": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5570884495973587,
+              "mean_margin": 6.199600160121918
+            },
+            "clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.43011341989040375,
+              "mean_margin": 7.58075288683176
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5660274773836136,
+              "mean_margin": 6.191681854426861
+            },
+            "routing": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5675541087985039,
+              "mean_margin": 6.185881204903126
+            },
+            "values": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5550411865115166,
+              "mean_margin": 6.205632947385311
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.4387449324131012,
+              "mean_margin": 7.455540716648102
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5749049857258797,
+              "mean_margin": 6.080509625375271
+            }
+          }
+        },
+        "group_raw_copying": {
+          "confirmation": {
+            "both": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5416939631104469,
+              "mean_margin": 6.34638062864542
+            },
+            "clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3668423071503639,
+              "mean_margin": 7.841298244893551
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5454086139798164,
+              "mean_margin": 6.340883702039719
+            },
+            "routing": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5454718321561813,
+              "mean_margin": 6.341456361114979
+            },
+            "values": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5424138456583023,
+              "mean_margin": 6.34451649338007
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3231230080127716,
+              "mean_margin": 7.808393731713295
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.49517978727817535,
+              "mean_margin": 6.361221514642239
+            }
+          },
+          "replication": {
+            "both": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5613041743636131,
+              "mean_margin": 6.203155100345612
+            },
+            "clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.43011341989040375,
+              "mean_margin": 7.58075288683176
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5660274773836136,
+              "mean_margin": 6.191681854426861
+            },
+            "routing": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5641103237867355,
+              "mean_margin": 6.1960723251104355
+            },
+            "values": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5619401708245277,
+              "mean_margin": 6.1980264484882355
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.37415310740470886,
+              "mean_margin": 7.587625451385975
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5073142498731613,
+              "mean_margin": 6.227353475987911
+            }
+          }
+        },
+        "l24_h10": {
+          "confirmation": {
+            "both": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5356992334127426,
+              "mean_margin": 6.409208923578262
+            },
+            "clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3668423071503639,
+              "mean_margin": 7.841298244893551
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5454086139798164,
+              "mean_margin": 6.340883702039719
+            },
+            "routing": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5336294323205948,
+              "mean_margin": 6.40422160923481
+            },
+            "values": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5500239729881287,
+              "mean_margin": 6.364626914262772
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.4919457510113716,
+              "mean_margin": 7.719706133008003
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.6606522426009178,
+              "mean_margin": 6.328475244343281
+            }
+          },
+          "replication": {
+            "both": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5582712963223457,
+              "mean_margin": 6.280166804790497
+            },
+            "clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.43011341989040375,
+              "mean_margin": 7.58075288683176
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5660274773836136,
+              "mean_margin": 6.191681854426861
+            },
+            "routing": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5595785826444626,
+              "mean_margin": 6.271685861051083
+            },
+            "values": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5696892812848091,
+              "mean_margin": 6.222636580467224
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5690175443887711,
+              "mean_margin": 7.423558488488197
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.6886190548539162,
+              "mean_margin": 6.174029741436243
+            }
+          }
+        },
+        "l25_h00": {
+          "confirmation": {
+            "both": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5524920672178268,
+              "mean_margin": 6.362388603389263
+            },
+            "clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3668423071503639,
+              "mean_margin": 7.841298244893551
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5454086139798164,
+              "mean_margin": 6.340883702039719
+            },
+            "routing": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5521272867918015,
+              "mean_margin": 6.321652136743069
+            },
+            "values": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5466099604964256,
+              "mean_margin": 6.384254425764084
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.43340083211660385,
+              "mean_margin": 8.861368842422962
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.6302916705608368,
+              "mean_margin": 7.277747333049774
+            }
+          },
+          "replication": {
+            "both": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5715017542243004,
+              "mean_margin": 6.204212531447411
+            },
+            "clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.43011341989040375,
+              "mean_margin": 7.58075288683176
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5660274773836136,
+              "mean_margin": 6.191681854426861
+            },
+            "routing": {
+              "answer_over_distractor_rate": 0.9921875,
+              "mean_answer_logprob": -0.571690633893013,
+              "mean_margin": 6.157220892608166
+            },
+            "values": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5670072436332703,
+              "mean_margin": 6.240004703402519
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5101969987154007,
+              "mean_margin": 8.564552769064903
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.6623997688293457,
+              "mean_margin": 7.1026343777775764
+            }
+          }
+        },
+        "l27_h01": {
+          "confirmation": {
+            "both": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5361820086836815,
+              "mean_margin": 6.390904292464256
+            },
+            "clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3668423071503639,
+              "mean_margin": 7.841298244893551
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5454086139798164,
+              "mean_margin": 6.340883702039719
+            },
+            "routing": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5247858241200447,
+              "mean_margin": 6.373459510505199
+            },
+            "values": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5546754375100136,
+              "mean_margin": 6.361512623727322
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.8176179528236389,
+              "mean_margin": 8.01501327753067
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -1.0524894297122955,
+              "mean_margin": 6.516437828540802
+            }
+          },
+          "replication": {
+            "both": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5714118629693985,
+              "mean_margin": 6.206246480345726
+            },
+            "clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.43011341989040375,
+              "mean_margin": 7.58075288683176
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5660274773836136,
+              "mean_margin": 6.191681854426861
+            },
+            "routing": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5560646653175354,
+              "mean_margin": 6.20232705026865
+            },
+            "values": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5854111835360527,
+              "mean_margin": 6.201386019587517
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.9632908552885056,
+              "mean_margin": 7.452341087162495
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -1.2102001830935478,
+              "mean_margin": 6.081900879740715
+            }
+          }
+        }
+      }
+    },
+    "post_hoc": true,
+    "purpose": "Describe margin/accuracy disagreement without changing primary outcomes."
+  },
+  "qwen7-factorization-001": {
+    "conditions": {
+      "shuffle": {
+        "group_functional": {
+          "confirmation": {
+            "both": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3180917799472809,
+              "mean_margin": 6.437159840017557
+            },
+            "clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.25778836756944656,
+              "mean_margin": 6.8170858062803745
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.30913934111595154,
+              "mean_margin": 6.39660356938839
+            },
+            "routing": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3167852312326431,
+              "mean_margin": 6.445153430104256
+            },
+            "values": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.31226666271686554,
+              "mean_margin": 6.429420098662376
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.856913723051548,
+              "mean_margin": 6.763757184147835
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.9294547215104103,
+              "mean_margin": 6.419196326285601
+            }
+          },
+          "replication": {
+            "both": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3078604191541672,
+              "mean_margin": 6.54231671243906
+            },
+            "clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.25309954583644867,
+              "mean_margin": 6.890159912407398
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.2993973419070244,
+              "mean_margin": 6.534075289964676
+            },
+            "routing": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3107408434152603,
+              "mean_margin": 6.524282671511173
+            },
+            "values": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3029067814350128,
+              "mean_margin": 6.55494449287653
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5122503079473972,
+              "mean_margin": 7.374843183904886
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5563861392438412,
+              "mean_margin": 7.018965698778629
+            }
+          }
+        },
+        "group_layer_random": {
+          "confirmation": {
+            "both": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.30455995351076126,
+              "mean_margin": 6.4125134870409966
+            },
+            "clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.25778836756944656,
+              "mean_margin": 6.8170858062803745
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.30913934111595154,
+              "mean_margin": 6.39660356938839
+            },
+            "routing": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.310971274971962,
+              "mean_margin": 6.395182326436043
+            },
+            "values": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.30689670145511627,
+              "mean_margin": 6.404494181275368
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.332638930529356,
+              "mean_margin": 6.200122941285372
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.4008360803127289,
+              "mean_margin": 5.814914032816887
+            }
+          },
+          "replication": {
+            "both": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.29709797352552414,
+              "mean_margin": 6.534575082361698
+            },
+            "clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.25309954583644867,
+              "mean_margin": 6.890159912407398
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.2993973419070244,
+              "mean_margin": 6.534075289964676
+            },
+            "routing": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3011518269777298,
+              "mean_margin": 6.527966715395451
+            },
+            "values": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.2981439232826233,
+              "mean_margin": 6.5322533547878265
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3211061581969261,
+              "mean_margin": 6.235636759549379
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3886576518416405,
+              "mean_margin": 5.889211963862181
+            }
+          }
+        },
+        "group_raw_copying": {
+          "confirmation": {
+            "both": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.30968908220529556,
+              "mean_margin": 6.400566685944796
+            },
+            "clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.25778836756944656,
+              "mean_margin": 6.8170858062803745
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.30913934111595154,
+              "mean_margin": 6.39660356938839
+            },
+            "routing": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3144754096865654,
+              "mean_margin": 6.411827303469181
+            },
+            "values": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.318672239780426,
+              "mean_margin": 6.423329152166843
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.26906123757362366,
+              "mean_margin": 6.8474591709673405
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3197908028960228,
+              "mean_margin": 6.427041620016098
+            }
+          },
+          "replication": {
+            "both": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.29948049038648605,
+              "mean_margin": 6.534858003258705
+            },
+            "clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.25309954583644867,
+              "mean_margin": 6.890159912407398
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.2993973419070244,
+              "mean_margin": 6.534075289964676
+            },
+            "routing": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3036438003182411,
+              "mean_margin": 6.537492584437132
+            },
+            "values": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3071523457765579,
+              "mean_margin": 6.564191576093435
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.2551996558904648,
+              "mean_margin": 6.943006444722414
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3016100153326988,
+              "mean_margin": 6.584788277745247
+            }
+          }
+        },
+        "l25_h24": {
+          "confirmation": {
+            "both": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3081997334957123,
+              "mean_margin": 6.388962876051664
+            },
+            "clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.25778836756944656,
+              "mean_margin": 6.8170858062803745
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.30913934111595154,
+              "mean_margin": 6.39660356938839
+            },
+            "routing": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.30940084159374237,
+              "mean_margin": 6.392648346722126
+            },
+            "values": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.30870547890663147,
+              "mean_margin": 6.421168107539415
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.2677260711789131,
+              "mean_margin": 7.227570701390505
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3180364966392517,
+              "mean_margin": 6.792484283447266
+            }
+          },
+          "replication": {
+            "both": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.300116591155529,
+              "mean_margin": 6.508913937956095
+            },
+            "clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.25309954583644867,
+              "mean_margin": 6.890159912407398
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.2993973419070244,
+              "mean_margin": 6.534075289964676
+            },
+            "routing": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3020610511302948,
+              "mean_margin": 6.4981564693152905
+            },
+            "values": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.29965152591466904,
+              "mean_margin": 6.554563388228416
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.26306678354740143,
+              "mean_margin": 7.334418095648289
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3089592531323433,
+              "mean_margin": 6.940778270363808
+            }
+          }
+        },
+        "l27_h05": {
+          "confirmation": {
+            "both": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.31386929750442505,
+              "mean_margin": 6.4134043008089066
+            },
+            "clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.25778836756944656,
+              "mean_margin": 6.8170858062803745
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.30913934111595154,
+              "mean_margin": 6.39660356938839
+            },
+            "routing": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3107466548681259,
+              "mean_margin": 6.4225663505494595
+            },
+            "values": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3125869184732437,
+              "mean_margin": 6.402077667415142
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.7474465370178223,
+              "mean_margin": 6.32970991358161
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.8026280775666237,
+              "mean_margin": 5.974999364465475
+            }
+          },
+          "replication": {
+            "both": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.30329592525959015,
+              "mean_margin": 6.544587600976229
+            },
+            "clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.25309954583644867,
+              "mean_margin": 6.890159912407398
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.2993973419070244,
+              "mean_margin": 6.534075289964676
+            },
+            "routing": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.2997443825006485,
+              "mean_margin": 6.550616677850485
+            },
+            "values": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.30191902816295624,
+              "mean_margin": 6.538077011704445
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.4177637994289398,
+              "mean_margin": 6.881211556494236
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.4596553146839142,
+              "mean_margin": 6.549376145005226
+            }
+          }
+        },
+        "l27_h16": {
+          "confirmation": {
+            "both": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3138875514268875,
+              "mean_margin": 6.42359609156847
+            },
+            "clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.25778836756944656,
+              "mean_margin": 6.8170858062803745
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.30913934111595154,
+              "mean_margin": 6.39660356938839
+            },
+            "routing": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3144255056977272,
+              "mean_margin": 6.420753203332424
+            },
+            "values": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.30927473306655884,
+              "mean_margin": 6.402063086628914
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.28346221148967743,
+              "mean_margin": 6.936636473983526
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3438645526766777,
+              "mean_margin": 6.539440277963877
+            }
+          },
+          "replication": {
+            "both": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.30289123207330704,
+              "mean_margin": 6.554709918797016
+            },
+            "clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.25309954583644867,
+              "mean_margin": 6.890159912407398
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.2993973419070244,
+              "mean_margin": 6.534075289964676
+            },
+            "routing": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.307076171040535,
+              "mean_margin": 6.538588084280491
+            },
+            "values": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3000637963414192,
+              "mean_margin": 6.534090742468834
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.28044595569372177,
+              "mean_margin": 7.031394828110933
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3327594995498657,
+              "mean_margin": 6.688230756670237
+            }
+          }
+        }
+      },
+      "token": {
+        "group_functional": {
+          "confirmation": {
+            "both": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3295878767967224,
+              "mean_margin": 6.4870630986988544
+            },
+            "clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.25778836756944656,
+              "mean_margin": 6.8170858062803745
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.31629566848278046,
+              "mean_margin": 6.364503726363182
+            },
+            "routing": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3232760950922966,
+              "mean_margin": 6.53022301197052
+            },
+            "values": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.32296186685562134,
+              "mean_margin": 6.381799224764109
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.856913723051548,
+              "mean_margin": 6.763757184147835
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.9172406420111656,
+              "mean_margin": 6.545011851936579
+            }
+          },
+          "replication": {
+            "both": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3100113868713379,
+              "mean_margin": 6.568134184926748
+            },
+            "clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.25309954583644867,
+              "mean_margin": 6.890159912407398
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3009195923805237,
+              "mean_margin": 6.450318276882172
+            },
+            "routing": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3077661767601967,
+              "mean_margin": 6.558596223592758
+            },
+            "values": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.30432353541255,
+              "mean_margin": 6.503160052001476
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5122503079473972,
+              "mean_margin": 7.374843183904886
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.5587945282459259,
+              "mean_margin": 7.0971975065767765
+            }
+          }
+        },
+        "group_layer_random": {
+          "confirmation": {
+            "both": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.31114883720874786,
+              "mean_margin": 6.375770229846239
+            },
+            "clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.25778836756944656,
+              "mean_margin": 6.8170858062803745
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.31629566848278046,
+              "mean_margin": 6.364503726363182
+            },
+            "routing": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.31839776039123535,
+              "mean_margin": 6.358221065253019
+            },
+            "values": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3128061294555664,
+              "mean_margin": 6.372662127017975
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.332638930529356,
+              "mean_margin": 6.200122941285372
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.40833957865834236,
+              "mean_margin": 5.8213697373867035
+            }
+          },
+          "replication": {
+            "both": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.29594264924526215,
+              "mean_margin": 6.461839482188225
+            },
+            "clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.25309954583644867,
+              "mean_margin": 6.890159912407398
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3009195923805237,
+              "mean_margin": 6.450318276882172
+            },
+            "routing": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3030676804482937,
+              "mean_margin": 6.443059887737036
+            },
+            "values": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.29786360263824463,
+              "mean_margin": 6.455897152423859
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3211061581969261,
+              "mean_margin": 6.235636759549379
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3920281231403351,
+              "mean_margin": 5.882817063480616
+            }
+          }
+        },
+        "group_raw_copying": {
+          "confirmation": {
+            "both": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.31523754447698593,
+              "mean_margin": 6.335952039808035
+            },
+            "clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.25778836756944656,
+              "mean_margin": 6.8170858062803745
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.31629566848278046,
+              "mean_margin": 6.364503726363182
+            },
+            "routing": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.32345275580883026,
+              "mean_margin": 6.410680595785379
+            },
+            "values": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.32141172885894775,
+              "mean_margin": 6.367516677826643
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.26906123757362366,
+              "mean_margin": 6.8474591709673405
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3276919201016426,
+              "mean_margin": 6.362891621887684
+            }
+          },
+          "replication": {
+            "both": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3005538545548916,
+              "mean_margin": 6.441790670156479
+            },
+            "clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.25309954583644867,
+              "mean_margin": 6.890159912407398
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3009195923805237,
+              "mean_margin": 6.450318276882172
+            },
+            "routing": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.31088923290371895,
+              "mean_margin": 6.4749301336705685
+            },
+            "values": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3082701861858368,
+              "mean_margin": 6.479041650891304
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.2551996558904648,
+              "mean_margin": 6.943006444722414
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.30336596444249153,
+              "mean_margin": 6.488362323492765
+            }
+          }
+        },
+        "l25_h24": {
+          "confirmation": {
+            "both": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3167390376329422,
+              "mean_margin": 6.384088646620512
+            },
+            "clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.25778836756944656,
+              "mean_margin": 6.8170858062803745
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.31629566848278046,
+              "mean_margin": 6.364503726363182
+            },
+            "routing": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3172663450241089,
+              "mean_margin": 6.414806939661503
+            },
+            "values": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3167787492275238,
+              "mean_margin": 6.3792493268847466
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.2677260711789131,
+              "mean_margin": 7.227570701390505
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3264916464686394,
+              "mean_margin": 6.795400850474834
+            }
+          },
+          "replication": {
+            "both": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3014081045985222,
+              "mean_margin": 6.489496931433678
+            },
+            "clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.25309954583644867,
+              "mean_margin": 6.890159912407398
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3009195923805237,
+              "mean_margin": 6.450318276882172
+            },
+            "routing": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3027457110583782,
+              "mean_margin": 6.484568312764168
+            },
+            "values": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.30048636719584465,
+              "mean_margin": 6.482731595635414
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.26306678354740143,
+              "mean_margin": 7.334418095648289
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3089282102882862,
+              "mean_margin": 6.936980552971363
+            }
+          }
+        },
+        "l27_h05": {
+          "confirmation": {
+            "both": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3236188590526581,
+              "mean_margin": 6.430924993008375
+            },
+            "clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.25778836756944656,
+              "mean_margin": 6.8170858062803745
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.31629566848278046,
+              "mean_margin": 6.364503726363182
+            },
+            "routing": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3183165267109871,
+              "mean_margin": 6.431607477366924
+            },
+            "values": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3217187747359276,
+              "mean_margin": 6.367827467620373
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.7474465370178223,
+              "mean_margin": 6.32970991358161
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.7967337742447853,
+              "mean_margin": 6.0480980314314365
+            }
+          },
+          "replication": {
+            "both": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.30450163036584854,
+              "mean_margin": 6.499457314610481
+            },
+            "clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.25309954583644867,
+              "mean_margin": 6.890159912407398
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3009195923805237,
+              "mean_margin": 6.450318276882172
+            },
+            "routing": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3020487204194069,
+              "mean_margin": 6.505142539739609
+            },
+            "values": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3033963814377785,
+              "mean_margin": 6.473804745823145
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.4177637994289398,
+              "mean_margin": 6.881211556494236
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.4653000682592392,
+              "mean_margin": 6.532924737781286
+            }
+          }
+        },
+        "l27_h16": {
+          "confirmation": {
+            "both": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3207244277000427,
+              "mean_margin": 6.398037165403366
+            },
+            "clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.25778836756944656,
+              "mean_margin": 6.8170858062803745
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.31629566848278046,
+              "mean_margin": 6.364503726363182
+            },
+            "routing": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.31947167217731476,
+              "mean_margin": 6.413333151489496
+            },
+            "values": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3171677812933922,
+              "mean_margin": 6.361422929912806
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.28346221148967743,
+              "mean_margin": 6.936636473983526
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3480836823582649,
+              "mean_margin": 6.524853762239218
+            }
+          },
+          "replication": {
+            "both": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3052249476313591,
+              "mean_margin": 6.480709780007601
+            },
+            "clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.25309954583644867,
+              "mean_margin": 6.890159912407398
+            },
+            "noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3009195923805237,
+              "mean_margin": 6.450318276882172
+            },
+            "routing": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.30392371863126755,
+              "mean_margin": 6.470888014882803
+            },
+            "values": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3022069111466408,
+              "mean_margin": 6.452727265655994
+            },
+            "zero_clean": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.28044595569372177,
+              "mean_margin": 7.031394828110933
+            },
+            "zero_noisy": {
+              "answer_over_distractor_rate": 1.0,
+              "mean_answer_logprob": -0.3327895440161228,
+              "mean_margin": 6.625066936016083
+            }
+          }
+        }
+      }
+    },
+    "post_hoc": true,
+    "purpose": "Describe margin/accuracy disagreement without changing primary outcomes."
+  }
+}
