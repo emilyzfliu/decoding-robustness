@@ -1,0 +1,17 @@
+{
+  "model": "Qwen/Qwen2.5-7B",
+  "revision": "d149729398750b98c0af14eb82c78cfe92750796",
+  "dtype": "bfloat16",
+  "seed": 42,
+  "discovery_examples": 4,
+  "confirmation_examples": 4,
+  "batch_size": 4,
+  "max_length": 128,
+  "copying_tokens": 32,
+  "copying_batch_size": 32,
+  "selected_heads": 1,
+  "screen_head_limit": 12,
+  "noise_fraction": 0.3,
+  "discovery_perturbation": "token",
+  "perturbations": ["token", "shuffle"]
+}

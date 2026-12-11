@@ -5,3 +5,8 @@ results*
 __pycache__
 figures/
 myenv
+.venv/
+.pytest_cache/
+.pilot/
+*.local.env
+*.tar.gz

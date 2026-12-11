@@ -1,5 +1,8 @@
 # Input Perturbations Propagate Differently: A Mechanistic Analysis of GPT-2 Robustness
 
+For the isolated cloud-GPU copying-head pilot, including pinned dependencies, GPU turn-taking,
+and migration/resume instructions, see [pilot/README.md](pilot/README.md).
+
 Mechanistic failure modes under lexical, tokenizer, and positional corruption.
 
 Most robustness work treats language models as black boxes and evaluates only output quality under noisy inputs. This project instead takes a mechanistic approach, tracing how different perturbation types propagate internally through GPT-2.
