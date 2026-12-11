@@ -34,6 +34,7 @@ def link(workspace, functional_id, pilot_id):
     files = [functional / "manifest.json", functional / "selection.json", pilot / "manifest.json",
              *sorted((pilot / "discovery").glob("*.json"))]
     return {"post_hoc": True, "discovery_only": True, "functional_run": functional_id,
+            "analysis_source_sha256": file_hash(Path(__file__)),
             "pilot_run": pilot_id, "head_count": len(joined), "correlations": scores,
             "input_sha256": {str(p.relative_to(workspace)): file_hash(p) for p in files},
             "limitations": ["Different prompt draws; both signals use only their respective discovery split.",
