@@ -56,3 +56,13 @@ def test_value_routing_matches_actual_single_token_attention(kind):
     checks = precision_audit(adapter, ids, model.get_output_embeddings().weight.float(), [(0, 0), (1, 3)])
     assert all(row["top5_disagreements"] == 0 for row in checks)
     assert all(row["max_relative_logit_error"] < 1e-5 for row in checks)
+    projection = adapter.projections[0]
+    z = torch.randn(5, adapter.n_heads * adapter.head_dim)
+    for head in range(adapter.n_heads):
+        start, stop = head * adapter.head_dim, (head + 1) * adapter.head_dim
+        masked = z.clone()
+        masked[:, start:stop] = 0
+        _, o = adapter.ov_weights(0, head)
+        expected = z[:, start:stop] @ o
+        actual = projection(z) - projection(masked)
+        torch.testing.assert_close(actual, expected, rtol=1e-5, atol=1e-7)
