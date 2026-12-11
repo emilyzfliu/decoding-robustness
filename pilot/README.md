@@ -4,6 +4,11 @@ This is an exploratory test of whether heads with high copying scores and clean-
 patching recovery also contribute disproportionately to performance under input noise.
 It is not evidence of a new mechanism or a reproduction of the workshop's numerical results.
 
+The [initial validation](reports/2026-12-11/README.md) and
+[copying-score calibration](reports/2026-12-11-calibration/README.md) record completed
+experiments and their limits. Read the calibration before scaling up the copying-score
+hypothesis; larger vocabulary samples did not reveal a strong recovery association.
+
 ## Source and scope
 
 The original implementation is in

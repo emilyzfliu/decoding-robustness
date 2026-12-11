@@ -37,6 +37,9 @@ first MLP changes the representation used in copying analysis. Our single-token,
 per-layer diagnostic is different from that paper's effective embedding; it is an
 input-representation sensitivity check, not a replication or a novel established score.
 
+The completed runs and decision are in the
+[calibration report](reports/2026-12-11-calibration/README.md).
+
 ```bash
 bash scripts/pilot/run.sh --calibrate --reference-run qwen7-pilot-001 \
   --run-id qwen7-calibration-001
