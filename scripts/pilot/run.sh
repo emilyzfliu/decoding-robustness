@@ -13,4 +13,9 @@ busy="$(nvidia-smi -i "$uuid" --query-compute-apps=pid --format=csv,noheader,nou
 [[ -z "$busy" ]] || { echo "GPU already has compute processes; refusing to launch: $busy" >&2; exit 75; }
 export CUDA_VISIBLE_DEVICES="$uuid"
 cd "$DR_REPO"
-exec "$DR_WORKSPACE/venv/bin/python" -m pilot.run "$@"
+entry=pilot.run
+if [[ "${1:-}" == --calibrate ]]; then
+  entry=pilot.calibrate
+  shift
+fi
+exec "$DR_WORKSPACE/venv/bin/python" -m "$entry" "$@"
