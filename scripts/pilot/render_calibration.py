@@ -84,6 +84,9 @@ def build(archive_dir, output_dir):
     fig.suptitle("Copying-score calibration", x=.02, ha="left", fontsize=13)
     fig.savefig(output_dir / "calibration.png", dpi=180)
     fig.savefig(output_dir / "calibration.svg", metadata={"Date": None})
+    svg_path = output_dir / "calibration.svg"
+    svg_path.write_text("\n".join(line.rstrip() for line in svg_path.read_text(encoding="utf-8").splitlines()) + "\n",
+                        encoding="utf-8", newline="\n")
     plt.close(fig)
     for item in evidence:
         summary = json.loads((output_dir / (item["run_id"] + ".summary.json")).read_text())

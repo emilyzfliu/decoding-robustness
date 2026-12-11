@@ -1,3 +1,4 @@
 pilot/** text eol=lf
+pilot/reports/**/*.png binary
 scripts/pilot/** text eol=lf
 tests/pilot/** text eol=lf
