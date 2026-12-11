@@ -1,0 +1,502 @@
+{
+  "copying_minus_matched": {
+    "shuffle": {
+      "mean": {
+        "high": 0.0625,
+        "low": -0.28125,
+        "mean": -0.109375,
+        "n": 4
+      },
+      "zero": {
+        "high": 0.390625,
+        "low": -0.078125,
+        "mean": 0.15625,
+        "n": 4
+      }
+    },
+    "token": {
+      "mean": {
+        "high": 0.140625,
+        "low": -0.28125,
+        "mean": -0.0703125,
+        "n": 4
+      },
+      "zero": {
+        "high": -0.046875,
+        "low": -0.1171875,
+        "mean": -0.0859375,
+        "n": 4
+      }
+    }
+  },
+  "discovery_copying_recovery_spearman": null,
+  "discovery_head_count": 12,
+  "distinct_discovery_copying_scores": 1,
+  "exploratory": true,
+  "groups": {
+    "group_clean_importance": {
+      "shuffle": {
+        "clean_accuracy": 1.0,
+        "clean_margin": 7.296875,
+        "corruption_gap": {
+          "high": 1.65625,
+          "low": 0.0859375,
+          "mean": 0.84765625,
+          "n": 4
+        },
+        "mean_noise_importance": {
+          "high": 0.29296875,
+          "low": -0.421875,
+          "mean": -0.07421875,
+          "n": 4
+        },
+        "noisy_accuracy": 1.0,
+        "noisy_margin": 6.44921875,
+        "patch_gain": {
+          "high": 0.0234375,
+          "low": 0.0,
+          "mean": 0.0078125,
+          "n": 4
+        },
+        "zero_noise_importance": {
+          "high": 0.5546875,
+          "low": -0.125,
+          "mean": 0.203125,
+          "n": 4
+        }
+      },
+      "token": {
+        "clean_accuracy": 1.0,
+        "clean_margin": 7.296875,
+        "corruption_gap": {
+          "high": 2.5625,
+          "low": 1.3671875,
+          "mean": 1.96484375,
+          "n": 4
+        },
+        "mean_noise_importance": {
+          "high": 0.32421875,
+          "low": -0.484375,
+          "mean": -0.09765625,
+          "n": 4
+        },
+        "noisy_accuracy": 1.0,
+        "noisy_margin": 5.33203125,
+        "patch_gain": {
+          "high": 0.171875,
+          "low": 0.0625,
+          "mean": 0.1171875,
+          "n": 4
+        },
+        "zero_noise_importance": {
+          "high": 0.3828125,
+          "low": -0.17578125,
+          "mean": 0.06640625,
+          "n": 4
+        }
+      }
+    },
+    "group_copying": {
+      "shuffle": {
+        "clean_accuracy": 1.0,
+        "clean_margin": 7.296875,
+        "corruption_gap": {
+          "high": 1.65625,
+          "low": 0.0859375,
+          "mean": 0.84765625,
+          "n": 4
+        },
+        "mean_noise_importance": {
+          "high": 0.29296875,
+          "low": -0.421875,
+          "mean": -0.07421875,
+          "n": 4
+        },
+        "noisy_accuracy": 1.0,
+        "noisy_margin": 6.44921875,
+        "patch_gain": {
+          "high": 0.0234375,
+          "low": 0.0,
+          "mean": 0.0078125,
+          "n": 4
+        },
+        "zero_noise_importance": {
+          "high": 0.5546875,
+          "low": -0.125,
+          "mean": 0.203125,
+          "n": 4
+        }
+      },
+      "token": {
+        "clean_accuracy": 1.0,
+        "clean_margin": 7.296875,
+        "corruption_gap": {
+          "high": 2.5625,
+          "low": 1.3671875,
+          "mean": 1.96484375,
+          "n": 4
+        },
+        "mean_noise_importance": {
+          "high": 0.32421875,
+          "low": -0.484375,
+          "mean": -0.09765625,
+          "n": 4
+        },
+        "noisy_accuracy": 1.0,
+        "noisy_margin": 5.33203125,
+        "patch_gain": {
+          "high": 0.171875,
+          "low": 0.0625,
+          "mean": 0.1171875,
+          "n": 4
+        },
+        "zero_noise_importance": {
+          "high": 0.3828125,
+          "low": -0.17578125,
+          "mean": 0.06640625,
+          "n": 4
+        }
+      }
+    },
+    "group_matched": {
+      "shuffle": {
+        "clean_accuracy": 1.0,
+        "clean_margin": 7.296875,
+        "corruption_gap": {
+          "high": 1.65625,
+          "low": 0.0859375,
+          "mean": 0.84765625,
+          "n": 4
+        },
+        "mean_noise_importance": {
+          "high": 0.34765625,
+          "low": -0.2109375,
+          "mean": 0.03515625,
+          "n": 4
+        },
+        "noisy_accuracy": 1.0,
+        "noisy_margin": 6.44921875,
+        "patch_gain": {
+          "high": 0.1171875,
+          "low": -0.0234375,
+          "mean": 0.03125,
+          "n": 4
+        },
+        "zero_noise_importance": {
+          "high": 0.2578125,
+          "low": -0.09375,
+          "mean": 0.046875,
+          "n": 4
+        }
+      },
+      "token": {
+        "clean_accuracy": 1.0,
+        "clean_margin": 7.296875,
+        "corruption_gap": {
+          "high": 2.5625,
+          "low": 1.3671875,
+          "mean": 1.96484375,
+          "n": 4
+        },
+        "mean_noise_importance": {
+          "high": 0.1640625,
+          "low": -0.20703125,
+          "mean": -0.02734375,
+          "n": 4
+        },
+        "noisy_accuracy": 1.0,
+        "noisy_margin": 5.33203125,
+        "patch_gain": {
+          "high": 0.2109375,
+          "low": 0.0625,
+          "mean": 0.13671875,
+          "n": 4
+        },
+        "zero_noise_importance": {
+          "high": 0.4296875,
+          "low": -0.05859375,
+          "mean": 0.15234375,
+          "n": 4
+        }
+      }
+    },
+    "group_recovery": {
+      "shuffle": {
+        "clean_accuracy": 1.0,
+        "clean_margin": 7.296875,
+        "corruption_gap": {
+          "high": 1.65625,
+          "low": 0.0859375,
+          "mean": 0.84765625,
+          "n": 4
+        },
+        "mean_noise_importance": {
+          "high": 0.203125,
+          "low": -0.109375,
+          "mean": 0.03125,
+          "n": 4
+        },
+        "noisy_accuracy": 1.0,
+        "noisy_margin": 6.44921875,
+        "patch_gain": {
+          "high": 0.15625,
+          "low": -0.2421875,
+          "mean": -0.0234375,
+          "n": 4
+        },
+        "zero_noise_importance": {
+          "high": 0.234375,
+          "low": -0.3671875,
+          "mean": -0.0859375,
+          "n": 4
+        }
+      },
+      "token": {
+        "clean_accuracy": 1.0,
+        "clean_margin": 7.296875,
+        "corruption_gap": {
+          "high": 2.5625,
+          "low": 1.3671875,
+          "mean": 1.96484375,
+          "n": 4
+        },
+        "mean_noise_importance": {
+          "high": 0.0546875,
+          "low": -0.328125,
+          "mean": -0.13671875,
+          "n": 4
+        },
+        "noisy_accuracy": 1.0,
+        "noisy_margin": 5.33203125,
+        "patch_gain": {
+          "high": 0.12109375,
+          "low": 0.0234375,
+          "mean": 0.07421875,
+          "n": 4
+        },
+        "zero_noise_importance": {
+          "high": -0.07421875,
+          "low": -0.390625,
+          "mean": -0.21484375,
+          "n": 4
+        }
+      }
+    },
+    "l00_h00": {
+      "shuffle": {
+        "clean_accuracy": 1.0,
+        "clean_margin": 7.296875,
+        "corruption_gap": {
+          "high": 1.65625,
+          "low": 0.0859375,
+          "mean": 0.84765625,
+          "n": 4
+        },
+        "mean_noise_importance": {
+          "high": 0.29296875,
+          "low": -0.421875,
+          "mean": -0.07421875,
+          "n": 4
+        },
+        "noisy_accuracy": 1.0,
+        "noisy_margin": 6.44921875,
+        "patch_gain": {
+          "high": 0.0234375,
+          "low": 0.0,
+          "mean": 0.0078125,
+          "n": 4
+        },
+        "zero_noise_importance": {
+          "high": 0.5546875,
+          "low": -0.125,
+          "mean": 0.203125,
+          "n": 4
+        }
+      },
+      "token": {
+        "clean_accuracy": 1.0,
+        "clean_margin": 7.296875,
+        "corruption_gap": {
+          "high": 2.5625,
+          "low": 1.3671875,
+          "mean": 1.96484375,
+          "n": 4
+        },
+        "mean_noise_importance": {
+          "high": 0.32421875,
+          "low": -0.484375,
+          "mean": -0.09765625,
+          "n": 4
+        },
+        "noisy_accuracy": 1.0,
+        "noisy_margin": 5.33203125,
+        "patch_gain": {
+          "high": 0.171875,
+          "low": 0.0625,
+          "mean": 0.1171875,
+          "n": 4
+        },
+        "zero_noise_importance": {
+          "high": 0.3828125,
+          "low": -0.17578125,
+          "mean": 0.06640625,
+          "n": 4
+        }
+      }
+    },
+    "l00_h02": {
+      "shuffle": {
+        "clean_accuracy": 1.0,
+        "clean_margin": 7.296875,
+        "corruption_gap": {
+          "high": 1.65625,
+          "low": 0.0859375,
+          "mean": 0.84765625,
+          "n": 4
+        },
+        "mean_noise_importance": {
+          "high": 0.203125,
+          "low": -0.109375,
+          "mean": 0.03125,
+          "n": 4
+        },
+        "noisy_accuracy": 1.0,
+        "noisy_margin": 6.44921875,
+        "patch_gain": {
+          "high": 0.15625,
+          "low": -0.2421875,
+          "mean": -0.0234375,
+          "n": 4
+        },
+        "zero_noise_importance": {
+          "high": 0.234375,
+          "low": -0.3671875,
+          "mean": -0.0859375,
+          "n": 4
+        }
+      },
+      "token": {
+        "clean_accuracy": 1.0,
+        "clean_margin": 7.296875,
+        "corruption_gap": {
+          "high": 2.5625,
+          "low": 1.3671875,
+          "mean": 1.96484375,
+          "n": 4
+        },
+        "mean_noise_importance": {
+          "high": 0.0546875,
+          "low": -0.328125,
+          "mean": -0.13671875,
+          "n": 4
+        },
+        "noisy_accuracy": 1.0,
+        "noisy_margin": 5.33203125,
+        "patch_gain": {
+          "high": 0.12109375,
+          "low": 0.0234375,
+          "mean": 0.07421875,
+          "n": 4
+        },
+        "zero_noise_importance": {
+          "high": -0.07421875,
+          "low": -0.390625,
+          "mean": -0.21484375,
+          "n": 4
+        }
+      }
+    },
+    "l00_h03": {
+      "shuffle": {
+        "clean_accuracy": 1.0,
+        "clean_margin": 7.296875,
+        "corruption_gap": {
+          "high": 1.65625,
+          "low": 0.0859375,
+          "mean": 0.84765625,
+          "n": 4
+        },
+        "mean_noise_importance": {
+          "high": 0.34765625,
+          "low": -0.2109375,
+          "mean": 0.03515625,
+          "n": 4
+        },
+        "noisy_accuracy": 1.0,
+        "noisy_margin": 6.44921875,
+        "patch_gain": {
+          "high": 0.1171875,
+          "low": -0.0234375,
+          "mean": 0.03125,
+          "n": 4
+        },
+        "zero_noise_importance": {
+          "high": 0.2578125,
+          "low": -0.09375,
+          "mean": 0.046875,
+          "n": 4
+        }
+      },
+      "token": {
+        "clean_accuracy": 1.0,
+        "clean_margin": 7.296875,
+        "corruption_gap": {
+          "high": 2.5625,
+          "low": 1.3671875,
+          "mean": 1.96484375,
+          "n": 4
+        },
+        "mean_noise_importance": {
+          "high": 0.1640625,
+          "low": -0.20703125,
+          "mean": -0.02734375,
+          "n": 4
+        },
+        "noisy_accuracy": 1.0,
+        "noisy_margin": 5.33203125,
+        "patch_gain": {
+          "high": 0.2109375,
+          "low": 0.0625,
+          "mean": 0.13671875,
+          "n": 4
+        },
+        "zero_noise_importance": {
+          "high": 0.4296875,
+          "low": -0.05859375,
+          "mean": 0.15234375,
+          "n": 4
+        }
+      }
+    }
+  },
+  "limitations": [
+    "Single synthetic IOI task; noise only in irrelevant prefix.",
+    "Only final-position head outputs are intervened on.",
+    "Mean-ablation donors and head selection use discovery split only.",
+    "Confirmation has held-out templates; shuffle is held out from discovery.",
+    "Intervals condition on selected heads and one model; no population-of-models inference.",
+    "Copying score ignores normalization and biases; not proof of a copying mechanism."
+  ],
+  "matched_pairs": [
+    {
+      "control": {
+        "clean_cost": -0.328125,
+        "copying_score": 0.0,
+        "head": 3,
+        "layer": 0,
+        "noise_importance": 0.5,
+        "ov_norm": 4.33013391494751,
+        "recovery": -0.16015625
+      },
+      "copying": {
+        "clean_cost": -0.328125,
+        "copying_score": 0.0,
+        "head": 0,
+        "layer": 0,
+        "noise_importance": 0.546875,
+        "ov_norm": 3.786777973175049,
+        "recovery": -0.20703125
+      }
+    }
+  ]
+}

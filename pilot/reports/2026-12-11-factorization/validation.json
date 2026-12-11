@@ -1,0 +1,201 @@
+[
+  {
+    "archive_sha256": "2c872730793624e0ba5f9c41e4a6b44ed3abfbc48e3a7193a9a291d7bfb278f4",
+    "attempts": [
+      {
+        "elapsed_seconds": 37.98284421995049,
+        "status": "complete"
+      }
+    ],
+    "config": {
+      "batch_size": 8,
+      "dtype": "float32",
+      "functional_run": "gpt2-functional-001",
+      "model": "openai-community/gpt2",
+      "noise_fraction": 0.3,
+      "pairs_per_draw": 64,
+      "perturbations": [
+        "token",
+        "shuffle"
+      ],
+      "protocol": "attention-value-factorization-v1",
+      "protocol_sha256": "b776bf574599d3efbbe43cf8b40abc467df19c68014320daa36f4f97b276ba93",
+      "revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+      "seeds": [
+        46,
+        47
+      ],
+      "tf32": false
+    },
+    "dataset_sha256": "f167fe0618ca876cdca8d539c581d96775302816cb8f48019aca204f220e23da",
+    "elapsed_seconds": 37.98284421995049,
+    "functional_positive_both_draws": {
+      "shuffle": {
+        "both_gain": false,
+        "noise_gap": true,
+        "noise_importance": false,
+        "routing_gain": false,
+        "values_gain": false
+      },
+      "token": {
+        "both_gain": true,
+        "noise_gap": true,
+        "noise_importance": false,
+        "routing_gain": true,
+        "values_gain": false
+      }
+    },
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "label": "GPT-2",
+    "maximum_errors": {
+      "both_vs_direct_margin": 4.57763671875e-05,
+      "component_reconstruction": 9.5367431640625e-07,
+      "noisy_reconstruction_margin": 3.814697265625e-05
+    },
+    "numerical_interpretation_floor": 0.000457763671875,
+    "old_query_overlap": 0,
+    "peak_gpu_memory_bytes": 649037312,
+    "prompt_count": 512,
+    "run_id": "gpt2-factorization-001",
+    "source_commit": "61f70a621d715ae4429a92de98246d5e94c56276",
+    "summary_sha256": "643b10edf3e990fcf0de8d500b55c8de6361d2962710ee6377e83d10cfd68f72",
+    "unique_clean_queries": 256
+  },
+  {
+    "archive_sha256": "6dcefa716b27004c15013d84b3a8b3cb0630bc65e6a7b2e401f2b91d1b283511",
+    "attempts": [
+      {
+        "elapsed_seconds": 85.3081018429948,
+        "status": "complete"
+      }
+    ],
+    "config": {
+      "batch_size": 8,
+      "dtype": "float32",
+      "functional_run": "qwen15-functional-001",
+      "model": "Qwen/Qwen2.5-1.5B",
+      "noise_fraction": 0.3,
+      "pairs_per_draw": 64,
+      "perturbations": [
+        "token",
+        "shuffle"
+      ],
+      "protocol": "attention-value-factorization-v1",
+      "protocol_sha256": "b776bf574599d3efbbe43cf8b40abc467df19c68014320daa36f4f97b276ba93",
+      "revision": "8faed761d45a263340a0528343f099c05c9a4323",
+      "seeds": [
+        46,
+        47
+      ],
+      "tf32": false
+    },
+    "dataset_sha256": "0b2b5cdbd3483a0256beccb9c8f1742a08affc2e61f715e820be2a957a17e076",
+    "elapsed_seconds": 85.3081018429948,
+    "functional_positive_both_draws": {
+      "shuffle": {
+        "both_gain": true,
+        "noise_gap": true,
+        "noise_importance": false,
+        "routing_gain": false,
+        "values_gain": true
+      },
+      "token": {
+        "both_gain": true,
+        "noise_gap": true,
+        "noise_importance": false,
+        "routing_gain": false,
+        "values_gain": true
+      }
+    },
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "label": "Qwen 1.5B",
+    "maximum_errors": {
+      "both_vs_direct_margin": 2.288818359375e-05,
+      "component_reconstruction": 2.86102294921875e-06,
+      "noisy_reconstruction_margin": 2.6702880859375e-05
+    },
+    "numerical_interpretation_floor": 0.00026702880859375,
+    "old_query_overlap": 0,
+    "peak_gpu_memory_bytes": 6322321920,
+    "prompt_count": 512,
+    "run_id": "qwen15-factorization-001",
+    "source_commit": "61f70a621d715ae4429a92de98246d5e94c56276",
+    "summary_sha256": "c1a76853129add207b7c0c4d3c67cbb1ef1d3aabdaac595e1fde35ebd28d334e",
+    "unique_clean_queries": 256
+  },
+  {
+    "archive_sha256": "105cfff7f2662637ca02132be1d26fcd34d073e8b05f18282a61b4644599d163",
+    "attempts": [
+      {
+        "elapsed_seconds": 64.53288867202355,
+        "status": "interrupted"
+      },
+      {
+        "elapsed_seconds": 233.96275478898315,
+        "status": "complete"
+      }
+    ],
+    "config": {
+      "batch_size": 8,
+      "dtype": "float32",
+      "functional_run": "qwen7-functional-001",
+      "model": "Qwen/Qwen2.5-7B",
+      "noise_fraction": 0.3,
+      "pairs_per_draw": 64,
+      "perturbations": [
+        "token",
+        "shuffle"
+      ],
+      "protocol": "attention-value-factorization-v1",
+      "protocol_sha256": "b776bf574599d3efbbe43cf8b40abc467df19c68014320daa36f4f97b276ba93",
+      "revision": "d149729398750b98c0af14eb82c78cfe92750796",
+      "seeds": [
+        46,
+        47
+      ],
+      "tf32": false
+    },
+    "dataset_sha256": "0b2b5cdbd3483a0256beccb9c8f1742a08affc2e61f715e820be2a957a17e076",
+    "elapsed_seconds": 298.4956434610067,
+    "functional_positive_both_draws": {
+      "shuffle": {
+        "both_gain": false,
+        "noise_gap": true,
+        "noise_importance": false,
+        "routing_gain": false,
+        "values_gain": true
+      },
+      "token": {
+        "both_gain": true,
+        "noise_gap": true,
+        "noise_importance": false,
+        "routing_gain": true,
+        "values_gain": false
+      }
+    },
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "label": "Qwen 7B",
+    "maximum_errors": {
+      "both_vs_direct_margin": 7.62939453125e-06,
+      "component_reconstruction": 3.814697265625e-06,
+      "noisy_reconstruction_margin": 7.62939453125e-06
+    },
+    "numerical_interpretation_floor": 7.62939453125e-05,
+    "old_query_overlap": 0,
+    "peak_gpu_memory_bytes": 30806741504,
+    "prompt_count": 512,
+    "resume_validation": {
+      "all_byte_identical": true,
+      "completed_files_preserved": 2,
+      "file_sha256": {
+        "token/group_functional.json": "616c6f662504576a5d062984bff7b3e63fe122e4623406eee2a2375d531ffddb",
+        "token/group_layer_random.json": "430215870edbcdb0fea51b6363f6a1d29fd854e66fa098d979f53fdafe25b377"
+      },
+      "method": "SIGTERM followed by strict --resume"
+    },
+    "run_id": "qwen7-factorization-001",
+    "source_commit": "61f70a621d715ae4429a92de98246d5e94c56276",
+    "summary_sha256": "b53971ac535e70374d2af00cb7bfd4eef3c44c3a2a0932c245e43cd7df1eebdc",
+    "unique_clean_queries": 256
+  }
+]

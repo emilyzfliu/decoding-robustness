@@ -1,0 +1,2211 @@
+{
+  "conditions": [
+    "clean",
+    "paraphrase",
+    "layout"
+  ],
+  "exploratory": true,
+  "limitations": [
+    "Formats change token identities, lengths and positions together; these factors are not separated.",
+    "Three-head contribution is not full-circuit faithfulness; the IOI recipient follows the conventional task assumption.",
+    "One model family, one discovery draw and one fixed donor assignment; intervals condition on the selected groups.",
+    "Calibration sees all formats for task eligibility; layout is held out from head and policy selection only.",
+    "64 paired scenarios per final draw; bootstrap intervals are exploratory and unadjusted for multiple comparisons.",
+    "Fresh scenarios exclude earlier experiments and all other splits; final outputs never determine selection."
+  ],
+  "maximum_control_error": 3.24249267578125e-05,
+  "numerical_interpretation_floor": 0.000324249267578125,
+  "protocol": "autoresearch-format-transfer-v1",
+  "tasks": {
+    "ioi": {
+      "advantages_over_clean_selection": {
+        "balanced": {
+          "replication": {
+            "layout": {
+              "resample": {
+                "degraded_advantage": {
+                  "high": null,
+                  "low": null,
+                  "mean": null,
+                  "n": 0
+                },
+                "format_specific_advantage": {
+                  "high": 0.0,
+                  "low": 0.0,
+                  "mean": 0.0,
+                  "n": 64
+                },
+                "unchanged_correct_advantage": {
+                  "high": 0.0,
+                  "low": 0.0,
+                  "mean": 0.0,
+                  "n": 64
+                },
+                "variant_advantage": {
+                  "high": 0.0,
+                  "low": 0.0,
+                  "mean": 0.0,
+                  "n": 64
+                }
+              },
+              "zero": {
+                "degraded_advantage": {
+                  "high": null,
+                  "low": null,
+                  "mean": null,
+                  "n": 0
+                },
+                "format_specific_advantage": {
+                  "high": 0.0,
+                  "low": 0.0,
+                  "mean": 0.0,
+                  "n": 64
+                },
+                "unchanged_correct_advantage": {
+                  "high": 0.0,
+                  "low": 0.0,
+                  "mean": 0.0,
+                  "n": 64
+                },
+                "variant_advantage": {
+                  "high": 0.0,
+                  "low": 0.0,
+                  "mean": 0.0,
+                  "n": 64
+                }
+              }
+            },
+            "paraphrase": {
+              "resample": {
+                "degraded_advantage": {
+                  "high": null,
+                  "low": null,
+                  "mean": null,
+                  "n": 0
+                },
+                "format_specific_advantage": {
+                  "high": 0.0,
+                  "low": 0.0,
+                  "mean": 0.0,
+                  "n": 64
+                },
+                "unchanged_correct_advantage": {
+                  "high": 0.0,
+                  "low": 0.0,
+                  "mean": 0.0,
+                  "n": 64
+                },
+                "variant_advantage": {
+                  "high": 0.0,
+                  "low": 0.0,
+                  "mean": 0.0,
+                  "n": 64
+                }
+              },
+              "zero": {
+                "degraded_advantage": {
+                  "high": null,
+                  "low": null,
+                  "mean": null,
+                  "n": 0
+                },
+                "format_specific_advantage": {
+                  "high": 0.0,
+                  "low": 0.0,
+                  "mean": 0.0,
+                  "n": 64
+                },
+                "unchanged_correct_advantage": {
+                  "high": 0.0,
+                  "low": 0.0,
+                  "mean": 0.0,
+                  "n": 64
+                },
+                "variant_advantage": {
+                  "high": 0.0,
+                  "low": 0.0,
+                  "mean": 0.0,
+                  "n": 64
+                }
+              }
+            }
+          },
+          "test": {
+            "layout": {
+              "resample": {
+                "degraded_advantage": {
+                  "high": null,
+                  "low": null,
+                  "mean": null,
+                  "n": 0
+                },
+                "format_specific_advantage": {
+                  "high": 0.0,
+                  "low": 0.0,
+                  "mean": 0.0,
+                  "n": 64
+                },
+                "unchanged_correct_advantage": {
+                  "high": 0.0,
+                  "low": 0.0,
+                  "mean": 0.0,
+                  "n": 64
+                },
+                "variant_advantage": {
+                  "high": 0.0,
+                  "low": 0.0,
+                  "mean": 0.0,
+                  "n": 64
+                }
+              },
+              "zero": {
+                "degraded_advantage": {
+                  "high": null,
+                  "low": null,
+                  "mean": null,
+                  "n": 0
+                },
+                "format_specific_advantage": {
+                  "high": 0.0,
+                  "low": 0.0,
+                  "mean": 0.0,
+                  "n": 64
+                },
+                "unchanged_correct_advantage": {
+                  "high": 0.0,
+                  "low": 0.0,
+                  "mean": 0.0,
+                  "n": 64
+                },
+                "variant_advantage": {
+                  "high": 0.0,
+                  "low": 0.0,
+                  "mean": 0.0,
+                  "n": 64
+                }
+              }
+            },
+            "paraphrase": {
+              "resample": {
+                "degraded_advantage": {
+                  "high": 0.0,
+                  "low": 0.0,
+                  "mean": 0.0,
+                  "n": 1
+                },
+                "format_specific_advantage": {
+                  "high": 0.0,
+                  "low": 0.0,
+                  "mean": 0.0,
+                  "n": 64
+                },
+                "unchanged_correct_advantage": {
+                  "high": 0.0,
+                  "low": 0.0,
+                  "mean": 0.0,
+                  "n": 63
+                },
+                "variant_advantage": {
+                  "high": 0.0,
+                  "low": 0.0,
+                  "mean": 0.0,
+                  "n": 64
+                }
+              },
+              "zero": {
+                "degraded_advantage": {
+                  "high": 0.0,
+                  "low": 0.0,
+                  "mean": 0.0,
+                  "n": 1
+                },
+                "format_specific_advantage": {
+                  "high": 0.0,
+                  "low": 0.0,
+                  "mean": 0.0,
+                  "n": 64
+                },
+                "unchanged_correct_advantage": {
+                  "high": 0.0,
+                  "low": 0.0,
+                  "mean": 0.0,
+                  "n": 63
+                },
+                "variant_advantage": {
+                  "high": 0.0,
+                  "low": 0.0,
+                  "mean": 0.0,
+                  "n": 64
+                }
+              }
+            }
+          }
+        },
+        "layer_random": {
+          "replication": {
+            "layout": {
+              "resample": {
+                "degraded_advantage": {
+                  "high": null,
+                  "low": null,
+                  "mean": null,
+                  "n": 0
+                },
+                "format_specific_advantage": {
+                  "high": 0.17981074247509243,
+                  "low": 0.051042834669351576,
+                  "mean": 0.11258182674646378,
+                  "n": 64
+                },
+                "unchanged_correct_advantage": {
+                  "high": -0.388975648023188,
+                  "low": -0.8588459676131606,
+                  "mean": -0.6164716854691505,
+                  "n": 64
+                },
+                "variant_advantage": {
+                  "high": -0.388975648023188,
+                  "low": -0.8588459676131606,
+                  "mean": -0.6164716854691505,
+                  "n": 64
+                }
+              },
+              "zero": {
+                "degraded_advantage": {
+                  "high": null,
+                  "low": null,
+                  "mean": null,
+                  "n": 0
+                },
+                "format_specific_advantage": {
+                  "high": 0.17853817809373143,
+                  "low": 0.06294310372322798,
+                  "mean": 0.11824026703834534,
+                  "n": 64
+                },
+                "unchanged_correct_advantage": {
+                  "high": -0.11828855667263267,
+                  "low": -0.45974970161914824,
+                  "mean": -0.28564199060201645,
+                  "n": 64
+                },
+                "variant_advantage": {
+                  "high": -0.11828855667263267,
+                  "low": -0.45974970161914824,
+                  "mean": -0.28564199060201645,
+                  "n": 64
+                }
+              }
+            },
+            "paraphrase": {
+              "resample": {
+                "degraded_advantage": {
+                  "high": null,
+                  "low": null,
+                  "mean": null,
+                  "n": 0
+                },
+                "format_specific_advantage": {
+                  "high": 0.21305670533329252,
+                  "low": 0.00090057421475649,
+                  "mean": 0.10175645351409912,
+                  "n": 64
+                },
+                "unchanged_correct_advantage": {
+                  "high": -0.4182084335014224,
+                  "low": -0.8430516678839922,
+                  "mean": -0.6272970587015152,
+                  "n": 64
+                },
+                "variant_advantage": {
+                  "high": -0.4182084335014224,
+                  "low": -0.8430516678839922,
+                  "mean": -0.6272970587015152,
+                  "n": 64
+                }
+              },
+              "zero": {
+                "degraded_advantage": {
+                  "high": null,
+                  "low": null,
+                  "mean": null,
+                  "n": 0
+                },
+                "format_specific_advantage": {
+                  "high": 0.2005351645871997,
+                  "low": 0.012975953705608844,
+                  "mean": 0.10166491568088531,
+                  "n": 64
+                },
+                "unchanged_correct_advantage": {
+                  "high": -0.15599853917956352,
+                  "low": -0.4535287721082568,
+                  "mean": -0.30221734195947647,
+                  "n": 64
+                },
+                "variant_advantage": {
+                  "high": -0.15599853917956352,
+                  "low": -0.4535287721082568,
+                  "mean": -0.30221734195947647,
+                  "n": 64
+                }
+              }
+            }
+          },
+          "test": {
+            "layout": {
+              "resample": {
+                "degraded_advantage": {
+                  "high": null,
+                  "low": null,
+                  "mean": null,
+                  "n": 0
+                },
+                "format_specific_advantage": {
+                  "high": 0.14694501832127574,
+                  "low": -0.028517484199255705,
+                  "mean": 0.06003535911440849,
+                  "n": 64
+                },
+                "unchanged_correct_advantage": {
+                  "high": -0.6303183024749159,
+                  "low": -1.1711699346080422,
+                  "mean": -0.8884503692388535,
+                  "n": 64
+                },
+                "variant_advantage": {
+                  "high": -0.6303183024749159,
+                  "low": -1.1711699346080422,
+                  "mean": -0.8884503692388535,
+                  "n": 64
+                }
+              },
+              "zero": {
+                "degraded_advantage": {
+                  "high": null,
+                  "low": null,
+                  "mean": null,
+                  "n": 0
+                },
+                "format_specific_advantage": {
+                  "high": 0.1336808655411005,
+                  "low": 0.001944691315293313,
+                  "mean": 0.06932373344898224,
+                  "n": 64
+                },
+                "unchanged_correct_advantage": {
+                  "high": -0.28918288350105276,
+                  "low": -0.6981116620823741,
+                  "mean": -0.4817737489938736,
+                  "n": 64
+                },
+                "variant_advantage": {
+                  "high": -0.28918288350105276,
+                  "low": -0.6981116620823741,
+                  "mean": -0.4817737489938736,
+                  "n": 64
+                }
+              }
+            },
+            "paraphrase": {
+              "resample": {
+                "degraded_advantage": {
+                  "high": -2.250425338745117,
+                  "low": -2.250425338745117,
+                  "mean": -2.250425338745117,
+                  "n": 1
+                },
+                "format_specific_advantage": {
+                  "high": 0.15978184370324017,
+                  "low": 0.007559793535619974,
+                  "mean": 0.08445257321000099,
+                  "n": 64
+                },
+                "unchanged_correct_advantage": {
+                  "high": -0.6088803777619014,
+                  "low": -1.1037108682450794,
+                  "mean": -0.8420269300067236,
+                  "n": 63
+                },
+                "variant_advantage": {
+                  "high": -0.6251237586140632,
+                  "low": -1.1270476639270783,
+                  "mean": -0.864033155143261,
+                  "n": 64
+                }
+              },
+              "zero": {
+                "degraded_advantage": {
+                  "high": -1.6243500709533691,
+                  "low": -1.6243500709533691,
+                  "mean": -1.6243500709533691,
+                  "n": 1
+                },
+                "format_specific_advantage": {
+                  "high": 0.12147282809019092,
+                  "low": -0.008280830271542073,
+                  "mean": 0.05594159662723541,
+                  "n": 64
+                },
+                "unchanged_correct_advantage": {
+                  "high": -0.28766029921789016,
+                  "low": -0.689896689899384,
+                  "mean": -0.4772321685912117,
+                  "n": 63
+                },
+                "variant_advantage": {
+                  "high": -0.2985482169315219,
+                  "low": -0.7095323393121361,
+                  "mean": -0.4951558858156204,
+                  "n": 64
+                }
+              }
+            }
+          }
+        },
+        "paraphrase": {
+          "replication": {
+            "layout": {
+              "resample": {
+                "degraded_advantage": {
+                  "high": null,
+                  "low": null,
+                  "mean": null,
+                  "n": 0
+                },
+                "format_specific_advantage": {
+                  "high": 0.0,
+                  "low": 0.0,
+                  "mean": 0.0,
+                  "n": 64
+                },
+                "unchanged_correct_advantage": {
+                  "high": 0.0,
+                  "low": 0.0,
+                  "mean": 0.0,
+                  "n": 64
+                },
+                "variant_advantage": {
+                  "high": 0.0,
+                  "low": 0.0,
+                  "mean": 0.0,
+                  "n": 64
+                }
+              },
+              "zero": {
+                "degraded_advantage": {
+                  "high": null,
+                  "low": null,
+                  "mean": null,
+                  "n": 0
+                },
+                "format_specific_advantage": {
+                  "high": 0.0,
+                  "low": 0.0,
+                  "mean": 0.0,
+                  "n": 64
+                },
+                "unchanged_correct_advantage": {
+                  "high": 0.0,
+                  "low": 0.0,
+                  "mean": 0.0,
+                  "n": 64
+                },
+                "variant_advantage": {
+                  "high": 0.0,
+                  "low": 0.0,
+                  "mean": 0.0,
+                  "n": 64
+                }
+              }
+            },
+            "paraphrase": {
+              "resample": {
+                "degraded_advantage": {
+                  "high": null,
+                  "low": null,
+                  "mean": null,
+                  "n": 0
+                },
+                "format_specific_advantage": {
+                  "high": 0.0,
+                  "low": 0.0,
+                  "mean": 0.0,
+                  "n": 64
+                },
+                "unchanged_correct_advantage": {
+                  "high": 0.0,
+                  "low": 0.0,
+                  "mean": 0.0,
+                  "n": 64
+                },
+                "variant_advantage": {
+                  "high": 0.0,
+                  "low": 0.0,
+                  "mean": 0.0,
+                  "n": 64
+                }
+              },
+              "zero": {
+                "degraded_advantage": {
+                  "high": null,
+                  "low": null,
+                  "mean": null,
+                  "n": 0
+                },
+                "format_specific_advantage": {
+                  "high": 0.0,
+                  "low": 0.0,
+                  "mean": 0.0,
+                  "n": 64
+                },
+                "unchanged_correct_advantage": {
+                  "high": 0.0,
+                  "low": 0.0,
+                  "mean": 0.0,
+                  "n": 64
+                },
+                "variant_advantage": {
+                  "high": 0.0,
+                  "low": 0.0,
+                  "mean": 0.0,
+                  "n": 64
+                }
+              }
+            }
+          },
+          "test": {
+            "layout": {
+              "resample": {
+                "degraded_advantage": {
+                  "high": null,
+                  "low": null,
+                  "mean": null,
+                  "n": 0
+                },
+                "format_specific_advantage": {
+                  "high": 0.0,
+                  "low": 0.0,
+                  "mean": 0.0,
+                  "n": 64
+                },
+                "unchanged_correct_advantage": {
+                  "high": 0.0,
+                  "low": 0.0,
+                  "mean": 0.0,
+                  "n": 64
+                },
+                "variant_advantage": {
+                  "high": 0.0,
+                  "low": 0.0,
+                  "mean": 0.0,
+                  "n": 64
+                }
+              },
+              "zero": {
+                "degraded_advantage": {
+                  "high": null,
+                  "low": null,
+                  "mean": null,
+                  "n": 0
+                },
+                "format_specific_advantage": {
+                  "high": 0.0,
+                  "low": 0.0,
+                  "mean": 0.0,
+                  "n": 64
+                },
+                "unchanged_correct_advantage": {
+                  "high": 0.0,
+                  "low": 0.0,
+                  "mean": 0.0,
+                  "n": 64
+                },
+                "variant_advantage": {
+                  "high": 0.0,
+                  "low": 0.0,
+                  "mean": 0.0,
+                  "n": 64
+                }
+              }
+            },
+            "paraphrase": {
+              "resample": {
+                "degraded_advantage": {
+                  "high": 0.0,
+                  "low": 0.0,
+                  "mean": 0.0,
+                  "n": 1
+                },
+                "format_specific_advantage": {
+                  "high": 0.0,
+                  "low": 0.0,
+                  "mean": 0.0,
+                  "n": 64
+                },
+                "unchanged_correct_advantage": {
+                  "high": 0.0,
+                  "low": 0.0,
+                  "mean": 0.0,
+                  "n": 63
+                },
+                "variant_advantage": {
+                  "high": 0.0,
+                  "low": 0.0,
+                  "mean": 0.0,
+                  "n": 64
+                }
+              },
+              "zero": {
+                "degraded_advantage": {
+                  "high": 0.0,
+                  "low": 0.0,
+                  "mean": 0.0,
+                  "n": 1
+                },
+                "format_specific_advantage": {
+                  "high": 0.0,
+                  "low": 0.0,
+                  "mean": 0.0,
+                  "n": 64
+                },
+                "unchanged_correct_advantage": {
+                  "high": 0.0,
+                  "low": 0.0,
+                  "mean": 0.0,
+                  "n": 63
+                },
+                "variant_advantage": {
+                  "high": 0.0,
+                  "low": 0.0,
+                  "mean": 0.0,
+                  "n": 64
+                }
+              }
+            }
+          }
+        }
+      },
+      "groups": {
+        "balanced": {
+          "replication": {
+            "clean": {
+              "baseline_accuracy": 1.0,
+              "baseline_mean_answer_probability": 0.8102982809089697,
+              "methods": {
+                "resample": {
+                  "correct": {
+                    "high": 0.3046875,
+                    "low": 0.125,
+                    "mean": 0.2109375,
+                    "n": 64
+                  },
+                  "logprob": {
+                    "high": 1.0633123576641084,
+                    "low": 0.5623728998005391,
+                    "mean": 0.802871361374855,
+                    "n": 64
+                  },
+                  "margin": {
+                    "high": 1.0538505726493896,
+                    "low": 0.14862984456121925,
+                    "mean": 0.6093101240694523,
+                    "n": 64
+                  },
+                  "probability": {
+                    "high": 0.36186115220424037,
+                    "low": 0.23753282732978725,
+                    "mean": 0.3004599682046164,
+                    "n": 64
+                  }
+                },
+                "zero": {
+                  "correct": {
+                    "high": 0.2265625,
+                    "low": 0.0625,
+                    "mean": 0.140625,
+                    "n": 64
+                  },
+                  "logprob": {
+                    "high": 0.6690636890009046,
+                    "low": 0.2862959705293179,
+                    "mean": 0.4710552468895912,
+                    "n": 64
+                  },
+                  "margin": {
+                    "high": 0.5791371571831406,
+                    "low": -0.2880610595457256,
+                    "mean": 0.1450386643409729,
+                    "n": 64
+                  },
+                  "probability": {
+                    "high": 0.2467697931226108,
+                    "low": 0.12584461505527683,
+                    "mean": 0.1861977613837706,
+                    "n": 64
+                  }
+                }
+              },
+              "pairs": 64
+            },
+            "layout": {
+              "baseline_accuracy": 1.0,
+              "baseline_mean_answer_probability": 0.8799078162208362,
+              "methods": {
+                "resample": {
+                  "correct": {
+                    "high": 0.2890625,
+                    "low": 0.109375,
+                    "mean": 0.1953125,
+                    "n": 64
+                  },
+                  "logprob": {
+                    "high": 0.9193644000217319,
+                    "low": 0.4700002769008279,
+                    "mean": 0.6867907345294952,
+                    "n": 64
+                  },
+                  "margin": {
+                    "high": 0.9929917834699155,
+                    "low": 0.018824107013642795,
+                    "mean": 0.5017227679491043,
+                    "n": 64
+                  },
+                  "probability": {
+                    "high": 0.3690247598670249,
+                    "low": 0.2341059875261349,
+                    "mean": 0.3015184350374663,
+                    "n": 64
+                  }
+                },
+                "zero": {
+                  "correct": {
+                    "high": 0.1953125,
+                    "low": 0.0390625,
+                    "mean": 0.1171875,
+                    "n": 64
+                  },
+                  "logprob": {
+                    "high": 0.5168871415778995,
+                    "low": 0.1942603623494506,
+                    "mean": 0.3494230583310127,
+                    "n": 64
+                  },
+                  "margin": {
+                    "high": 0.46691212272271515,
+                    "low": -0.4576574777252972,
+                    "mean": 0.006558679044246674,
+                    "n": 64
+                  },
+                  "probability": {
+                    "high": 0.22810093913352367,
+                    "low": 0.10524211157759956,
+                    "mean": 0.1660442437667004,
+                    "n": 64
+                  }
+                }
+              },
+              "pairs": 64
+            },
+            "paraphrase": {
+              "baseline_accuracy": 1.0,
+              "baseline_mean_answer_probability": 0.8584029277844141,
+              "methods": {
+                "resample": {
+                  "correct": {
+                    "high": 0.3046875,
+                    "low": 0.1328125,
+                    "mean": 0.21875,
+                    "n": 64
+                  },
+                  "logprob": {
+                    "high": 0.8979721663519741,
+                    "low": 0.49599846098572015,
+                    "mean": 0.6920062303543091,
+                    "n": 64
+                  },
+                  "margin": {
+                    "high": 1.1963204200379554,
+                    "low": 0.3335538826882839,
+                    "mean": 0.7652344480156898,
+                    "n": 64
+                  },
+                  "probability": {
+                    "high": 0.38161552610370364,
+                    "low": 0.247625717971329,
+                    "mean": 0.31447306563065036,
+                    "n": 64
+                  }
+                },
+                "zero": {
+                  "correct": {
+                    "high": 0.1875,
+                    "low": 0.0390625,
+                    "mean": 0.109375,
+                    "n": 64
+                  },
+                  "logprob": {
+                    "high": 0.5028461441397668,
+                    "low": 0.22704873215407134,
+                    "mean": 0.36023906618356705,
+                    "n": 64
+                  },
+                  "margin": {
+                    "high": 0.6423990923911334,
+                    "low": -0.17949694767594337,
+                    "mean": 0.23313764482736588,
+                    "n": 64
+                  },
+                  "probability": {
+                    "high": 0.24869302299504054,
+                    "low": 0.12911455440433772,
+                    "mean": 0.18869223573522664,
+                    "n": 64
+                  }
+                }
+              },
+              "pairs": 64
+            }
+          },
+          "test": {
+            "clean": {
+              "baseline_accuracy": 1.0,
+              "baseline_mean_answer_probability": 0.7875927504917097,
+              "methods": {
+                "resample": {
+                  "correct": {
+                    "high": 0.4064453125000007,
+                    "low": 0.1953125,
+                    "mean": 0.296875,
+                    "n": 64
+                  },
+                  "logprob": {
+                    "high": 1.26219249535352,
+                    "low": 0.7801764320582152,
+                    "mean": 1.0095182247459888,
+                    "n": 64
+                  },
+                  "margin": {
+                    "high": 1.6133587425109,
+                    "low": 0.7421065682545305,
+                    "mean": 1.165096303448081,
+                    "n": 64
+                  },
+                  "probability": {
+                    "high": 0.44363951852481975,
+                    "low": 0.31896046115144466,
+                    "mean": 0.3798613757071914,
+                    "n": 64
+                  }
+                },
+                "zero": {
+                  "correct": {
+                    "high": 0.3125,
+                    "low": 0.1171875,
+                    "mean": 0.2109375,
+                    "n": 64
+                  },
+                  "logprob": {
+                    "high": 0.8191935479640962,
+                    "low": 0.4200644874945283,
+                    "mean": 0.6069441065192223,
+                    "n": 64
+                  },
+                  "margin": {
+                    "high": 0.9391388915479184,
+                    "low": 0.14953864114359022,
+                    "mean": 0.5335000120103359,
+                    "n": 64
+                  },
+                  "probability": {
+                    "high": 0.3127183836634688,
+                    "low": 0.18687696211601776,
+                    "mean": 0.24682885825751827,
+                    "n": 64
+                  }
+                }
+              },
+              "pairs": 64
+            },
+            "layout": {
+              "baseline_accuracy": 1.0,
+              "baseline_mean_answer_probability": 0.8638441596741553,
+              "methods": {
+                "resample": {
+                  "correct": {
+                    "high": 0.40625,
+                    "low": 0.1875,
+                    "mean": 0.2890625,
+                    "n": 64
+                  },
+                  "logprob": {
+                    "high": 1.2136834640055896,
+                    "low": 0.7000645832158625,
+                    "mean": 0.941103108227253,
+                    "n": 64
+                  },
+                  "margin": {
+                    "high": 1.516308332514018,
+                    "low": 0.5308150816708803,
+                    "mean": 1.0234938077628613,
+                    "n": 64
+                  },
+                  "probability": {
+                    "high": 0.44079064326876094,
+                    "low": 0.304860647516791,
+                    "mean": 0.3720252178965979,
+                    "n": 64
+                  }
+                },
+                "zero": {
+                  "correct": {
+                    "high": 0.2890625,
+                    "low": 0.1015625,
+                    "mean": 0.1875,
+                    "n": 64
+                  },
+                  "logprob": {
+                    "high": 0.7351686563342811,
+                    "low": 0.35206268951296804,
+                    "mean": 0.5303453654050827,
+                    "n": 64
+                  },
+                  "margin": {
+                    "high": 0.8457565063610675,
+                    "low": -0.048587994463741756,
+                    "mean": 0.39418458938598633,
+                    "n": 64
+                  },
+                  "probability": {
+                    "high": 0.3000282529592224,
+                    "low": 0.17013861165278474,
+                    "mean": 0.23220055096464098,
+                    "n": 64
+                  }
+                }
+              },
+              "pairs": 64
+            },
+            "paraphrase": {
+              "baseline_accuracy": 0.984375,
+              "baseline_mean_answer_probability": 0.8425423558876888,
+              "methods": {
+                "resample": {
+                  "correct": {
+                    "high": 0.34375,
+                    "low": 0.1484375,
+                    "mean": 0.2421875,
+                    "n": 64
+                  },
+                  "logprob": {
+                    "high": 1.1678373524919152,
+                    "low": 0.6833272391930223,
+                    "mean": 0.9149111956357956,
+                    "n": 64
+                  },
+                  "margin": {
+                    "high": 1.7622274151071906,
+                    "low": 0.8719878152944148,
+                    "mean": 1.3033696468919516,
+                    "n": 64
+                  },
+                  "probability": {
+                    "high": 0.4319473888294777,
+                    "low": 0.30160345469288047,
+                    "mean": 0.3635600843403566,
+                    "n": 64
+                  }
+                },
+                "zero": {
+                  "correct": {
+                    "high": 0.2578125,
+                    "low": 0.078125,
+                    "mean": 0.1640625,
+                    "n": 64
+                  },
+                  "logprob": {
+                    "high": 0.7482614483684301,
+                    "low": 0.35672371443361045,
+                    "mean": 0.5408195853233337,
+                    "n": 64
+                  },
+                  "margin": {
+                    "high": 1.0108774342574178,
+                    "low": 0.20103763407096267,
+                    "mean": 0.5889285057783127,
+                    "n": 64
+                  },
+                  "probability": {
+                    "high": 0.29619396854335406,
+                    "low": 0.1650438897099327,
+                    "mean": 0.22643189142887543,
+                    "n": 64
+                  }
+                }
+              },
+              "pairs": 64
+            }
+          }
+        },
+        "clean": {
+          "replication": {
+            "clean": {
+              "baseline_accuracy": 1.0,
+              "baseline_mean_answer_probability": 0.8102982809089697,
+              "methods": {
+                "resample": {
+                  "correct": {
+                    "high": 0.3046875,
+                    "low": 0.125,
+                    "mean": 0.2109375,
+                    "n": 64
+                  },
+                  "logprob": {
+                    "high": 1.0633123576641084,
+                    "low": 0.5623728998005391,
+                    "mean": 0.802871361374855,
+                    "n": 64
+                  },
+                  "margin": {
+                    "high": 1.0538505726493896,
+                    "low": 0.14862984456121925,
+                    "mean": 0.6093101240694523,
+                    "n": 64
+                  },
+                  "probability": {
+                    "high": 0.36186115220424037,
+                    "low": 0.23753282732978725,
+                    "mean": 0.3004599682046164,
+                    "n": 64
+                  }
+                },
+                "zero": {
+                  "correct": {
+                    "high": 0.2265625,
+                    "low": 0.0625,
+                    "mean": 0.140625,
+                    "n": 64
+                  },
+                  "logprob": {
+                    "high": 0.6690636890009046,
+                    "low": 0.2862959705293179,
+                    "mean": 0.4710552468895912,
+                    "n": 64
+                  },
+                  "margin": {
+                    "high": 0.5791371571831406,
+                    "low": -0.2880610595457256,
+                    "mean": 0.1450386643409729,
+                    "n": 64
+                  },
+                  "probability": {
+                    "high": 0.2467697931226108,
+                    "low": 0.12584461505527683,
+                    "mean": 0.1861977613837706,
+                    "n": 64
+                  }
+                }
+              },
+              "pairs": 64
+            },
+            "layout": {
+              "baseline_accuracy": 1.0,
+              "baseline_mean_answer_probability": 0.8799078162208362,
+              "methods": {
+                "resample": {
+                  "correct": {
+                    "high": 0.2890625,
+                    "low": 0.109375,
+                    "mean": 0.1953125,
+                    "n": 64
+                  },
+                  "logprob": {
+                    "high": 0.9193644000217319,
+                    "low": 0.4700002769008279,
+                    "mean": 0.6867907345294952,
+                    "n": 64
+                  },
+                  "margin": {
+                    "high": 0.9929917834699155,
+                    "low": 0.018824107013642795,
+                    "mean": 0.5017227679491043,
+                    "n": 64
+                  },
+                  "probability": {
+                    "high": 0.3690247598670249,
+                    "low": 0.2341059875261349,
+                    "mean": 0.3015184350374663,
+                    "n": 64
+                  }
+                },
+                "zero": {
+                  "correct": {
+                    "high": 0.1953125,
+                    "low": 0.0390625,
+                    "mean": 0.1171875,
+                    "n": 64
+                  },
+                  "logprob": {
+                    "high": 0.5168871415778995,
+                    "low": 0.1942603623494506,
+                    "mean": 0.3494230583310127,
+                    "n": 64
+                  },
+                  "margin": {
+                    "high": 0.46691212272271515,
+                    "low": -0.4576574777252972,
+                    "mean": 0.006558679044246674,
+                    "n": 64
+                  },
+                  "probability": {
+                    "high": 0.22810093913352367,
+                    "low": 0.10524211157759956,
+                    "mean": 0.1660442437667004,
+                    "n": 64
+                  }
+                }
+              },
+              "pairs": 64
+            },
+            "paraphrase": {
+              "baseline_accuracy": 1.0,
+              "baseline_mean_answer_probability": 0.8584029277844141,
+              "methods": {
+                "resample": {
+                  "correct": {
+                    "high": 0.3046875,
+                    "low": 0.1328125,
+                    "mean": 0.21875,
+                    "n": 64
+                  },
+                  "logprob": {
+                    "high": 0.8979721663519741,
+                    "low": 0.49599846098572015,
+                    "mean": 0.6920062303543091,
+                    "n": 64
+                  },
+                  "margin": {
+                    "high": 1.1963204200379554,
+                    "low": 0.3335538826882839,
+                    "mean": 0.7652344480156898,
+                    "n": 64
+                  },
+                  "probability": {
+                    "high": 0.38161552610370364,
+                    "low": 0.247625717971329,
+                    "mean": 0.31447306563065036,
+                    "n": 64
+                  }
+                },
+                "zero": {
+                  "correct": {
+                    "high": 0.1875,
+                    "low": 0.0390625,
+                    "mean": 0.109375,
+                    "n": 64
+                  },
+                  "logprob": {
+                    "high": 0.5028461441397668,
+                    "low": 0.22704873215407134,
+                    "mean": 0.36023906618356705,
+                    "n": 64
+                  },
+                  "margin": {
+                    "high": 0.6423990923911334,
+                    "low": -0.17949694767594337,
+                    "mean": 0.23313764482736588,
+                    "n": 64
+                  },
+                  "probability": {
+                    "high": 0.24869302299504054,
+                    "low": 0.12911455440433772,
+                    "mean": 0.18869223573522664,
+                    "n": 64
+                  }
+                }
+              },
+              "pairs": 64
+            }
+          },
+          "test": {
+            "clean": {
+              "baseline_accuracy": 1.0,
+              "baseline_mean_answer_probability": 0.7875927504917097,
+              "methods": {
+                "resample": {
+                  "correct": {
+                    "high": 0.4064453125000007,
+                    "low": 0.1953125,
+                    "mean": 0.296875,
+                    "n": 64
+                  },
+                  "logprob": {
+                    "high": 1.26219249535352,
+                    "low": 0.7801764320582152,
+                    "mean": 1.0095182247459888,
+                    "n": 64
+                  },
+                  "margin": {
+                    "high": 1.6133587425109,
+                    "low": 0.7421065682545305,
+                    "mean": 1.165096303448081,
+                    "n": 64
+                  },
+                  "probability": {
+                    "high": 0.44363951852481975,
+                    "low": 0.31896046115144466,
+                    "mean": 0.3798613757071914,
+                    "n": 64
+                  }
+                },
+                "zero": {
+                  "correct": {
+                    "high": 0.3125,
+                    "low": 0.1171875,
+                    "mean": 0.2109375,
+                    "n": 64
+                  },
+                  "logprob": {
+                    "high": 0.8191935479640962,
+                    "low": 0.4200644874945283,
+                    "mean": 0.6069441065192223,
+                    "n": 64
+                  },
+                  "margin": {
+                    "high": 0.9391388915479184,
+                    "low": 0.14953864114359022,
+                    "mean": 0.5335000120103359,
+                    "n": 64
+                  },
+                  "probability": {
+                    "high": 0.3127183836634688,
+                    "low": 0.18687696211601776,
+                    "mean": 0.24682885825751827,
+                    "n": 64
+                  }
+                }
+              },
+              "pairs": 64
+            },
+            "layout": {
+              "baseline_accuracy": 1.0,
+              "baseline_mean_answer_probability": 0.8638441596741553,
+              "methods": {
+                "resample": {
+                  "correct": {
+                    "high": 0.40625,
+                    "low": 0.1875,
+                    "mean": 0.2890625,
+                    "n": 64
+                  },
+                  "logprob": {
+                    "high": 1.2136834640055896,
+                    "low": 0.7000645832158625,
+                    "mean": 0.941103108227253,
+                    "n": 64
+                  },
+                  "margin": {
+                    "high": 1.516308332514018,
+                    "low": 0.5308150816708803,
+                    "mean": 1.0234938077628613,
+                    "n": 64
+                  },
+                  "probability": {
+                    "high": 0.44079064326876094,
+                    "low": 0.304860647516791,
+                    "mean": 0.3720252178965979,
+                    "n": 64
+                  }
+                },
+                "zero": {
+                  "correct": {
+                    "high": 0.2890625,
+                    "low": 0.1015625,
+                    "mean": 0.1875,
+                    "n": 64
+                  },
+                  "logprob": {
+                    "high": 0.7351686563342811,
+                    "low": 0.35206268951296804,
+                    "mean": 0.5303453654050827,
+                    "n": 64
+                  },
+                  "margin": {
+                    "high": 0.8457565063610675,
+                    "low": -0.048587994463741756,
+                    "mean": 0.39418458938598633,
+                    "n": 64
+                  },
+                  "probability": {
+                    "high": 0.3000282529592224,
+                    "low": 0.17013861165278474,
+                    "mean": 0.23220055096464098,
+                    "n": 64
+                  }
+                }
+              },
+              "pairs": 64
+            },
+            "paraphrase": {
+              "baseline_accuracy": 0.984375,
+              "baseline_mean_answer_probability": 0.8425423558876888,
+              "methods": {
+                "resample": {
+                  "correct": {
+                    "high": 0.34375,
+                    "low": 0.1484375,
+                    "mean": 0.2421875,
+                    "n": 64
+                  },
+                  "logprob": {
+                    "high": 1.1678373524919152,
+                    "low": 0.6833272391930223,
+                    "mean": 0.9149111956357956,
+                    "n": 64
+                  },
+                  "margin": {
+                    "high": 1.7622274151071906,
+                    "low": 0.8719878152944148,
+                    "mean": 1.3033696468919516,
+                    "n": 64
+                  },
+                  "probability": {
+                    "high": 0.4319473888294777,
+                    "low": 0.30160345469288047,
+                    "mean": 0.3635600843403566,
+                    "n": 64
+                  }
+                },
+                "zero": {
+                  "correct": {
+                    "high": 0.2578125,
+                    "low": 0.078125,
+                    "mean": 0.1640625,
+                    "n": 64
+                  },
+                  "logprob": {
+                    "high": 0.7482614483684301,
+                    "low": 0.35672371443361045,
+                    "mean": 0.5408195853233337,
+                    "n": 64
+                  },
+                  "margin": {
+                    "high": 1.0108774342574178,
+                    "low": 0.20103763407096267,
+                    "mean": 0.5889285057783127,
+                    "n": 64
+                  },
+                  "probability": {
+                    "high": 0.29619396854335406,
+                    "low": 0.1650438897099327,
+                    "mean": 0.22643189142887543,
+                    "n": 64
+                  }
+                }
+              },
+              "pairs": 64
+            }
+          }
+        },
+        "layer_random": {
+          "replication": {
+            "clean": {
+              "baseline_accuracy": 1.0,
+              "baseline_mean_answer_probability": 0.8102982809089697,
+              "methods": {
+                "resample": {
+                  "correct": {
+                    "high": 0.0,
+                    "low": 0.0,
+                    "mean": 0.0,
+                    "n": 64
+                  },
+                  "logprob": {
+                    "high": 0.1098976667970419,
+                    "low": 0.043331227079033856,
+                    "mean": 0.07381784915924072,
+                    "n": 64
+                  },
+                  "margin": {
+                    "high": 0.16371439155191184,
+                    "low": -0.15919635416939854,
+                    "mean": -0.00018995627760887146,
+                    "n": 64
+                  },
+                  "probability": {
+                    "high": 0.06736818155968184,
+                    "low": 0.03012468259346751,
+                    "mean": 0.047510668492223476,
+                    "n": 64
+                  }
+                },
+                "zero": {
+                  "correct": {
+                    "high": 0.0,
+                    "low": 0.0,
+                    "mean": 0.0,
+                    "n": 64
+                  },
+                  "logprob": {
+                    "high": 0.10274209063500167,
+                    "low": 0.03735079448670149,
+                    "mean": 0.06717298924922943,
+                    "n": 64
+                  },
+                  "margin": {
+                    "high": 0.17357582030817867,
+                    "low": -0.16073682522401214,
+                    "mean": 0.005274143069982529,
+                    "n": 64
+                  },
+                  "probability": {
+                    "high": 0.06287332653908949,
+                    "low": 0.025652859538491647,
+                    "mean": 0.043111395134421644,
+                    "n": 64
+                  }
+                }
+              },
+              "pairs": 64
+            },
+            "layout": {
+              "baseline_accuracy": 1.0,
+              "baseline_mean_answer_probability": 0.8799078162208362,
+              "methods": {
+                "resample": {
+                  "correct": {
+                    "high": 0.0,
+                    "low": 0.0,
+                    "mean": 0.0,
+                    "n": 64
+                  },
+                  "logprob": {
+                    "high": 0.10600519645959139,
+                    "low": 0.040417609922587874,
+                    "mean": 0.0703190490603447,
+                    "n": 64
+                  },
+                  "margin": {
+                    "high": 0.1902116739191115,
+                    "low": -0.2758511550724506,
+                    "mean": -0.04580074921250343,
+                    "n": 64
+                  },
+                  "probability": {
+                    "high": 0.07084905362913005,
+                    "low": 0.03115166267147914,
+                    "mean": 0.049817835392806,
+                    "n": 64
+                  }
+                },
+                "zero": {
+                  "correct": {
+                    "high": 0.0,
+                    "low": 0.0,
+                    "mean": 0.0,
+                    "n": 64
+                  },
+                  "logprob": {
+                    "high": 0.09654337428510189,
+                    "low": 0.03580602388828993,
+                    "mean": 0.06378106772899628,
+                    "n": 64
+                  },
+                  "margin": {
+                    "high": 0.2009412918239832,
+                    "low": -0.27889519138261676,
+                    "mean": -0.04429686442017555,
+                    "n": 64
+                  },
+                  "probability": {
+                    "high": 0.06666429543326224,
+                    "low": 0.026941662394113476,
+                    "mean": 0.045723399625134026,
+                    "n": 64
+                  }
+                }
+              },
+              "pairs": 64
+            },
+            "paraphrase": {
+              "baseline_accuracy": 1.0,
+              "baseline_mean_answer_probability": 0.8584029277844141,
+              "methods": {
+                "resample": {
+                  "correct": {
+                    "high": 0.0234375,
+                    "low": 0.0,
+                    "mean": 0.0078125,
+                    "n": 64
+                  },
+                  "logprob": {
+                    "high": 0.09221667274832726,
+                    "low": 0.03989400193095207,
+                    "mean": 0.06470917165279388,
+                    "n": 64
+                  },
+                  "margin": {
+                    "high": 0.21024996070191265,
+                    "low": -0.12619035532698034,
+                    "mean": 0.03842392563819885,
+                    "n": 64
+                  },
+                  "probability": {
+                    "high": 0.06430023935906048,
+                    "low": 0.02898838835107373,
+                    "mean": 0.046003201398179865,
+                    "n": 64
+                  }
+                },
+                "zero": {
+                  "correct": {
+                    "high": 0.0234375,
+                    "low": 0.0,
+                    "mean": 0.0078125,
+                    "n": 64
+                  },
+                  "logprob": {
+                    "high": 0.08431682009249926,
+                    "low": 0.0340736024081707,
+                    "mean": 0.058021724224090576,
+                    "n": 64
+                  },
+                  "margin": {
+                    "high": 0.20973301464691768,
+                    "low": -0.1352668005041778,
+                    "mean": 0.03536699339747429,
+                    "n": 64
+                  },
+                  "probability": {
+                    "high": 0.05887332346529703,
+                    "low": 0.02437670514763292,
+                    "mean": 0.041012817579907115,
+                    "n": 64
+                  }
+                }
+              },
+              "pairs": 64
+            }
+          },
+          "test": {
+            "clean": {
+              "baseline_accuracy": 1.0,
+              "baseline_mean_answer_probability": 0.7875927504917097,
+              "methods": {
+                "resample": {
+                  "correct": {
+                    "high": 0.0,
+                    "low": 0.0,
+                    "mean": 0.0,
+                    "n": 64
+                  },
+                  "logprob": {
+                    "high": 0.09818943813443186,
+                    "low": 0.030293187871575356,
+                    "mean": 0.0610324963927269,
+                    "n": 64
+                  },
+                  "margin": {
+                    "high": 0.1675730540417135,
+                    "low": -0.09003077084198594,
+                    "mean": 0.03838566690683365,
+                    "n": 64
+                  },
+                  "probability": {
+                    "high": 0.05642363396341879,
+                    "low": 0.019819701421441908,
+                    "mean": 0.03676559296182462,
+                    "n": 64
+                  }
+                },
+                "zero": {
+                  "correct": {
+                    "high": 0.0,
+                    "low": 0.0,
+                    "mean": 0.0,
+                    "n": 64
+                  },
+                  "logprob": {
+                    "high": 0.09342955499887468,
+                    "low": 0.024382281489670275,
+                    "mean": 0.055846624076366425,
+                    "n": 64
+                  },
+                  "margin": {
+                    "high": 0.1735451745800674,
+                    "low": -0.093466223962605,
+                    "mean": 0.04149704426527023,
+                    "n": 64
+                  },
+                  "probability": {
+                    "high": 0.05280430669558689,
+                    "low": 0.01528342993603252,
+                    "mean": 0.032616100507455816,
+                    "n": 64
+                  }
+                }
+              },
+              "pairs": 64
+            },
+            "layout": {
+              "baseline_accuracy": 1.0,
+              "baseline_mean_answer_probability": 0.8638441596741553,
+              "methods": {
+                "resample": {
+                  "correct": {
+                    "high": 0.0,
+                    "low": 0.0,
+                    "mean": 0.0,
+                    "n": 64
+                  },
+                  "logprob": {
+                    "high": 0.092513120546937,
+                    "low": 0.021012205816805362,
+                    "mean": 0.052652738988399506,
+                    "n": 64
+                  },
+                  "margin": {
+                    "high": 0.15400369446724663,
+                    "low": -0.19523871997371314,
+                    "mean": -0.016499094665050507,
+                    "n": 64
+                  },
+                  "probability": {
+                    "high": 0.055689914743492594,
+                    "low": 0.01599235103144973,
+                    "mean": 0.03362828013252081,
+                    "n": 64
+                  }
+                },
+                "zero": {
+                  "correct": {
+                    "high": 0.0,
+                    "low": 0.0,
+                    "mean": 0.0,
+                    "n": 64
+                  },
+                  "logprob": {
+                    "high": 0.09000803101807833,
+                    "low": 0.015216704830527306,
+                    "mean": 0.048571616411209106,
+                    "n": 64
+                  },
+                  "margin": {
+                    "high": 0.15542468586936592,
+                    "low": -0.20884934747591613,
+                    "mean": -0.022965915501117706,
+                    "n": 64
+                  },
+                  "probability": {
+                    "high": 0.052364214354193896,
+                    "low": 0.01139814589852679,
+                    "mean": 0.029786264652383515,
+                    "n": 64
+                  }
+                }
+              },
+              "pairs": 64
+            },
+            "paraphrase": {
+              "baseline_accuracy": 0.984375,
+              "baseline_mean_answer_probability": 0.8425423558876888,
+              "methods": {
+                "resample": {
+                  "correct": {
+                    "high": 0.0,
+                    "low": 0.0,
+                    "mean": 0.0,
+                    "n": 64
+                  },
+                  "logprob": {
+                    "high": 0.0781573696061969,
+                    "low": 0.027807955630123615,
+                    "mean": 0.05087804049253464,
+                    "n": 64
+                  },
+                  "margin": {
+                    "high": 0.17769919689744712,
+                    "low": -0.08579522408545018,
+                    "mean": 0.045780252665281296,
+                    "n": 64
+                  },
+                  "probability": {
+                    "high": 0.05311562801627602,
+                    "low": 0.019689702681229056,
+                    "mean": 0.03531093837807696,
+                    "n": 64
+                  }
+                },
+                "zero": {
+                  "correct": {
+                    "high": 0.0,
+                    "low": 0.0,
+                    "mean": 0.0,
+                    "n": 64
+                  },
+                  "logprob": {
+                    "high": 0.0730421129614115,
+                    "low": 0.021781321987509726,
+                    "mean": 0.04566369950771332,
+                    "n": 64
+                  },
+                  "margin": {
+                    "high": 0.17765260459855206,
+                    "low": -0.09924905207008124,
+                    "mean": 0.04100889340043068,
+                    "n": 64
+                  },
+                  "probability": {
+                    "high": 0.04971837759464395,
+                    "low": 0.015473611372920198,
+                    "mean": 0.03131354555191145,
+                    "n": 64
+                  }
+                }
+              },
+              "pairs": 64
+            }
+          }
+        },
+        "paraphrase": {
+          "replication": {
+            "clean": {
+              "baseline_accuracy": 1.0,
+              "baseline_mean_answer_probability": 0.8102982809089697,
+              "methods": {
+                "resample": {
+                  "correct": {
+                    "high": 0.3046875,
+                    "low": 0.125,
+                    "mean": 0.2109375,
+                    "n": 64
+                  },
+                  "logprob": {
+                    "high": 1.0633123576641084,
+                    "low": 0.5623728998005391,
+                    "mean": 0.802871361374855,
+                    "n": 64
+                  },
+                  "margin": {
+                    "high": 1.0538505726493896,
+                    "low": 0.14862984456121925,
+                    "mean": 0.6093101240694523,
+                    "n": 64
+                  },
+                  "probability": {
+                    "high": 0.36186115220424037,
+                    "low": 0.23753282732978725,
+                    "mean": 0.3004599682046164,
+                    "n": 64
+                  }
+                },
+                "zero": {
+                  "correct": {
+                    "high": 0.2265625,
+                    "low": 0.0625,
+                    "mean": 0.140625,
+                    "n": 64
+                  },
+                  "logprob": {
+                    "high": 0.6690636890009046,
+                    "low": 0.2862959705293179,
+                    "mean": 0.4710552468895912,
+                    "n": 64
+                  },
+                  "margin": {
+                    "high": 0.5791371571831406,
+                    "low": -0.2880610595457256,
+                    "mean": 0.1450386643409729,
+                    "n": 64
+                  },
+                  "probability": {
+                    "high": 0.2467697931226108,
+                    "low": 0.12584461505527683,
+                    "mean": 0.1861977613837706,
+                    "n": 64
+                  }
+                }
+              },
+              "pairs": 64
+            },
+            "layout": {
+              "baseline_accuracy": 1.0,
+              "baseline_mean_answer_probability": 0.8799078162208362,
+              "methods": {
+                "resample": {
+                  "correct": {
+                    "high": 0.2890625,
+                    "low": 0.109375,
+                    "mean": 0.1953125,
+                    "n": 64
+                  },
+                  "logprob": {
+                    "high": 0.9193644000217319,
+                    "low": 0.4700002769008279,
+                    "mean": 0.6867907345294952,
+                    "n": 64
+                  },
+                  "margin": {
+                    "high": 0.9929917834699155,
+                    "low": 0.018824107013642795,
+                    "mean": 0.5017227679491043,
+                    "n": 64
+                  },
+                  "probability": {
+                    "high": 0.3690247598670249,
+                    "low": 0.2341059875261349,
+                    "mean": 0.3015184350374663,
+                    "n": 64
+                  }
+                },
+                "zero": {
+                  "correct": {
+                    "high": 0.1953125,
+                    "low": 0.0390625,
+                    "mean": 0.1171875,
+                    "n": 64
+                  },
+                  "logprob": {
+                    "high": 0.5168871415778995,
+                    "low": 0.1942603623494506,
+                    "mean": 0.3494230583310127,
+                    "n": 64
+                  },
+                  "margin": {
+                    "high": 0.46691212272271515,
+                    "low": -0.4576574777252972,
+                    "mean": 0.006558679044246674,
+                    "n": 64
+                  },
+                  "probability": {
+                    "high": 0.22810093913352367,
+                    "low": 0.10524211157759956,
+                    "mean": 0.1660442437667004,
+                    "n": 64
+                  }
+                }
+              },
+              "pairs": 64
+            },
+            "paraphrase": {
+              "baseline_accuracy": 1.0,
+              "baseline_mean_answer_probability": 0.8584029277844141,
+              "methods": {
+                "resample": {
+                  "correct": {
+                    "high": 0.3046875,
+                    "low": 0.1328125,
+                    "mean": 0.21875,
+                    "n": 64
+                  },
+                  "logprob": {
+                    "high": 0.8979721663519741,
+                    "low": 0.49599846098572015,
+                    "mean": 0.6920062303543091,
+                    "n": 64
+                  },
+                  "margin": {
+                    "high": 1.1963204200379554,
+                    "low": 0.3335538826882839,
+                    "mean": 0.7652344480156898,
+                    "n": 64
+                  },
+                  "probability": {
+                    "high": 0.38161552610370364,
+                    "low": 0.247625717971329,
+                    "mean": 0.31447306563065036,
+                    "n": 64
+                  }
+                },
+                "zero": {
+                  "correct": {
+                    "high": 0.1875,
+                    "low": 0.0390625,
+                    "mean": 0.109375,
+                    "n": 64
+                  },
+                  "logprob": {
+                    "high": 0.5028461441397668,
+                    "low": 0.22704873215407134,
+                    "mean": 0.36023906618356705,
+                    "n": 64
+                  },
+                  "margin": {
+                    "high": 0.6423990923911334,
+                    "low": -0.17949694767594337,
+                    "mean": 0.23313764482736588,
+                    "n": 64
+                  },
+                  "probability": {
+                    "high": 0.24869302299504054,
+                    "low": 0.12911455440433772,
+                    "mean": 0.18869223573522664,
+                    "n": 64
+                  }
+                }
+              },
+              "pairs": 64
+            }
+          },
+          "test": {
+            "clean": {
+              "baseline_accuracy": 1.0,
+              "baseline_mean_answer_probability": 0.7875927504917097,
+              "methods": {
+                "resample": {
+                  "correct": {
+                    "high": 0.4064453125000007,
+                    "low": 0.1953125,
+                    "mean": 0.296875,
+                    "n": 64
+                  },
+                  "logprob": {
+                    "high": 1.26219249535352,
+                    "low": 0.7801764320582152,
+                    "mean": 1.0095182247459888,
+                    "n": 64
+                  },
+                  "margin": {
+                    "high": 1.6133587425109,
+                    "low": 0.7421065682545305,
+                    "mean": 1.165096303448081,
+                    "n": 64
+                  },
+                  "probability": {
+                    "high": 0.44363951852481975,
+                    "low": 0.31896046115144466,
+                    "mean": 0.3798613757071914,
+                    "n": 64
+                  }
+                },
+                "zero": {
+                  "correct": {
+                    "high": 0.3125,
+                    "low": 0.1171875,
+                    "mean": 0.2109375,
+                    "n": 64
+                  },
+                  "logprob": {
+                    "high": 0.8191935479640962,
+                    "low": 0.4200644874945283,
+                    "mean": 0.6069441065192223,
+                    "n": 64
+                  },
+                  "margin": {
+                    "high": 0.9391388915479184,
+                    "low": 0.14953864114359022,
+                    "mean": 0.5335000120103359,
+                    "n": 64
+                  },
+                  "probability": {
+                    "high": 0.3127183836634688,
+                    "low": 0.18687696211601776,
+                    "mean": 0.24682885825751827,
+                    "n": 64
+                  }
+                }
+              },
+              "pairs": 64
+            },
+            "layout": {
+              "baseline_accuracy": 1.0,
+              "baseline_mean_answer_probability": 0.8638441596741553,
+              "methods": {
+                "resample": {
+                  "correct": {
+                    "high": 0.40625,
+                    "low": 0.1875,
+                    "mean": 0.2890625,
+                    "n": 64
+                  },
+                  "logprob": {
+                    "high": 1.2136834640055896,
+                    "low": 0.7000645832158625,
+                    "mean": 0.941103108227253,
+                    "n": 64
+                  },
+                  "margin": {
+                    "high": 1.516308332514018,
+                    "low": 0.5308150816708803,
+                    "mean": 1.0234938077628613,
+                    "n": 64
+                  },
+                  "probability": {
+                    "high": 0.44079064326876094,
+                    "low": 0.304860647516791,
+                    "mean": 0.3720252178965979,
+                    "n": 64
+                  }
+                },
+                "zero": {
+                  "correct": {
+                    "high": 0.2890625,
+                    "low": 0.1015625,
+                    "mean": 0.1875,
+                    "n": 64
+                  },
+                  "logprob": {
+                    "high": 0.7351686563342811,
+                    "low": 0.35206268951296804,
+                    "mean": 0.5303453654050827,
+                    "n": 64
+                  },
+                  "margin": {
+                    "high": 0.8457565063610675,
+                    "low": -0.048587994463741756,
+                    "mean": 0.39418458938598633,
+                    "n": 64
+                  },
+                  "probability": {
+                    "high": 0.3000282529592224,
+                    "low": 0.17013861165278474,
+                    "mean": 0.23220055096464098,
+                    "n": 64
+                  }
+                }
+              },
+              "pairs": 64
+            },
+            "paraphrase": {
+              "baseline_accuracy": 0.984375,
+              "baseline_mean_answer_probability": 0.8425423558876888,
+              "methods": {
+                "resample": {
+                  "correct": {
+                    "high": 0.34375,
+                    "low": 0.1484375,
+                    "mean": 0.2421875,
+                    "n": 64
+                  },
+                  "logprob": {
+                    "high": 1.1678373524919152,
+                    "low": 0.6833272391930223,
+                    "mean": 0.9149111956357956,
+                    "n": 64
+                  },
+                  "margin": {
+                    "high": 1.7622274151071906,
+                    "low": 0.8719878152944148,
+                    "mean": 1.3033696468919516,
+                    "n": 64
+                  },
+                  "probability": {
+                    "high": 0.4319473888294777,
+                    "low": 0.30160345469288047,
+                    "mean": 0.3635600843403566,
+                    "n": 64
+                  }
+                },
+                "zero": {
+                  "correct": {
+                    "high": 0.2578125,
+                    "low": 0.078125,
+                    "mean": 0.1640625,
+                    "n": 64
+                  },
+                  "logprob": {
+                    "high": 0.7482614483684301,
+                    "low": 0.35672371443361045,
+                    "mean": 0.5408195853233337,
+                    "n": 64
+                  },
+                  "margin": {
+                    "high": 1.0108774342574178,
+                    "low": 0.20103763407096267,
+                    "mean": 0.5889285057783127,
+                    "n": 64
+                  },
+                  "probability": {
+                    "high": 0.29619396854335406,
+                    "low": 0.1650438897099327,
+                    "mean": 0.22643189142887543,
+                    "n": 64
+                  }
+                }
+              },
+              "pairs": 64
+            }
+          }
+        }
+      },
+      "maximum_control_error": 3.24249267578125e-05,
+      "selection": {
+        "frozen_before_test": true,
+        "headsets": {
+          "balanced": [
+            [
+              27,
+              5
+            ],
+            [
+              27,
+              3
+            ],
+            [
+              23,
+              11
+            ]
+          ],
+          "clean": [
+            [
+              27,
+              5
+            ],
+            [
+              27,
+              3
+            ],
+            [
+              23,
+              11
+            ]
+          ],
+          "layer_random": [
+            [
+              27,
+              4
+            ],
+            [
+              27,
+              19
+            ],
+            [
+              23,
+              10
+            ]
+          ],
+          "paraphrase": [
+            [
+              27,
+              5
+            ],
+            [
+              27,
+              3
+            ],
+            [
+              23,
+              11
+            ]
+          ]
+        },
+        "reason": "Maximum validation paraphrase cost; retain 80% of positive clean cost; ties favor clean.",
+        "validation": {
+          "balanced": {
+            "clean_cost": 0.8647007197141647,
+            "paraphrase_cost": 0.8247428387403488
+          },
+          "clean": {
+            "clean_cost": 0.8647007197141647,
+            "paraphrase_cost": 0.8247428387403488
+          },
+          "paraphrase": {
+            "clean_cost": 0.8647007197141647,
+            "paraphrase_cost": 0.8247428387403488
+          }
+        },
+        "winner": "clean"
+      }
+    }
+  }
+}

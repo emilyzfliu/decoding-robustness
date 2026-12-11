@@ -1,0 +1,361 @@
+[
+  {
+    "archive_sha256": "e9398ebb67f72556036fe829c77678bb4cccc0beed86560f4cb6bfab05fedf7d",
+    "attempts": [
+      {
+        "elapsed_seconds": 8.642664727987722,
+        "status": "complete"
+      }
+    ],
+    "config": {
+      "batch_size": 8,
+      "calibration_runs": null,
+      "conditions": [
+        "clean",
+        "paraphrase",
+        "layout"
+      ],
+      "dtype": "float32",
+      "eligible_tasks": null,
+      "max_seconds": 3600,
+      "model": "Qwen/Qwen2.5-1.5B",
+      "model_key": "qwen15",
+      "phase": "calibration",
+      "policies": [
+        "clean",
+        "paraphrase",
+        "balanced"
+      ],
+      "protocol": "autoresearch-format-transfer-v1",
+      "protocol_sha256": "2b5b0448d32136c5e37dbfe10b5dec1d9e0f7954ab9cab2eafed220c1ccfa9be",
+      "revision": "8faed761d45a263340a0528343f099c05c9a4323",
+      "selected_heads": 3,
+      "tf32": false,
+      "upstream": {
+        "commit": "228791fb499afffb54b46200aca536f79142f117",
+        "integration": "Adapted experiment workflow; upstream training code is downloaded unchanged and is not executed by this pilot.",
+        "repository": "https://github.com/karpathy/autoresearch.git"
+      },
+      "upstream_spec_sha256": "ba5ed9d924cb3928282fb620605d16a5b09de2789aa8e9c6af25d30445064b2f"
+    },
+    "dataset_sha256": "bc1d13aedc306d5587b22ebeec9a16c7d9a9afc306a08d7411fbc76a168c39b8",
+    "elapsed_seconds": 8.642664727987722,
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "label": "Qwen 1.5B",
+    "peak_gpu_memory_bytes": 6725408768,
+    "phase": "calibration",
+    "prior_scenario_overlap": 0,
+    "prompt_count": 128,
+    "run_id": "qwen15-format-calibration-001",
+    "scenario_count": 64,
+    "source_commit": "fc8dcf988aaabc4cbc2f2409b1c0b799cfe426b8",
+    "summary_sha256": "25d3ce78aa9c414b0699a0c5a63f5b38f963a29a73c6da5787e36c8de656d724"
+  },
+  {
+    "archive_sha256": "065719389cde1c7556e10ae708de39ce73454bd307e7afc61b3b32e33c8158df",
+    "attempts": [
+      {
+        "elapsed_seconds": 197.67218193801818,
+        "status": "complete"
+      }
+    ],
+    "config": {
+      "batch_size": 8,
+      "calibration_runs": [
+        "qwen15-format-calibration-001",
+        "qwen7-format-calibration-001"
+      ],
+      "conditions": [
+        "clean",
+        "paraphrase",
+        "layout"
+      ],
+      "dtype": "float32",
+      "eligible_tasks": {
+        "ioi": 0
+      },
+      "max_seconds": 3600,
+      "model": "Qwen/Qwen2.5-1.5B",
+      "model_key": "qwen15",
+      "phase": "transfer",
+      "policies": [
+        "clean",
+        "paraphrase",
+        "balanced"
+      ],
+      "protocol": "autoresearch-format-transfer-v1",
+      "protocol_sha256": "2b5b0448d32136c5e37dbfe10b5dec1d9e0f7954ab9cab2eafed220c1ccfa9be",
+      "revision": "8faed761d45a263340a0528343f099c05c9a4323",
+      "selected_heads": 3,
+      "tf32": false,
+      "upstream": {
+        "commit": "228791fb499afffb54b46200aca536f79142f117",
+        "integration": "Adapted experiment workflow; upstream training code is downloaded unchanged and is not executed by this pilot.",
+        "repository": "https://github.com/karpathy/autoresearch.git"
+      },
+      "upstream_spec_sha256": "ba5ed9d924cb3928282fb620605d16a5b09de2789aa8e9c6af25d30445064b2f"
+    },
+    "dataset_sha256": "170374e4245e13eec096b52dbbf2854b3bd71cf90e1157d7f7a7bd3470cc4ba7",
+    "elapsed_seconds": 197.67218193801818,
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "head_overlap": {
+      "ioi": {
+        "balanced": 3,
+        "clean": 3,
+        "layer_random": 0,
+        "paraphrase": 3
+      }
+    },
+    "label": "Qwen 1.5B",
+    "maximum_control_error": 6.389617919921875e-05,
+    "numerical_interpretation_floor": 0.0006389617919921875,
+    "peak_gpu_memory_bytes": 6518171648,
+    "phase": "transfer",
+    "prior_scenario_overlap": 0,
+    "prompt_count": 384,
+    "qualifying_cells": {
+      "ioi": {
+        "balanced": {
+          "layout": false,
+          "paraphrase": false
+        },
+        "layer_random": {
+          "layout": false,
+          "paraphrase": false
+        },
+        "paraphrase": {
+          "layout": false,
+          "paraphrase": false
+        }
+      }
+    },
+    "run_id": "qwen15-format-transfer-001",
+    "scenario_count": 192,
+    "source_commit": "fc8dcf988aaabc4cbc2f2409b1c0b799cfe426b8",
+    "summary_sha256": "6f6cc205c59b73b0be13e3c4480138f3b2723feca2db583ec66c89337264c11a"
+  },
+  {
+    "archive_sha256": "1960559e18fbd0e2be507a48e0c139ac6beac14c2e3a630d9f9d5aee15ed51b2",
+    "attempts": [
+      {
+        "elapsed_seconds": 35.34869940200588,
+        "status": "complete"
+      }
+    ],
+    "config": {
+      "batch_size": 8,
+      "calibration_runs": null,
+      "conditions": [
+        "clean",
+        "paraphrase",
+        "layout"
+      ],
+      "dtype": "float32",
+      "eligible_tasks": null,
+      "max_seconds": 3600,
+      "model": "Qwen/Qwen2.5-7B",
+      "model_key": "qwen7",
+      "phase": "calibration",
+      "policies": [
+        "clean",
+        "paraphrase",
+        "balanced"
+      ],
+      "protocol": "autoresearch-format-transfer-v1",
+      "protocol_sha256": "2b5b0448d32136c5e37dbfe10b5dec1d9e0f7954ab9cab2eafed220c1ccfa9be",
+      "revision": "d149729398750b98c0af14eb82c78cfe92750796",
+      "selected_heads": 3,
+      "tf32": false,
+      "upstream": {
+        "commit": "228791fb499afffb54b46200aca536f79142f117",
+        "integration": "Adapted experiment workflow; upstream training code is downloaded unchanged and is not executed by this pilot.",
+        "repository": "https://github.com/karpathy/autoresearch.git"
+      },
+      "upstream_spec_sha256": "ba5ed9d924cb3928282fb620605d16a5b09de2789aa8e9c6af25d30445064b2f"
+    },
+    "dataset_sha256": "bc1d13aedc306d5587b22ebeec9a16c7d9a9afc306a08d7411fbc76a168c39b8",
+    "elapsed_seconds": 35.34869940200588,
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "label": "Qwen 7B",
+    "peak_gpu_memory_bytes": 31753154048,
+    "phase": "calibration",
+    "prior_scenario_overlap": 0,
+    "prompt_count": 128,
+    "run_id": "qwen7-format-calibration-001",
+    "scenario_count": 64,
+    "source_commit": "fc8dcf988aaabc4cbc2f2409b1c0b799cfe426b8",
+    "summary_sha256": "ed5276d3dee8c3e22c5a615470d7e6e4324a7b203e9fa1019872a193c2960df9"
+  },
+  {
+    "archive_sha256": "8314d84f2fc7d0fe25ea5c742f06cadbd40731bd1c6cd7a4cf3c079269b85cae",
+    "attempts": [
+      {
+        "elapsed_seconds": 416.41300513304304,
+        "status": "complete"
+      },
+      {
+        "elapsed_seconds": 56.765559150022455,
+        "status": "interrupted"
+      }
+    ],
+    "config": {
+      "batch_size": 8,
+      "calibration_runs": [
+        "qwen15-format-calibration-001",
+        "qwen7-format-calibration-001"
+      ],
+      "conditions": [
+        "clean",
+        "paraphrase",
+        "layout"
+      ],
+      "dtype": "float32",
+      "eligible_tasks": {
+        "ioi": 0
+      },
+      "max_seconds": 3600,
+      "model": "Qwen/Qwen2.5-7B",
+      "model_key": "qwen7",
+      "phase": "transfer",
+      "policies": [
+        "clean",
+        "paraphrase",
+        "balanced"
+      ],
+      "protocol": "autoresearch-format-transfer-v1",
+      "protocol_sha256": "2b5b0448d32136c5e37dbfe10b5dec1d9e0f7954ab9cab2eafed220c1ccfa9be",
+      "revision": "d149729398750b98c0af14eb82c78cfe92750796",
+      "selected_heads": 3,
+      "tf32": false,
+      "upstream": {
+        "commit": "228791fb499afffb54b46200aca536f79142f117",
+        "integration": "Adapted experiment workflow; upstream training code is downloaded unchanged and is not executed by this pilot.",
+        "repository": "https://github.com/karpathy/autoresearch.git"
+      },
+      "upstream_spec_sha256": "ba5ed9d924cb3928282fb620605d16a5b09de2789aa8e9c6af25d30445064b2f"
+    },
+    "dataset_sha256": "170374e4245e13eec096b52dbbf2854b3bd71cf90e1157d7f7a7bd3470cc4ba7",
+    "elapsed_seconds": 473.1785642830655,
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "head_overlap": {
+      "ioi": {
+        "balanced": 3,
+        "clean": 3,
+        "layer_random": 0,
+        "paraphrase": 3
+      }
+    },
+    "label": "Qwen 7B",
+    "maximum_control_error": 3.24249267578125e-05,
+    "numerical_interpretation_floor": 0.000324249267578125,
+    "peak_gpu_memory_bytes": 31285873152,
+    "phase": "transfer",
+    "prior_scenario_overlap": 0,
+    "prompt_count": 384,
+    "qualifying_cells": {
+      "ioi": {
+        "balanced": {
+          "layout": false,
+          "paraphrase": false
+        },
+        "layer_random": {
+          "layout": false,
+          "paraphrase": false
+        },
+        "paraphrase": {
+          "layout": false,
+          "paraphrase": false
+        }
+      }
+    },
+    "resume_validation": {
+      "all_byte_identical": true,
+      "completed_files_preserved": 78,
+      "file_sha256": {
+        "ioi/discovery/l00_h00.json": "14881b7f8701739ef70e349c0304a8809277d57b904108c2a9a5c0f3823a6caa",
+        "ioi/discovery/l00_h01.json": "b4598f8e9b71683f5866c19b7382651406d389bf049460d85030e7ee54672400",
+        "ioi/discovery/l00_h02.json": "3137a3089516c738eafb5a350ec1ee1bdd6e6d231c847814a954d10fb8e59b33",
+        "ioi/discovery/l00_h03.json": "1a5066c5e02a9c9134be84a86c88fdf845ddf86f606fdf6b62329a7e4b41d6f6",
+        "ioi/discovery/l00_h04.json": "56b94a19a2761a0bfb74d58fcffb9d1469e60f2703cb5b114cfddf3afc541250",
+        "ioi/discovery/l00_h05.json": "5ad19f186a46c16d201d44fddf47b515ff6a63bcfc6432d9daa044bd7339daae",
+        "ioi/discovery/l00_h06.json": "9d61792d783d202e204a59b348dee248235ffb26ec299f37bf25363ffdafc3a4",
+        "ioi/discovery/l00_h07.json": "db50ebcf50ab5df8dca02b68db5fda7cf7eb33e893ae3e871f30ff72c1338021",
+        "ioi/discovery/l00_h08.json": "0acbf4421292ca4881597c1265cf5bbba8eec1d507d9049862abbe4c99a780ba",
+        "ioi/discovery/l00_h09.json": "f77b7cbdcd600cc7d8b4d203d8a44dc7c4bed8c5ac6cc21c449c94e0782a9530",
+        "ioi/discovery/l00_h10.json": "8adbc16e96474b895bc14efac68d85f6aed48e0ad5cb01cd5bc807fde9192c4a",
+        "ioi/discovery/l00_h11.json": "0577c0a25a173ce4da77255fc4bbc23e63975ba28de8e97a29f36578f8d8667d",
+        "ioi/discovery/l00_h12.json": "1537e76bbb29dd5b05cbc93aa83f8eea82acf90f8112777cb78c4ac0b6bb85f3",
+        "ioi/discovery/l00_h13.json": "1a3722156e113a37327a3b467d9252211ae36608450a8b0744ed254b56085eea",
+        "ioi/discovery/l00_h14.json": "eda8e48dd3ad36f308c0a1c172132683c62e3f963de619597fc23b98ceca7c4a",
+        "ioi/discovery/l00_h15.json": "f38d3e1e1a28199184e81be6c36677bfe579aced2f0520425605655557def808",
+        "ioi/discovery/l00_h16.json": "2d29d35a05ceb404a4d078f0bf85a138b432ad6e0f516f22c380307d367e7cd8",
+        "ioi/discovery/l00_h17.json": "6a53f4bdfe4f64454a82b0ce47d8267dc47aa89ce288cad52d673040d8061624",
+        "ioi/discovery/l00_h18.json": "0b1c38103223dfee34d25800d09ce2c5809502931cef26163f433279fdf78959",
+        "ioi/discovery/l00_h19.json": "5d31c5ba4529551fefd236aa7785afb0bcfb291abc39038164190496fe14d8c7",
+        "ioi/discovery/l00_h20.json": "6f575f7fd6a16da2774629ced14e4e675049db72355e13283e3d53f0661d7722",
+        "ioi/discovery/l00_h21.json": "c66c438e44e5b848b842f47f70e819f39b74431305c079937b8177a55ebff304",
+        "ioi/discovery/l00_h22.json": "dd58469b2b404e366362af4ed563c63faa263e52da017b63db5ece67251b8d61",
+        "ioi/discovery/l00_h23.json": "298e0705feba724b57aed8f6baaf8a981b18081453ab4dd359287b892f4df24f",
+        "ioi/discovery/l00_h24.json": "590664ed9642af6d5991341a6e17291b7b9b717028f42b7f99533554a2a3e301",
+        "ioi/discovery/l00_h25.json": "2b6b6a87b0afa99120589a6330241d0afd2a9550bc5c4a150f89b309f36a116f",
+        "ioi/discovery/l00_h26.json": "966b0f29f2e1934886e0f0d75963e3c24cfd5a7a3d8e738fd3b152fdc2347358",
+        "ioi/discovery/l00_h27.json": "7b2cfc2b1e528514d518940ce10148c7213d4a40297d76199669f12218ebbe30",
+        "ioi/discovery/l01_h00.json": "347bf94331767ebc0e533e5301d02c8ce5e9e56d83205983e0c615196fd4834e",
+        "ioi/discovery/l01_h01.json": "7869c6ee284ae070cf1b3b0839552cf19aca52d5f66f2823dbe521c5f214a094",
+        "ioi/discovery/l01_h02.json": "1ed770c547481b522c4bdb6f871a7bcce82eee4f8dbadf8638b3378cad610b88",
+        "ioi/discovery/l01_h03.json": "122b0ba76d510a29727ec7efa1820c4874c28ef4f9f2323269dec21b4441ec7f",
+        "ioi/discovery/l01_h04.json": "eda40ba9fa511f2641750adf3220029c71537f194b932c840662d444387757f8",
+        "ioi/discovery/l01_h05.json": "a1f18b5b5ede7e0ae18bf8eea6ab24dfb20d31380580054d8a689190b5756c47",
+        "ioi/discovery/l01_h06.json": "20d58d9061385e009662ee62bd90000c9c479747aae56399d14c54f6888043e8",
+        "ioi/discovery/l01_h07.json": "ccdfefc7ce229e013f5a17da2e1e85138a019e8a12ca0373011ae500b03c07db",
+        "ioi/discovery/l01_h08.json": "7d45113157ed7e598e1bea79b460dd0a979a2c47b377996791f91cda20103b76",
+        "ioi/discovery/l01_h09.json": "993e09ed68c654374f00965a910674af8b28ecf4489e3896e9e2ecd051c79a18",
+        "ioi/discovery/l01_h10.json": "e85a1e374e33af329f54c67fc764494da28ff7cce86b50e07cb50cd264bb8f62",
+        "ioi/discovery/l01_h11.json": "4c002db54df8a6227d2ce9595da64df95b1bcc15fbdfde352dbded753056c8de",
+        "ioi/discovery/l01_h12.json": "154faf33b86bda08c8916b30aa4d5cd592a28d732f43b7b852a428a6854b7e6a",
+        "ioi/discovery/l01_h13.json": "e3a3539b9554273749030a6e3028b4b579ae20c131795e3efb076112bce20822",
+        "ioi/discovery/l01_h14.json": "cb2069ff5576f0158498f7f761670df29e7a38fffaf8b53bcb57542c3cfa1a33",
+        "ioi/discovery/l01_h15.json": "011feb0cbe4b0f817e2805d12d85bace715275d4e07015f110d36370bcecae9e",
+        "ioi/discovery/l01_h16.json": "762ed3a1ccf865ba934320f28b114c42aebbeb46deac74199027f7b47e9d3bfa",
+        "ioi/discovery/l01_h17.json": "bf8b447320284a57c23c7f95d4898fc0e12ee3089a3b68df946872491461fccd",
+        "ioi/discovery/l01_h18.json": "a63faa36c65aa5aa2fbaa476461127b231fea31ada2708b632f0bd445286a966",
+        "ioi/discovery/l01_h19.json": "a9fdbe09cf91a2568e43fb35441f0258277b0f29e0ea8d237157a55dadf174d9",
+        "ioi/discovery/l01_h20.json": "67a51fa8d7172990029e497ef63b967fbdd019b5faae3c6d420f6d9149c868d6",
+        "ioi/discovery/l01_h21.json": "79ca3acf994559b93a4c571e7161ea3db573a0953d6cf0d548247657524a6b9a",
+        "ioi/discovery/l01_h22.json": "0fdf777a6acf9609a6a2d49db253a66aeafa7981acd229369648bcaeb587be0e",
+        "ioi/discovery/l01_h23.json": "1243fff4e8b4a48f0c9c61b34acb784c4e5a48767e19149a854dd19f39f338fc",
+        "ioi/discovery/l01_h24.json": "3827757e3e5819c9c42ac4083bf85e81adedce8e38250098ec980f5b8ca976f4",
+        "ioi/discovery/l01_h25.json": "b3bca6cea97bb68cb132c4bdd6f7ef57f63f56cab10d8b3f18daf046b5d8a407",
+        "ioi/discovery/l01_h26.json": "74766c93d8c8658b9fc470d3c941364ca93de5b09565f656410a461ffa5e6921",
+        "ioi/discovery/l01_h27.json": "18cb2beef3ff182d491d20a74d63d17cb00be2f2ffa2f2f9b8e36d911e0ce529",
+        "ioi/discovery/l02_h00.json": "7bbc8c708812e50fb7b4752287c774800cd2a936cdef03bb32077c06c07c18ce",
+        "ioi/discovery/l02_h01.json": "e9f60e9d5761cffd99f4b7989428a4ae3c6e2f185d33e273bde9231c1d5a46c7",
+        "ioi/discovery/l02_h02.json": "98ea76bfa931501d21c46596d98762c8354d10bea9613fa54fec2e8324540af0",
+        "ioi/discovery/l02_h03.json": "c5e1f40c3b422192a115592a42c5b0a50c0aef425d2fa00b2604f1264bc512a7",
+        "ioi/discovery/l02_h04.json": "4f2e6f245bf0160eb53109bed35a392dce7399b05e271823352a8ae722fc44e2",
+        "ioi/discovery/l02_h05.json": "a429109685bee2f389636a564fe1fba4f4ee804ed3dc6073ee5df2b3a51e7c70",
+        "ioi/discovery/l02_h06.json": "6e3ca2beda482e9dc2569b41e768b2023ea4b56de75db9a11819c5b7e6d9300c",
+        "ioi/discovery/l02_h07.json": "1646cb21d58085d9ebc5a3640f4ab12b93a8655b0a6e0c9cccb96bf4fec1ba18",
+        "ioi/discovery/l02_h08.json": "a84db63b64796fe0259f1c85d80a41ed3614725104611ab3037b8bb09506765c",
+        "ioi/discovery/l02_h09.json": "6f4ee1e3862ba455c1e234c332b167fdacd8606fabbd40e51e381ccb339e4320",
+        "ioi/discovery/l02_h10.json": "3b082f4b85a8b3b04a9e95fff412e6793b285855124904a346198d83cb6b467e",
+        "ioi/discovery/l02_h11.json": "2e5fbcce94dad304deaf9ae6a93eb7b99df4ad0fc886c39e723968540bc511d2",
+        "ioi/discovery/l02_h12.json": "ae2344916776f31e4b51416cffcb8c267c2249dc7dbe5136d8335014f91b4754",
+        "ioi/discovery/l02_h13.json": "a9c243c6568e3c79f7ad4c9597985e15791f97499c3a51db81810c8add7b6b3d",
+        "ioi/discovery/l02_h14.json": "5a33049ded2cb53a4ad318c6feb6f3f111adbd1d57449735bd4c2a39cd0e19bf",
+        "ioi/discovery/l02_h15.json": "6bb04621704c0536244f5225767496207c78fa596e86d3c0093316d825b76398",
+        "ioi/discovery/l02_h16.json": "b82ee95d6ddb4c8624577eef7a45c62a5d41c1ae3f8db1946156bf6c5527afdd",
+        "ioi/discovery/l02_h17.json": "e4424ee26b17dfc32f79b614db8266ba4457247a94daf48ab50ac5e3d11158cb",
+        "ioi/discovery/l02_h18.json": "eb6202ad456f04dcee72e1704d5e08dd6cd6d8c02f66dba71936570ac96e86f2",
+        "ioi/discovery/l02_h19.json": "198ac0abd3077889667501748bcef82a81390892c03a889ecfcca94fe3712383",
+        "ioi/discovery/l02_h20.json": "1cfe4f97fb499673b81460b30f4e86b0cd66e92d7cd75c4b08b09d0398042ef8",
+        "ioi/discovery/l02_h21.json": "7b31a9989b908333d36107d5f06b48ed309fbed405ae49c414c16bab2cb8e1ba"
+      },
+      "method": "SIGTERM followed by strict --resume"
+    },
+    "run_id": "qwen7-format-transfer-001",
+    "scenario_count": 192,
+    "source_commit": "fc8dcf988aaabc4cbc2f2409b1c0b799cfe426b8",
+    "summary_sha256": "ef5d40144c90e348bed13320a9ca3b4c526d852369198f21965fceef3403ec26"
+  }
+]

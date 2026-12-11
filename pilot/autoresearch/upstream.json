@@ -1,0 +1,5 @@
+{
+  "repository": "https://github.com/karpathy/autoresearch.git",
+  "commit": "228791fb499afffb54b46200aca536f79142f117",
+  "integration": "Adapted experiment workflow; upstream training code is downloaded unchanged and is not executed by this pilot."
+}

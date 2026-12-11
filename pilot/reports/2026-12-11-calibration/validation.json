@@ -1,0 +1,167 @@
+[
+  {
+    "archive_sha256": "614a83bf5c9d5b16446ad6c1ad7eb707114818f69725866d33224057b619a075",
+    "config": {
+      "batch_size": 32,
+      "dtype": "float32",
+      "model": "openai-community/gpt2",
+      "panel_tokens": 256,
+      "protocol": "copying-calibration-v1",
+      "reference_run": "gpt2-pilot-001",
+      "revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+      "seed": 42,
+      "token_count": 4096
+    },
+    "elapsed_seconds": 16.750524861039594,
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "head_count": 144,
+    "label": "GPT-2",
+    "peak_gpu_memory_bytes": 891751936,
+    "run_id": "gpt2-calibration-001",
+    "sanity": {
+      "fp32_vs_fp64": [
+        {
+          "head": 0,
+          "layer": 0,
+          "max_rank_difference": 0,
+          "max_relative_logit_error": 1.123599512247807e-06,
+          "n": 16,
+          "top5_disagreements": 0
+        },
+        {
+          "head": 6,
+          "layer": 6,
+          "max_rank_difference": 0,
+          "max_relative_logit_error": 1.2925613713296897e-06,
+          "n": 16,
+          "top5_disagreements": 0
+        },
+        {
+          "head": 11,
+          "layer": 11,
+          "max_rank_difference": 0,
+          "max_relative_logit_error": 1.5162027337321315e-06,
+          "n": 16,
+          "top5_disagreements": 0
+        }
+      ],
+      "one_token_value_max_absolute_error": 7.62939453125e-06,
+      "one_token_value_max_relative_error": 1.202138900486667e-06,
+      "relative_tolerance": 1e-05
+    },
+    "source_commit": "73aaef0b5560a9500140406da79bf987b362484c",
+    "summary_sha256": "84b87d20b78f19641181ebd4f56f89a27559d84a7707b63d11cb17796f5e3cf3",
+    "tie_word_embeddings": true,
+    "token_ids_sha256": "bb5b3dab2f1ed5ab7e276c23d12d1a6cb39d363ae0f20bcc3ebdd56aad3367f3"
+  },
+  {
+    "archive_sha256": "1ed0074add7c81fedcc82bee1e4fab57f85a51f975d23a0e66b98fd1bcf3b9df",
+    "config": {
+      "batch_size": 32,
+      "dtype": "bfloat16",
+      "model": "Qwen/Qwen2.5-1.5B",
+      "panel_tokens": 256,
+      "protocol": "copying-calibration-v1",
+      "reference_run": "qwen15-pilot-001",
+      "revision": "8faed761d45a263340a0528343f099c05c9a4323",
+      "seed": 42,
+      "token_count": 4096
+    },
+    "elapsed_seconds": 65.37380324304104,
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "head_count": 336,
+    "label": "Qwen 1.5B",
+    "peak_gpu_memory_bytes": 6019406336,
+    "run_id": "qwen15-calibration-001",
+    "sanity": {
+      "fp32_vs_fp64": [
+        {
+          "head": 0,
+          "layer": 0,
+          "max_rank_difference": 0,
+          "max_relative_logit_error": 1.571802747380703e-06,
+          "n": 16,
+          "top5_disagreements": 0
+        },
+        {
+          "head": 6,
+          "layer": 14,
+          "max_rank_difference": 0,
+          "max_relative_logit_error": 1.5713369733948519e-06,
+          "n": 16,
+          "top5_disagreements": 0
+        },
+        {
+          "head": 11,
+          "layer": 27,
+          "max_rank_difference": 0,
+          "max_relative_logit_error": 1.261308901392945e-06,
+          "n": 16,
+          "top5_disagreements": 0
+        }
+      ],
+      "one_token_value_max_absolute_error": 0.030954360961914062,
+      "one_token_value_max_relative_error": 0.0038280780498798077,
+      "relative_tolerance": 0.02
+    },
+    "source_commit": "73aaef0b5560a9500140406da79bf987b362484c",
+    "summary_sha256": "10f033d811cf2d78218e2c89ee442609179aa9c1c6d77dd79f91030d286e8d61",
+    "tie_word_embeddings": true,
+    "token_ids_sha256": "0d0ac1099281cd5de477ff30b15a267b63016a7009b31393b09376383a0ab652"
+  },
+  {
+    "archive_sha256": "7349e52a44e3add5bdaaf04f9d8d606a2f45c243eb09a1ec107c22610f61d076",
+    "config": {
+      "batch_size": 32,
+      "dtype": "bfloat16",
+      "model": "Qwen/Qwen2.5-7B",
+      "panel_tokens": 256,
+      "protocol": "copying-calibration-v1",
+      "reference_run": "qwen7-pilot-001",
+      "revision": "d149729398750b98c0af14eb82c78cfe92750796",
+      "seed": 42,
+      "token_count": 4096
+    },
+    "elapsed_seconds": 303.1457597480039,
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "head_count": 784,
+    "label": "Qwen 7B",
+    "peak_gpu_memory_bytes": 22021454336,
+    "run_id": "qwen7-calibration-001",
+    "sanity": {
+      "fp32_vs_fp64": [
+        {
+          "head": 0,
+          "layer": 0,
+          "max_rank_difference": 1,
+          "max_relative_logit_error": 2.172334622956653e-06,
+          "n": 16,
+          "top5_disagreements": 0
+        },
+        {
+          "head": 14,
+          "layer": 14,
+          "max_rank_difference": 0,
+          "max_relative_logit_error": 1.946322161267569e-06,
+          "n": 16,
+          "top5_disagreements": 0
+        },
+        {
+          "head": 27,
+          "layer": 27,
+          "max_rank_difference": 0,
+          "max_relative_logit_error": 1.7500420012501712e-06,
+          "n": 16,
+          "top5_disagreements": 0
+        }
+      ],
+      "one_token_value_max_absolute_error": 0.24968719482421875,
+      "one_token_value_max_relative_error": 0.0038169273963341347,
+      "relative_tolerance": 0.02
+    },
+    "source_commit": "73aaef0b5560a9500140406da79bf987b362484c",
+    "summary_sha256": "ee58c72d96c07084f70c7afdd2a59d478fbba184c7bab00055eb304a1e4e9251",
+    "tie_word_embeddings": false,
+    "token_ids_sha256": "0d0ac1099281cd5de477ff30b15a267b63016a7009b31393b09376383a0ab652"
+  }
+]

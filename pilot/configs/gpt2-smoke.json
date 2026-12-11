@@ -1,0 +1,17 @@
+{
+  "model": "openai-community/gpt2",
+  "revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+  "dtype": "float32",
+  "seed": 42,
+  "discovery_examples": 4,
+  "confirmation_examples": 4,
+  "batch_size": 4,
+  "max_length": 128,
+  "copying_tokens": 32,
+  "copying_batch_size": 32,
+  "selected_heads": 1,
+  "screen_head_limit": 12,
+  "noise_fraction": 0.3,
+  "discovery_perturbation": "token",
+  "perturbations": ["token", "shuffle"]
+}
