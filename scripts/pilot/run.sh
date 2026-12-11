@@ -17,5 +17,8 @@ entry=pilot.run
 if [[ "${1:-}" == --calibrate ]]; then
   entry=pilot.calibrate
   shift
+elif [[ "${1:-}" == --functional ]]; then
+  entry=pilot.functional_run
+  shift
 fi
 exec "$DR_WORKSPACE/venv/bin/python" -m "$entry" "$@"
