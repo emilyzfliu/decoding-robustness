@@ -1,0 +1,7 @@
+run_id	task	policy	clean_cost	paraphrase_cost	status
+qwen15-format-transfer-001	ioi	clean	1.617758900	1.534452260	keep
+qwen15-format-transfer-001	ioi	paraphrase	1.617758900	1.534452260	discard
+qwen15-format-transfer-001	ioi	balanced	1.617758900	1.534452260	discard
+qwen7-format-transfer-001	ioi	clean	0.864700720	0.824742839	keep
+qwen7-format-transfer-001	ioi	paraphrase	0.864700720	0.824742839	discard
+qwen7-format-transfer-001	ioi	balanced	0.864700720	0.824742839	discard

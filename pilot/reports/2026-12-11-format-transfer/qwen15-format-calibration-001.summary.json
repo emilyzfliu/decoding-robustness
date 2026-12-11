@@ -1,0 +1,82 @@
+{
+  "ioi-0": {
+    "clean": {
+      "accuracy": 1.0,
+      "answer_probability": 0.8180108170202585,
+      "count": 32,
+      "mean_logprob": -0.2090442180633545
+    },
+    "layout": {
+      "accuracy": 1.0,
+      "answer_probability": 0.7715973930273379,
+      "count": 32,
+      "mean_logprob": -0.26895231008529663
+    },
+    "paraphrase": {
+      "accuracy": 1.0,
+      "answer_probability": 0.7487042623612403,
+      "count": 32,
+      "mean_logprob": -0.31256037950515747
+    }
+  },
+  "lookup-16": {
+    "clean": {
+      "accuracy": 0.78125,
+      "answer_probability": 0.363809595314427,
+      "count": 32,
+      "mean_logprob": -1.2095485031604767
+    },
+    "layout": {
+      "accuracy": 0.53125,
+      "answer_probability": 0.21522181365794477,
+      "count": 32,
+      "mean_logprob": -1.9071158170700073
+    },
+    "paraphrase": {
+      "accuracy": 0.6875,
+      "answer_probability": 0.2790518405935138,
+      "count": 32,
+      "mean_logprob": -1.7389110922813416
+    }
+  },
+  "lookup-32": {
+    "clean": {
+      "accuracy": 0.90625,
+      "answer_probability": 0.47595591838273016,
+      "count": 32,
+      "mean_logprob": -0.8583725094795227
+    },
+    "layout": {
+      "accuracy": 0.34375,
+      "answer_probability": 0.1417972234357999,
+      "count": 32,
+      "mean_logprob": -2.31123286485672
+    },
+    "paraphrase": {
+      "accuracy": 0.84375,
+      "answer_probability": 0.27710243218823666,
+      "count": 32,
+      "mean_logprob": -1.5930007100105286
+    }
+  },
+  "lookup-4": {
+    "clean": {
+      "accuracy": 0.96875,
+      "answer_probability": 0.26880690901346027,
+      "count": 32,
+      "mean_logprob": -1.4241781830787659
+    },
+    "layout": {
+      "accuracy": 0.4375,
+      "answer_probability": 0.18398740477569822,
+      "count": 32,
+      "mean_logprob": -2.0775347352027893
+    },
+    "paraphrase": {
+      "accuracy": 0.875,
+      "answer_probability": 0.17409544342746508,
+      "count": 32,
+      "mean_logprob": -1.8728119730949402
+    }
+  }
+}

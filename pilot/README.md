@@ -24,6 +24,15 @@ The [first completed cycle](reports/2026-12-11-autoresearch/README.md) retained
 clean-only selection in all four model/task cases, including ties; neither
 noise-aware alternative showed a replicated improvement on the final tests.
 
+The [wording and evidence-format protocol](autoresearch/format_program.md) tests
+passive wording and alternate evidence layouts on fresh semantic scenarios. Its
+calibration gate requires competence in every format on both models before a
+task enters causal evaluation. Final evaluation is chunked by draw and condition.
+The [completed format cycle](reports/2026-12-11-format-transfer/README.md) found
+identical head sets under all three selection rules on IOI in both models.
+Registry lookup failed the competence gate on 1.5B and was excluded from causal
+evaluation; the report retains its calibration results and migration instructions.
+
 ## Source and scope
 
 The original implementation is in

@@ -1,0 +1,82 @@
+{
+  "ioi-0": {
+    "clean": {
+      "accuracy": 1.0,
+      "answer_probability": 0.8093705315685125,
+      "count": 32,
+      "mean_logprob": -0.2169545292854309
+    },
+    "layout": {
+      "accuracy": 1.0,
+      "answer_probability": 0.8859187826317669,
+      "count": 32,
+      "mean_logprob": -0.12622666358947754
+    },
+    "paraphrase": {
+      "accuracy": 1.0,
+      "answer_probability": 0.858991486311999,
+      "count": 32,
+      "mean_logprob": -0.16260787844657898
+    }
+  },
+  "lookup-16": {
+    "clean": {
+      "accuracy": 0.96875,
+      "answer_probability": 0.6310763972215914,
+      "count": 32,
+      "mean_logprob": -0.48769015073776245
+    },
+    "layout": {
+      "accuracy": 0.8125,
+      "answer_probability": 0.25536205405847506,
+      "count": 32,
+      "mean_logprob": -1.572936087846756
+    },
+    "paraphrase": {
+      "accuracy": 0.875,
+      "answer_probability": 0.44075662029808116,
+      "count": 32,
+      "mean_logprob": -0.9245948493480682
+    }
+  },
+  "lookup-32": {
+    "clean": {
+      "accuracy": 1.0,
+      "answer_probability": 0.6746440465714674,
+      "count": 32,
+      "mean_logprob": -0.4006737768650055
+    },
+    "layout": {
+      "accuracy": 0.90625,
+      "answer_probability": 0.3003027941322084,
+      "count": 32,
+      "mean_logprob": -1.2818385660648346
+    },
+    "paraphrase": {
+      "accuracy": 0.96875,
+      "answer_probability": 0.4578351357634797,
+      "count": 32,
+      "mean_logprob": -0.8545064330101013
+    }
+  },
+  "lookup-4": {
+    "clean": {
+      "accuracy": 1.0,
+      "answer_probability": 0.5677210175052303,
+      "count": 32,
+      "mean_logprob": -0.5768880248069763
+    },
+    "layout": {
+      "accuracy": 0.875,
+      "answer_probability": 0.34297571230585455,
+      "count": 32,
+      "mean_logprob": -1.1834920942783356
+    },
+    "paraphrase": {
+      "accuracy": 1.0,
+      "answer_probability": 0.3468956405967368,
+      "count": 32,
+      "mean_logprob": -1.1633860766887665
+    }
+  }
+}
