@@ -8,6 +8,9 @@ The [initial validation](reports/2026-12-11/README.md) and
 [copying-score calibration](reports/2026-12-11-calibration/README.md) record completed
 experiments and their limits. Read the calibration before scaling up the copying-score
 hypothesis; larger vocabulary samples did not reveal a strong recovery association.
+The subsequent [functional source-routing test](reports/2026-12-11-functional/README.md)
+finds replicated transfer effects on fresh prompts. Its relationship to natural robustness
+remains unproven; see the report before treating a successful forced intervention as a benefit.
 
 ## Source and scope
 

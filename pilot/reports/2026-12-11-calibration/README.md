@@ -8,6 +8,10 @@ the current score-based hypothesis into a full study on this evidence.
 This is a diagnostic decision about this protocol, not evidence that copying heads
 do not exist or that they cannot contribute to robustness.
 
+The subsequently completed [functional source-routing test](../2026-12-11-functional/README.md)
+is reported separately. It finds replicated transfer effects; this calibration report
+describes the earlier weight-score diagnostics only.
+
 ## What was tested
 
 The [protocol](../../CALIBRATION.md) was committed before these runs. All three models

@@ -1,0 +1,551 @@
+[
+  {
+    "archive_sha256": "bc07a3f92cdc2ba961655fe02da9858ba59e590b937bd50b1ca6aa1b41edd681",
+    "attempts": [
+      {
+        "elapsed_seconds": 46.5012384459842,
+        "status": "complete"
+      }
+    ],
+    "config": {
+      "batch_size": 8,
+      "calibration_run": "gpt2-calibration-001",
+      "confirmation_pairs": 64,
+      "discovery_pairs": 16,
+      "dtype": "float32",
+      "model": "openai-community/gpt2",
+      "protocol": "functional-source-routing-v1",
+      "reference_run": "gpt2-pilot-001",
+      "replication_pairs": 64,
+      "revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+      "seeds": [
+        43,
+        44,
+        45
+      ],
+      "selected_heads": 3
+    },
+    "dataset_sha256": "1766046d4909b184d00c5f9486149ce6d1759787e172a68f98dde6b45a1c290c",
+    "elapsed_seconds": 46.5012384459842,
+    "functional_group_positive_both_draws": true,
+    "functional_individuals_positive_both_draws": {
+      "l10_h00": true,
+      "l11_h01": true,
+      "l11_h02": true
+    },
+    "functional_minus_control": {
+      "layer_random": {
+        "confirmation": {
+          "identity": {
+            "high": 14.568053919821978,
+            "low": 13.111500805616378,
+            "mean": 13.826787233352661,
+            "n": 64
+          },
+          "specificity": {
+            "high": 14.713661064952612,
+            "low": 12.68166995048523,
+            "mean": 13.676015943288803,
+            "n": 64
+          }
+        },
+        "replication": {
+          "identity": {
+            "high": 14.651822876185179,
+            "low": 13.191651245951652,
+            "mean": 13.914750695228577,
+            "n": 64
+          },
+          "specificity": {
+            "high": 14.329207806289196,
+            "low": 12.57272996455431,
+            "mean": 13.444093644618988,
+            "n": 64
+          }
+        }
+      },
+      "raw_copying": {
+        "confirmation": {
+          "identity": {
+            "high": 18.832264579087497,
+            "low": 17.354580035060643,
+            "mean": 18.092823833227158,
+            "n": 64
+          },
+          "specificity": {
+            "high": 19.039397048950196,
+            "low": 16.970318324118853,
+            "mean": 17.97976306080818,
+            "n": 64
+          }
+        },
+        "replication": {
+          "identity": {
+            "high": 19.122237959504126,
+            "low": 17.5937229514122,
+            "mean": 18.348252594470978,
+            "n": 64
+          },
+          "specificity": {
+            "high": 19.013931959867477,
+            "low": 17.126543433219194,
+            "mean": 18.04038456082344,
+            "n": 64
+          }
+        }
+      }
+    },
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "label": "GPT-2",
+    "no_op_max_margin_error": 0.0,
+    "old_query_overlap": 0,
+    "peak_gpu_memory_bytes": 623584768,
+    "prompt_count": 288,
+    "run_id": "gpt2-functional-001",
+    "selected_groups": {
+      "functional": [
+        [
+          11,
+          2
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          10,
+          0
+        ]
+      ],
+      "known_name_movers": [
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          10,
+          0
+        ]
+      ],
+      "known_negative_heads": [
+        [
+          10,
+          7
+        ],
+        [
+          11,
+          10
+        ]
+      ],
+      "layer_random": [
+        [
+          11,
+          11
+        ],
+        [
+          11,
+          7
+        ],
+        [
+          10,
+          6
+        ]
+      ],
+      "raw_copying": [
+        [
+          11,
+          3
+        ],
+        [
+          11,
+          10
+        ],
+        [
+          7,
+          8
+        ]
+      ]
+    },
+    "source_commit": "590e2487a935e4869bce1784767d6c2ba5f7eb12",
+    "summary_sha256": "315fd139684ad35577139364737550ff610e89e109dfb05b142d1ada9636cf37"
+  },
+  {
+    "archive_sha256": "5c3716fa33676e967ecb1145f88af1eb70f3576ae3488fff6160394a3858d47d",
+    "attempts": [
+      {
+        "elapsed_seconds": 204.6119825699716,
+        "status": "complete"
+      }
+    ],
+    "config": {
+      "batch_size": 8,
+      "calibration_run": "qwen15-calibration-001",
+      "confirmation_pairs": 64,
+      "discovery_pairs": 16,
+      "dtype": "bfloat16",
+      "model": "Qwen/Qwen2.5-1.5B",
+      "protocol": "functional-source-routing-v1",
+      "reference_run": "qwen15-pilot-001",
+      "replication_pairs": 64,
+      "revision": "8faed761d45a263340a0528343f099c05c9a4323",
+      "seeds": [
+        43,
+        44,
+        45
+      ],
+      "selected_heads": 3
+    },
+    "dataset_sha256": "92bc53dbeb98b93de9d76b0de08eca0b758be127c81cf0a03207eb046cfa0a38",
+    "elapsed_seconds": 204.6119825699716,
+    "functional_group_positive_both_draws": true,
+    "functional_individuals_positive_both_draws": {
+      "l24_h10": true,
+      "l25_h00": true,
+      "l27_h01": true
+    },
+    "functional_minus_control": {
+      "layer_random": {
+        "confirmation": {
+          "identity": {
+            "high": 18.083087158203124,
+            "low": 16.226483154296876,
+            "mean": 17.155517578125,
+            "n": 64
+          },
+          "specificity": {
+            "high": 17.597442626953125,
+            "low": 15.558154296875,
+            "mean": 16.5732421875,
+            "n": 64
+          }
+        },
+        "replication": {
+          "identity": {
+            "high": 17.452899169921874,
+            "low": 15.647052001953124,
+            "mean": 16.5408935546875,
+            "n": 64
+          },
+          "specificity": {
+            "high": 17.332168579101562,
+            "low": 15.335525512695312,
+            "mean": 16.3138427734375,
+            "n": 64
+          }
+        }
+      },
+      "raw_copying": {
+        "confirmation": {
+          "identity": {
+            "high": 16.257861328125,
+            "low": 14.542462158203126,
+            "mean": 15.412353515625,
+            "n": 64
+          },
+          "specificity": {
+            "high": 15.938726806640625,
+            "low": 14.048333740234375,
+            "mean": 14.988525390625,
+            "n": 64
+          }
+        },
+        "replication": {
+          "identity": {
+            "high": 15.717843627929687,
+            "low": 13.954641723632813,
+            "mean": 14.8284912109375,
+            "n": 64
+          },
+          "specificity": {
+            "high": 15.639678955078125,
+            "low": 13.716146850585938,
+            "mean": 14.6480712890625,
+            "n": 64
+          }
+        }
+      }
+    },
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "label": "Qwen 1.5B",
+    "no_op_max_margin_error": 0.0,
+    "old_query_overlap": 0,
+    "peak_gpu_memory_bytes": 3232230912,
+    "prompt_count": 288,
+    "run_id": "qwen15-functional-001",
+    "selected_groups": {
+      "functional": [
+        [
+          25,
+          0
+        ],
+        [
+          24,
+          10
+        ],
+        [
+          27,
+          1
+        ]
+      ],
+      "layer_random": [
+        [
+          25,
+          10
+        ],
+        [
+          24,
+          5
+        ],
+        [
+          27,
+          6
+        ]
+      ],
+      "raw_copying": [
+        [
+          10,
+          10
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          7,
+          1
+        ]
+      ]
+    },
+    "source_commit": "590e2487a935e4869bce1784767d6c2ba5f7eb12",
+    "summary_sha256": "bb6222eaf9c42937def4745b5020035cf39b353fefba7c1deee6e5d8cd98eedc"
+  },
+  {
+    "archive_sha256": "66341162292f42c55b6f0534305c0c744376885a1e2ae94b7d207abd86fe6861",
+    "attempts": [
+      {
+        "elapsed_seconds": 413.0079875019728,
+        "status": "complete"
+      },
+      {
+        "elapsed_seconds": 39.75004750798689,
+        "status": "interrupted"
+      }
+    ],
+    "config": {
+      "batch_size": 8,
+      "calibration_run": "qwen7-calibration-001",
+      "confirmation_pairs": 64,
+      "discovery_pairs": 16,
+      "dtype": "bfloat16",
+      "model": "Qwen/Qwen2.5-7B",
+      "protocol": "functional-source-routing-v1",
+      "reference_run": "qwen7-pilot-001",
+      "replication_pairs": 64,
+      "revision": "d149729398750b98c0af14eb82c78cfe92750796",
+      "seeds": [
+        43,
+        44,
+        45
+      ],
+      "selected_heads": 3
+    },
+    "dataset_sha256": "92bc53dbeb98b93de9d76b0de08eca0b758be127c81cf0a03207eb046cfa0a38",
+    "elapsed_seconds": 452.7580350099597,
+    "functional_group_positive_both_draws": true,
+    "functional_individuals_positive_both_draws": {
+      "l25_h24": true,
+      "l27_h05": true,
+      "l27_h16": true
+    },
+    "functional_minus_control": {
+      "layer_random": {
+        "confirmation": {
+          "identity": {
+            "high": 6.470965576171875,
+            "low": 5.415957641601563,
+            "mean": 5.9393310546875,
+            "n": 64
+          },
+          "specificity": {
+            "high": 6.4390716552734375,
+            "low": 5.221122741699219,
+            "mean": 5.83331298828125,
+            "n": 64
+          }
+        },
+        "replication": {
+          "identity": {
+            "high": 6.106263732910157,
+            "low": 5.127099609375,
+            "mean": 5.617523193359375,
+            "n": 64
+          },
+          "specificity": {
+            "high": 5.999147033691406,
+            "low": 4.899909210205078,
+            "mean": 5.448944091796875,
+            "n": 64
+          }
+        }
+      },
+      "raw_copying": {
+        "confirmation": {
+          "identity": {
+            "high": 3.9216949462890627,
+            "low": 2.9692626953125,
+            "mean": 3.44512939453125,
+            "n": 64
+          },
+          "specificity": {
+            "high": 3.7886169433593753,
+            "low": 2.805805969238281,
+            "mean": 3.29638671875,
+            "n": 64
+          }
+        },
+        "replication": {
+          "identity": {
+            "high": 3.772347259521484,
+            "low": 2.8762466430664064,
+            "mean": 3.312652587890625,
+            "n": 64
+          },
+          "specificity": {
+            "high": 3.634062957763672,
+            "low": 2.6020660400390625,
+            "mean": 3.101043701171875,
+            "n": 64
+          }
+        }
+      }
+    },
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "label": "Qwen 7B",
+    "no_op_max_margin_error": 0.0,
+    "old_query_overlap": 0,
+    "peak_gpu_memory_bytes": 15578803712,
+    "prompt_count": 288,
+    "resume_validation": {
+      "hashes": {
+        "discovery/l00_h00.json": "6559b5b588bf01b645ebfe7bc7eb1f5658b219d337b5c69085ed1edbc0b23edf",
+        "discovery/l00_h01.json": "8707814b887570b98d92fcaabf7a1c479412831d32e712d40d697d6a88a2c38e",
+        "discovery/l00_h02.json": "cee953e1a49d9fbbdc41e2418ab2c11772ed6f64bf90239f9b7bc7d71ab92846",
+        "discovery/l00_h03.json": "c82b70de3919a81e59a6dd9261803ced8ed5d14de82385c948a7718fe6ea00cf",
+        "discovery/l00_h04.json": "e17dccbf7f9e53c5d2e7feff627d04cbd6a28c103bb74b857c77f7f941743411",
+        "discovery/l00_h05.json": "8b8d2944ba0514a67705647b16ea8fed572560c26ad50e924ef7f2824f678ecb",
+        "discovery/l00_h06.json": "c120490fe7bf93aca9c32ed3d09c23e7977dbb5d5232edf9145740fb8cec5486",
+        "discovery/l00_h07.json": "003aa8ec7a92a161012927c41557116395f047618c6cbe4a73bd5517b6685cc1",
+        "discovery/l00_h08.json": "2d9fae0c10a36ea4eb1b18849963c55f00960f027e22cc846061e5eaa5f556fd",
+        "discovery/l00_h09.json": "f051194b7790cd6a9bf697c9ce0abc3048d78f0d8a53a16125b6b6e45b7da53d",
+        "discovery/l00_h10.json": "424f6a065bcf8e1d96c705cfdbcfbb68b9be35726fcbb4f28613c0c9f485c433",
+        "discovery/l00_h11.json": "50e33e43fbda4939d25e4fc86b2d1dfaac3c2ea13edb40398409080c22d3bc42",
+        "discovery/l00_h12.json": "b94c32c582510d36c1c03c9201a14b83eca663f16a928dec94c9b4071c292727",
+        "discovery/l00_h13.json": "b80b01f054993143fba60376dfb134e51fba6f0ac9c1bfec8b2e4735e002d191",
+        "discovery/l00_h14.json": "9971732c89ed1be3d93ef048def97d82c9c3917eb426e79b09dea19271e579c6",
+        "discovery/l00_h15.json": "4478f0580c267bc18ea740d938755c2f35d3b6b05fd4176fbe6357d1a7068358",
+        "discovery/l00_h16.json": "ffae730253827da0fb94cd9067fdbce42e6c37ca4ead0de757558799e89a56fd",
+        "discovery/l00_h17.json": "869b87d37037b635a7b8b780a9b88ffeb3827f7a8ec028027e699307a96c827d",
+        "discovery/l00_h18.json": "6c6fc6c25157dc1d9b999b0bde9ba2b89da81205ecb588c7fba53e69959bc341",
+        "discovery/l00_h19.json": "be63970f1e8094588a426f838ea985029e5f52ee0e1c8b3a0b9a03770717fcca",
+        "discovery/l00_h20.json": "08af09bc0ac12468ef83597c1a844075c418a408d5079d169fff6b59f4dc6690",
+        "discovery/l00_h21.json": "9b5ecf488709b5820ef138dedbb72bc8fe1a73c32362ee8f12b247171722a3c3",
+        "discovery/l00_h22.json": "26af5beecbfba3a1bc87033a8ee8fe92b392447143c04c4848943cfd9603ac39",
+        "discovery/l00_h23.json": "7594a2e61b3598b699477dbca0ddac70309e9aa7eb309af763c700432667bb68",
+        "discovery/l00_h24.json": "360afdbca7767d7b4820ac75e3fa4086679104ada76da202e3310f3a7745c6d7",
+        "discovery/l00_h25.json": "d5f2ec516818d52dae6147b7f01425e0f83bfa715fa763ed822dbad423b7021f",
+        "discovery/l00_h26.json": "81c99b9662041e31f3c5f985ca53ce4d46e7fd5e1283e0e3771a2d8d9e6525c8",
+        "discovery/l00_h27.json": "b9d48a967b182d5eebaa05d963d93fc74ef3b5148483685aecc8bed917116669",
+        "discovery/l01_h00.json": "0775de13cd15e0479d2c728ff37661a6586d28cfb1dc5c3908ddb6ed8dab35c8",
+        "discovery/l01_h01.json": "1bf6a2c236ec8f77aaefcc89a7cf8c25f1cf49c82428d948342f7464149be9de",
+        "discovery/l01_h02.json": "61f819fcb69e46267bb0805e5c3470e487c7118d77efbe648b4d4f58c98d7d07",
+        "discovery/l01_h03.json": "d670e211ba6da15ca88279e12116157a06b58e3752c57fa96689d693ba52c6da",
+        "discovery/l01_h04.json": "ffdd011147d015da3382ea5b280b7ca79d5cb98c96c3d49eea5addb99bb7b013",
+        "discovery/l01_h05.json": "9ee2cdc2db2ebf5d8eb774507f70d1812f14c7b74a7c3c6d962803f323ec7623",
+        "discovery/l01_h06.json": "d0d659d651fb3121b84683e9afe6dc80cd43dbdd0a4c4ea3379d451d6d3306ea",
+        "discovery/l01_h07.json": "229035dfcd1500c29029028e1361a72eb96d84ecf4ca8c847d73c1d76d555f76",
+        "discovery/l01_h08.json": "be476aaa4690842befc8c727faa3033d54f17f669a53ef0fe84e72bf3c019ac8",
+        "discovery/l01_h09.json": "73caf124fc7e91d8bbdfcef199a8e3ed221afd3c03b106c6c8f4859ad007498e",
+        "discovery/l01_h10.json": "100adec54e6dc245389ce5fb90710952cdd200389b67097c969950049eb760d3",
+        "discovery/l01_h11.json": "72e6871cb1e8150d3b37b1ade97fc712d78e3732cdd4279e447d27c44ec35f2a",
+        "discovery/l01_h12.json": "0b284755898b41d20271b90a11781415804e3d0014ac1ef7b648e628366f2894",
+        "discovery/l01_h13.json": "9fe666ad3b39d9a63e803721bb26f1895a4e870e458b6a3ddc5806791741a3dd",
+        "discovery/l01_h14.json": "6a246328a591a240b385df3758734febc8671117550081d59c9042cd6463a9d4",
+        "discovery/l01_h15.json": "cc1a2608cb2b817652765eb098bffd321be31303c6abb62414226dad84474658",
+        "discovery/l01_h16.json": "7e7f7e7abd5f155a23218f776f250bf14b5e9bf631a8fd387d0b84f540b170a7",
+        "discovery/l01_h17.json": "e330326dfca85b64081d0eb2fad47b348f1a1557f23926e2538f6cebc7bcd7ae",
+        "discovery/l01_h18.json": "dd5ee8a2e89c64a9bb954186c535e51e41bd347a2dd7b51d8b4e45affad2f774",
+        "discovery/l01_h19.json": "bb6ac7f96fbe4978c2b3a3936d881110ff86b6051a147702ab52f9cc038873ff",
+        "discovery/l01_h20.json": "2f7d079a2405f850ab41ab879510cc004e4b7517513d4d70ade370f1e2dc1e84",
+        "discovery/l01_h21.json": "091d64c7a1bc152ec3b00781e4281eb08a82b934e442d877d5965b1ca3960871",
+        "discovery/l01_h22.json": "c60434a6f8195b1acd265fd9a54b30753ebcd0b603d3cfa2c61111da1904ca0c",
+        "discovery/l01_h23.json": "3ebd3b8d5427bd03fde8cb3d456eb143c28ad0aa419fd40d95c15d948d87ad53",
+        "discovery/l01_h24.json": "8f9fda5228c33e4e63d2bbe29db3f3d75158ac52a2681b55423edc495b9a0223",
+        "discovery/l01_h25.json": "6abda26ed87c84ed74f846951ab4c6513326f91e7254312fa859d7387feba6df",
+        "discovery/l01_h26.json": "f86a32b1893be3f07341b7bdcc8644071bbeac54c97c0cec73b2eaf0ba1d75f7",
+        "discovery/l01_h27.json": "e7705b054f1bf47346acc3c029774a0bd3a52b70a6b22d7bde848755233c4b39",
+        "discovery/l02_h00.json": "c215df8fcb3eef11ac425f47aa1c6fd617189cc1ac7a9fc3cc317c855caed403",
+        "discovery/l02_h01.json": "abd552dcfa3d61c3b55552ec4cb052ea68dee582acf5da9a48902280a8a9361d",
+        "discovery/l02_h02.json": "38984e425762371151d49f2d0105ce16b1c7e4a023f01aef0b1f646ec7b202b2",
+        "discovery/l02_h03.json": "6335f4fd3047758e31b12b44b2541a3600e092041a7b8f4fe9c6238e82e881eb",
+        "discovery/l02_h04.json": "f3f3862d3a673cec5987c705bb38efd48b46dabc97090bc1d45df6294a736e4b",
+        "discovery/l02_h05.json": "1f51dadd3e11bb25721e1bae1c1676c3d3dc6766bf06fde1b0ee3dacde4c85b5",
+        "discovery/l02_h06.json": "a10630c87f8a4f2198f1670dd213cd4a783d01e5cdff792667464500849f9094",
+        "discovery/l02_h07.json": "e7839e85775fa7e1bc61f4d4abda070d9d8afcd1f6da838f7c6e542062166c46",
+        "discovery/l02_h08.json": "abc6e4438972c62f9915aaee8f9184099fdf74b07d1a9e59db57252735ff156a"
+      },
+      "method": "SIGTERM then same-source resume",
+      "unchanged_completed_heads": 65
+    },
+    "run_id": "qwen7-functional-001",
+    "selected_groups": {
+      "functional": [
+        [
+          25,
+          24
+        ],
+        [
+          27,
+          5
+        ],
+        [
+          27,
+          16
+        ]
+      ],
+      "layer_random": [
+        [
+          25,
+          18
+        ],
+        [
+          27,
+          12
+        ],
+        [
+          27,
+          11
+        ]
+      ],
+      "raw_copying": [
+        [
+          27,
+          2
+        ],
+        [
+          22,
+          4
+        ],
+        [
+          26,
+          0
+        ]
+      ]
+    },
+    "source_commit": "590e2487a935e4869bce1784767d6c2ba5f7eb12",
+    "summary_sha256": "e1ede47fc241537f9e9d4fc2e754d1649016605e0694cc39306deaa226bed713"
+  }
+]

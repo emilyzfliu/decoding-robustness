@@ -5,6 +5,9 @@ when its attention is forced to a particular source. It does not measure whether
 head naturally attends to the source, is necessary for the task, or provides robustness.
 The protocol is committed before the functional runs.
 
+Completed results, controls and limitations are in the
+[functional test report](reports/2026-12-11-functional/README.md).
+
 For each head, cache the actual value-projection outputs, including biases, at the first
 mention of the correct name and the first mention of the distractor. Replace that head's
 final-position pre-output-projection vector with one source value at a time. Other heads
