@@ -156,6 +156,26 @@ tar -xzf qwen15-pilot-001.tar.gz -C "$DR_WORKSPACE"
 
 Extract into a fresh workspace, or check that the target run directory does not already exist.
 
+For a run made from committed source, select its recorded commit before rebuilding the
+environment. This also avoids a newer launcher script causing a strict resume mismatch:
+
+```bash
+run_id=qwen15-pilot-001
+run_commit=$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["git_commit"])' \
+  "$DR_WORKSPACE/runs/$run_id/manifest.json")
+git -C "$DR_WORKSPACE/repo" fetch origin codex/reproducible-copying-pilot
+git -C "$DR_WORKSPACE/repo" checkout --detach "$run_commit"
+cd "$DR_WORKSPACE/repo"
+bash scripts/pilot/bootstrap.sh
+bash scripts/pilot/run.sh --config "$DR_WORKSPACE/runs/$run_id/config.json" \
+  --run-id "$run_id" --resume
+```
+
+Runs also contain a `source/` snapshot of the hashed executable files. Keep that snapshot
+when exporting a run created with uncommitted edits; the Git commit alone will not contain
+those edits. The runs in the [validation report](reports/2026-12-11/README.md) used
+committed source.
+
 Useful artifacts are `manifest.json`, `dataset.json`, `copying_scores.json`, `selection.json`,
 `sanity.json`, `discovery/*.json`, `confirmation/*.json`, `summary.json` and `status.json`.
 The summary is exploratory: small/no corruption gaps, poor task accuracy, poor covariate

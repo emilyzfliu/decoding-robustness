@@ -1,0 +1,255 @@
+[
+  {
+    "archive_filename": "gpt2-pilot-001-portable.tar.gz",
+    "archive_sha256": "530df5c8919acad27c77b439a6976c725dabc9770facff7f6a401505ff77af2b",
+    "attempts": [
+      {
+        "elapsed_seconds": 38.05683907994535,
+        "status": "complete"
+      }
+    ],
+    "config": {
+      "batch_size": 8,
+      "confirmation_examples": 96,
+      "copying_batch_size": 32,
+      "copying_tokens": 512,
+      "discovery_examples": 32,
+      "discovery_perturbation": "token",
+      "dtype": "float32",
+      "max_length": 128,
+      "model": "openai-community/gpt2",
+      "noise_fraction": 0.3,
+      "perturbations": [
+        "token",
+        "shuffle"
+      ],
+      "revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+      "seed": 42,
+      "selected_heads": 3
+    },
+    "copying_score_distribution": {
+      "distinct_scores": 51,
+      "heads": 144,
+      "maximum": 0.775390625,
+      "minimum": 0.0,
+      "zero_scores": 65
+    },
+    "dataset_sha256": "b7e903b8fd318ee0f410a5492d6e774254372226ac9afebff6fe488da3c5e57f",
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "model": "openai-community/gpt2",
+    "model_revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+    "peak_torch_allocated_bytes": 602451456,
+    "run_id": "gpt2-pilot-001",
+    "sanity": {
+      "final_residual_max_margin_error": 0.0,
+      "self_patch_max_margin_error": 0.0
+    },
+    "source_commit": "2d167c92c8cafae4c05c8f28eae1688e61748b40",
+    "source_hashes": {
+      "pilot/__init__.py": "f338d758a9a1f26f9a00048626aee72fb18b0c4d212fb17b5f310e0c995e9ff6",
+      "pilot/analysis.py": "83bf3e3f8756d0a8de0fc3f4d5099a2b89aa9d997561c17291e5ea3fbdd87aa0",
+      "pilot/data.py": "21b5278ebcb317c766d7276c2767a4dd4194882370ca1033f84de9b5a1f669cd",
+      "pilot/heads.py": "f3abed951df5d1bcf8bfc1edd9f23b3e7836b378c9b1314d0afd7addcdc179e0",
+      "pilot/requirements.lock": "96f0d29c8618c72aab98ab3600fc83ce3f89cf495d21e96cd45cf1c7058c12af",
+      "pilot/run.py": "2b75e029509455998fbf1813d69f061e123dbb8d0bc34c6130eb92cb0205856b",
+      "pilot/storage.py": "c53121f6f15da8d44a4fae8b0a05689b6a93d97cefcfeca3a013c7145fa4057e",
+      "scripts/pilot/archive.sh": "f5d06714a680e6a6e7b5bd686931dca2f75ab3d5f170688419c0e1f0bc805d20",
+      "scripts/pilot/bootstrap.sh": "b5ce24da83caeb02adafe30a2795767f5b665445acea8e43361b6e9ae5fbf021",
+      "scripts/pilot/env.sh": "e267e593c82dfac1d3758529c0596ca62a0a9ae332dc99f837aaccc0d2fee459",
+      "scripts/pilot/run.sh": "e6b3f14c7413e7c488a2ef5735080d1f4d2db33fd5e767c23339197404e030ed"
+    },
+    "summary_sha256": "7904c854218f1822e3af91d22142dcb4da6c1c7bfa6e7add71e023b7b0aa4197",
+    "total_attempt_seconds": 38.05683907994535
+  },
+  {
+    "archive_filename": "qwen15-pilot-001.tar.gz",
+    "archive_sha256": "8f2f553fe593b49062a7f20a0dd0077a713da75cf0f051c6e6658c0d711d9536",
+    "attempts": [
+      {
+        "elapsed_seconds": 178.6193851470016,
+        "status": "complete"
+      }
+    ],
+    "config": {
+      "batch_size": 8,
+      "confirmation_examples": 96,
+      "copying_batch_size": 32,
+      "copying_tokens": 512,
+      "discovery_examples": 32,
+      "discovery_perturbation": "token",
+      "dtype": "bfloat16",
+      "max_length": 128,
+      "model": "Qwen/Qwen2.5-1.5B",
+      "noise_fraction": 0.3,
+      "perturbations": [
+        "token",
+        "shuffle"
+      ],
+      "revision": "8faed761d45a263340a0528343f099c05c9a4323",
+      "seed": 42,
+      "selected_heads": 3
+    },
+    "copying_score_distribution": {
+      "distinct_scores": 100,
+      "heads": 336,
+      "maximum": 0.97265625,
+      "minimum": 0.0,
+      "zero_scores": 175
+    },
+    "dataset_sha256": "f37afef30142e011e7a4b2d53ed1caa8c847430127083f6340270ffea3923d09",
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "model": "Qwen/Qwen2.5-1.5B",
+    "model_revision": "8faed761d45a263340a0528343f099c05c9a4323",
+    "peak_torch_allocated_bytes": 4098868224,
+    "run_id": "qwen15-pilot-001",
+    "sanity": {
+      "final_residual_max_margin_error": 0.0,
+      "self_patch_max_margin_error": 0.0
+    },
+    "source_commit": "2d167c92c8cafae4c05c8f28eae1688e61748b40",
+    "source_hashes": {
+      "pilot/__init__.py": "f338d758a9a1f26f9a00048626aee72fb18b0c4d212fb17b5f310e0c995e9ff6",
+      "pilot/analysis.py": "83bf3e3f8756d0a8de0fc3f4d5099a2b89aa9d997561c17291e5ea3fbdd87aa0",
+      "pilot/data.py": "21b5278ebcb317c766d7276c2767a4dd4194882370ca1033f84de9b5a1f669cd",
+      "pilot/heads.py": "f3abed951df5d1bcf8bfc1edd9f23b3e7836b378c9b1314d0afd7addcdc179e0",
+      "pilot/requirements.lock": "96f0d29c8618c72aab98ab3600fc83ce3f89cf495d21e96cd45cf1c7058c12af",
+      "pilot/run.py": "2b75e029509455998fbf1813d69f061e123dbb8d0bc34c6130eb92cb0205856b",
+      "pilot/storage.py": "c53121f6f15da8d44a4fae8b0a05689b6a93d97cefcfeca3a013c7145fa4057e",
+      "scripts/pilot/archive.sh": "f5d06714a680e6a6e7b5bd686931dca2f75ab3d5f170688419c0e1f0bc805d20",
+      "scripts/pilot/bootstrap.sh": "b5ce24da83caeb02adafe30a2795767f5b665445acea8e43361b6e9ae5fbf021",
+      "scripts/pilot/env.sh": "e267e593c82dfac1d3758529c0596ca62a0a9ae332dc99f837aaccc0d2fee459",
+      "scripts/pilot/run.sh": "e6b3f14c7413e7c488a2ef5735080d1f4d2db33fd5e767c23339197404e030ed"
+    },
+    "summary_sha256": "feab3bccbda0c54b87a9b62d9180ae18f088b704670f653e392cd273674ae00e",
+    "total_attempt_seconds": 178.6193851470016
+  },
+  {
+    "archive_filename": "qwen7-smoke-001.tar.gz",
+    "archive_sha256": "e96d9a1ebf154f48f3fb5dce20697ba3bcd2c9dd194bd3bf2d54a0a4fbd3a130",
+    "attempts": [
+      {
+        "elapsed_seconds": 29.678686088998802,
+        "status": "complete"
+      }
+    ],
+    "config": {
+      "batch_size": 4,
+      "confirmation_examples": 4,
+      "copying_batch_size": 32,
+      "copying_tokens": 32,
+      "discovery_examples": 4,
+      "discovery_perturbation": "token",
+      "dtype": "bfloat16",
+      "max_length": 128,
+      "model": "Qwen/Qwen2.5-7B",
+      "noise_fraction": 0.3,
+      "perturbations": [
+        "token",
+        "shuffle"
+      ],
+      "revision": "d149729398750b98c0af14eb82c78cfe92750796",
+      "screen_head_limit": 12,
+      "seed": 42,
+      "selected_heads": 1
+    },
+    "copying_score_distribution": {
+      "distinct_scores": 2,
+      "heads": 784,
+      "maximum": 0.03125,
+      "minimum": 0.0,
+      "zero_scores": 782
+    },
+    "dataset_sha256": "faa7ab732c4119f1ed4942b03660126b643dd7ab794eb96d22988b99d6958a57",
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "model": "Qwen/Qwen2.5-7B",
+    "model_revision": "d149729398750b98c0af14eb82c78cfe92750796",
+    "peak_torch_allocated_bytes": 17536355840,
+    "run_id": "qwen7-smoke-001",
+    "sanity": {
+      "final_residual_max_margin_error": 0.0,
+      "self_patch_max_margin_error": 0.0
+    },
+    "source_commit": "2d167c92c8cafae4c05c8f28eae1688e61748b40",
+    "source_hashes": {
+      "pilot/__init__.py": "f338d758a9a1f26f9a00048626aee72fb18b0c4d212fb17b5f310e0c995e9ff6",
+      "pilot/analysis.py": "83bf3e3f8756d0a8de0fc3f4d5099a2b89aa9d997561c17291e5ea3fbdd87aa0",
+      "pilot/data.py": "21b5278ebcb317c766d7276c2767a4dd4194882370ca1033f84de9b5a1f669cd",
+      "pilot/heads.py": "f3abed951df5d1bcf8bfc1edd9f23b3e7836b378c9b1314d0afd7addcdc179e0",
+      "pilot/requirements.lock": "96f0d29c8618c72aab98ab3600fc83ce3f89cf495d21e96cd45cf1c7058c12af",
+      "pilot/run.py": "2b75e029509455998fbf1813d69f061e123dbb8d0bc34c6130eb92cb0205856b",
+      "pilot/storage.py": "c53121f6f15da8d44a4fae8b0a05689b6a93d97cefcfeca3a013c7145fa4057e",
+      "scripts/pilot/archive.sh": "f5d06714a680e6a6e7b5bd686931dca2f75ab3d5f170688419c0e1f0bc805d20",
+      "scripts/pilot/bootstrap.sh": "b5ce24da83caeb02adafe30a2795767f5b665445acea8e43361b6e9ae5fbf021",
+      "scripts/pilot/env.sh": "e267e593c82dfac1d3758529c0596ca62a0a9ae332dc99f837aaccc0d2fee459",
+      "scripts/pilot/run.sh": "e6b3f14c7413e7c488a2ef5735080d1f4d2db33fd5e767c23339197404e030ed"
+    },
+    "summary_sha256": "6ecb8e90abf4e387468cc9a2935c609de550301ee3bf0a5cee14d6b3cd258505",
+    "total_attempt_seconds": 29.678686088998802
+  },
+  {
+    "archive_filename": "qwen7-pilot-001.tar.gz",
+    "archive_sha256": "1c4d9dd5d7b6253e65802df93388f485d9b3e745940496d31796a67e721aa57c",
+    "attempts": [
+      {
+        "elapsed_seconds": 65.05048647802323,
+        "status": "interrupted"
+      },
+      {
+        "elapsed_seconds": 311.07746616902296,
+        "status": "complete"
+      }
+    ],
+    "config": {
+      "batch_size": 8,
+      "confirmation_examples": 96,
+      "copying_batch_size": 32,
+      "copying_tokens": 512,
+      "discovery_examples": 32,
+      "discovery_perturbation": "token",
+      "dtype": "bfloat16",
+      "max_length": 128,
+      "model": "Qwen/Qwen2.5-7B",
+      "noise_fraction": 0.3,
+      "perturbations": [
+        "token",
+        "shuffle"
+      ],
+      "revision": "d149729398750b98c0af14eb82c78cfe92750796",
+      "seed": 42,
+      "selected_heads": 3
+    },
+    "copying_score_distribution": {
+      "distinct_scores": 5,
+      "heads": 784,
+      "maximum": 0.009765625,
+      "minimum": 0.0,
+      "zero_scores": 726
+    },
+    "dataset_sha256": "f37afef30142e011e7a4b2d53ed1caa8c847430127083f6340270ffea3923d09",
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "model": "Qwen/Qwen2.5-7B",
+    "model_revision": "d149729398750b98c0af14eb82c78cfe92750796",
+    "peak_torch_allocated_bytes": 15386273280,
+    "run_id": "qwen7-pilot-001",
+    "sanity": {
+      "final_residual_max_margin_error": 0.0,
+      "self_patch_max_margin_error": 0.0
+    },
+    "source_commit": "7589b3c933f162d7c7d2ca53ede12b039781a8f1",
+    "source_hashes": {
+      "pilot/__init__.py": "f338d758a9a1f26f9a00048626aee72fb18b0c4d212fb17b5f310e0c995e9ff6",
+      "pilot/analysis.py": "83bf3e3f8756d0a8de0fc3f4d5099a2b89aa9d997561c17291e5ea3fbdd87aa0",
+      "pilot/data.py": "21b5278ebcb317c766d7276c2767a4dd4194882370ca1033f84de9b5a1f669cd",
+      "pilot/heads.py": "f3abed951df5d1bcf8bfc1edd9f23b3e7836b378c9b1314d0afd7addcdc179e0",
+      "pilot/requirements.lock": "96f0d29c8618c72aab98ab3600fc83ce3f89cf495d21e96cd45cf1c7058c12af",
+      "pilot/run.py": "2b75e029509455998fbf1813d69f061e123dbb8d0bc34c6130eb92cb0205856b",
+      "pilot/storage.py": "c53121f6f15da8d44a4fae8b0a05689b6a93d97cefcfeca3a013c7145fa4057e",
+      "scripts/pilot/archive.sh": "7889e710d09a51a145aa4c0128a47677dad45cadda3aa796dad6afaf83d49f7c",
+      "scripts/pilot/bootstrap.sh": "b5ce24da83caeb02adafe30a2795767f5b665445acea8e43361b6e9ae5fbf021",
+      "scripts/pilot/env.sh": "e267e593c82dfac1d3758529c0596ca62a0a9ae332dc99f837aaccc0d2fee459",
+      "scripts/pilot/run.sh": "e6b3f14c7413e7c488a2ef5735080d1f4d2db33fd5e767c23339197404e030ed"
+    },
+    "summary_sha256": "a2f711eb44425d4d707091aaaa2cdc4439da2aa78ad3c47d03fc477fb60ccc20",
+    "total_attempt_seconds": 376.1279526470462
+  }
+]
