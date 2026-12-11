@@ -28,17 +28,18 @@ def assign_donors(rows, seed):
             rows[2 * i + order]["donor_id"] = rows[2 * j + order]["id"]
 
 
-def make_functional_dataset(tokenizer, old_rows, counts=None):
+def make_functional_dataset(tokenizer, old_rows, counts=None, seeds=None):
     counts = counts or {"discovery": 16, "confirmation": 64, "replication": 64}
+    seeds = seeds or {"discovery": 43, "confirmation": 44, "replication": 45}
     names = {name: tokenizer.encode(" " + name, add_special_tokens=False) for name in NAMES}
     names = {name: value[0] for name, value in names.items() if len(value) == 1}
     if len(names) < 8:
         raise ValueError("Need eight single-token names")
     used = {tuple(row["clean_ids"][row["prefix_length"]:]) for row in old_rows}
     result = []
-    for split, seed, templates in [("discovery", 43, [0, 1]),
-                                   ("confirmation", 44, [2, 3]),
-                                   ("replication", 45, [2, 3])]:
+    for split, templates in [("discovery", [0, 1]), ("confirmation", [2, 3]),
+                              ("replication", [2, 3])]:
+        seed = seeds[split]
         rng = random.Random(seed)
         rows = []
         for pair in range(counts[split]):

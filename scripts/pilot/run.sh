@@ -20,5 +20,8 @@ if [[ "${1:-}" == --calibrate ]]; then
 elif [[ "${1:-}" == --functional ]]; then
   entry=pilot.functional_run
   shift
+elif [[ "${1:-}" == --factorize ]]; then
+  entry=pilot.factorization_run
+  shift
 fi
 exec "$DR_WORKSPACE/venv/bin/python" -m "$entry" "$@"
